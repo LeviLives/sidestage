@@ -7,18 +7,60 @@ const REDIRECT=location.origin+location.pathname;
 const mine=()=>window.SS_DATA;
 const $=id=>document.getElementById(id);
 
-function use(counts,total,who){
-  const lib={asOf:new Date().toISOString().slice(0,10),tracks:total,reported:total,artists:counts};
-  loadData(Object.assign({},mine(),{library:lib}));
-  banner(who+': '+Object.keys(counts).length+' artists from '+total+' songs');
+/* The friend's artist counts are kept in THIS browser (localStorage) so a reload or a later
+   visit doesn't need a new sign-in. Nothing is uploaded. "Disconnect" deletes it. */
+const LEVI=window.SS_DATA, KEY='ss_friend_v1', VIEW='ss_view';
+const store={
+  get(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}},
+  set(v){try{localStorage.setItem(KEY,JSON.stringify(v));}catch(e){}},
+  view(v){try{if(v)localStorage.setItem(VIEW,v);return localStorage.getItem(VIEW)||'you';}catch(e){return v||'you';}},
+  clear(){try{localStorage.removeItem(KEY);localStorage.removeItem(VIEW);}catch(e){}}};
+let friendData=null,busy=null;
+const fmt=n=>Number(n).toLocaleString('en-CA');
+function show(view){
+  const f=store.get();if(view==='you'&&!f)view='levi';
+  store.view(view);
+  if(view==='you'&&!friendData)friendData=Object.assign({},LEVI,{library:{asOf:f.when,tracks:f.total,reported:f.total,artists:f.counts}});
+  window.SS_RESETPICK&&SS_RESETPICK();
+  loadData(view==='you'?friendData:LEVI);
+  ui();
 }
-function banner(text){
-  let b=$('who');
-  if(!b){b=document.createElement('div');b.id='who';document.querySelector('header').after(b);}
-  b.replaceChildren(text+'  ');
-  const back=document.createElement('button');back.textContent="Back to Levi's picks";
-  back.onclick=()=>{sessionStorage.removeItem('ss_friend');loadData(mine());b.remove();};
-  b.append(back);
+function use(counts,total,source){
+  store.set({counts,total,source,when:new Date().toISOString().slice(0,10)});
+  friendData=null;busy=null;show('you');
+}
+function status(text){busy=text;ui();}
+function banner(text){status(text);}
+/* header: Connect buttons before; a "Levi's taste / Your taste" switch after; one status line */
+function ui(){
+  const bar=$('connect'),who=$('who'),f=store.get(),view=store.view();
+  bar.replaceChildren();who.replaceChildren();
+  if(busy){who.append(busy);who.hidden=false;bar.hidden=true;return;}
+  bar.hidden=false;
+  if(!f){
+    const opts=document.createElement('div');opts.className='opts';opts.id='connect-opts';
+    [['Spotify',spotifyStart],['Apple Music',appleStart]].forEach(([t,fn])=>{
+      const b=document.createElement('button');b.textContent='Connect '+t;b.className='connect-'+t.split(' ')[0].toLowerCase();
+      b.onclick=()=>{bar.classList.remove('open');Promise.resolve(fn()).catch(e=>{busy=null;ui();alert(t+': '+e.message);});};opts.append(b);});
+    const more=document.createElement('button');more.className='more';more.textContent='Connect';
+    more.setAttribute('aria-expanded','false');more.setAttribute('aria-controls','connect-opts');
+    more.onclick=()=>{const o=bar.classList.toggle('open');more.setAttribute('aria-expanded',String(o));};
+    bar.append(more,opts);who.hidden=true;
+  }else{
+    const sw=document.createElement('div');sw.className='taste';sw.setAttribute('role','group');sw.setAttribute('aria-label','Whose taste');
+    [['levi',"Levi's taste"],['you','Your taste']].forEach(([v,t])=>{
+      const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',String(view===v));
+      b.onclick=()=>{if(store.view()!==v)show(v);};sw.append(b);});
+    bar.append(sw);
+    const src=f.source||'your library';
+    const long=document.createElement('span');long.className='long';
+    long.textContent=view==='you'?', saved in this browser':' is saved in this browser';
+    who.append(view==='you'?'Your '+src+': '+fmt(Object.keys(f.counts).length)+' artists from '+fmt(f.total)+' songs':"Levi's picks. Your "+src,long);
+    const d=document.createElement('button');d.className='disconnect';d.textContent='Disconnect';
+    d.onclick=()=>{store.clear();friendData=null;show('levi');};
+    who.append(d);who.hidden=false;
+  }
+  window.SS_SNAPCHECK&&setTimeout(SS_SNAPCHECK);
 }
 const tally=names=>{const c={};names.forEach(n=>{if(n)c[n]=(c[n]||0)+1});return c;};
 
@@ -42,7 +84,7 @@ async function spotifyFinish(code){
   while(url){const p=await (await fetch(url,{headers:{Authorization:'Bearer '+tok}})).json();
     (p.items||[]).forEach(it=>(it.track?.artists||[]).forEach(a=>names.push(a.name)));total=p.total||total;url=p.next;
     banner('Reading your Spotify liked songs… '+names.length);}
-  use(tally(names),total,'Your Spotify');
+  use(tally(names),total,'Spotify');
 }
 
 /* ---------- Apple Music (MusicKit JS; developer token made by Levi on his Mac) ---------- */
@@ -59,23 +101,26 @@ async function appleStart(){
   while(path){const r=await mk.api.music(path);const d=r.data;
     (d.data||[]).forEach(s=>names.push(s.attributes?.artistName));path=d.next||null;
     banner('Reading your Apple Music library… '+names.length);}
-  use(tally(names),names.length,'Your Apple Music');
+  use(tally(names),names.length,'Apple Music');
 }
 
 /* ---------- No account: type artists ---------- */
 function typeStart(){
   const t=prompt('Type artists you like, separated by commas');
   if(!t)return; const list=t.split(',').map(x=>x.trim()).filter(Boolean);
-  const c={};list.forEach(n=>c[n]=5); use(c,list.length,'Your picks');
+  const c={};list.forEach(n=>c[n]=5); use(c,list.length,'typed artists');
 }
 
 function buttons(){
   const bar=document.createElement('div');bar.id='connect';
-  [['Spotify',spotifyStart],['Apple Music',appleStart]].forEach(([t,f])=>{
-    const b=document.createElement('button');b.textContent=t==='Type artists'?t:'Connect '+t;b.onclick=()=>f().catch?.(e=>alert(t+': '+e.message));b.className='connect-'+t.split(' ')[0].toLowerCase();bar.append(b);});
-  (document.querySelector('header .bar')||document.querySelector('header')).append(bar);
+  const who=document.createElement('div');who.id='who';who.setAttribute('role','status');who.hidden=true;
+  const host=document.querySelector('header .bar')||document.querySelector('header');
+  host.append(who,bar);
+  document.addEventListener('click',e=>{if(!bar.contains(e.target))bar.classList.remove('open');});
+  ui();
 }
 window.addEventListener('load',()=>{buttons();
   const code=new URLSearchParams(location.search).get('code');
-  if(code)setTimeout(()=>spotifyFinish(code).catch(e=>alert('Spotify: '+e.message)),400);});
+  if(code)setTimeout(()=>spotifyFinish(code).catch(e=>{busy=null;ui();alert('Spotify: '+e.message);}),400);
+  else if(store.get()&&store.view()==='you')setTimeout(()=>show('you'));});
 })();
