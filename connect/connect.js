@@ -73,7 +73,7 @@ function buttons(){
   const bar=document.createElement('div');bar.id='connect';
   [['Spotify',spotifyStart],['Apple Music',appleStart]].forEach(([t,f])=>{
     const b=document.createElement('button');b.textContent=t==='Type artists'?t:'Connect '+t;b.onclick=()=>f().catch?.(e=>alert(t+': '+e.message));b.className='connect-'+t.split(' ')[0].toLowerCase();bar.append(b);});
-  const h=document.querySelector('header');(h.querySelector('.brand')?.parentElement===h?h:h).append(bar);h.style.display='flex';h.style.alignItems='center';
+  (document.querySelector('header .bar')||document.querySelector('header')).append(bar);
 }
 window.addEventListener('load',()=>{buttons();
   const code=new URLSearchParams(location.search).get('code');
