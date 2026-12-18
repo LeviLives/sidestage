@@ -90,7 +90,7 @@ function ui(){
     d.onclick=()=>{store.clear();show('levi');};
     who.append(d);who.hidden=false;
   }
-  window.SS_SNAPCHECK&&setTimeout(SS_SNAPCHECK);
+  window.SS_RELAYOUT&&setTimeout(SS_RELAYOUT);
 }
 function srcbar(f,view){
   let box=$('srcbar');
