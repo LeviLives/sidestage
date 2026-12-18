@@ -48,6 +48,8 @@ function show(view){
   store.view(view);
   if(f&&f.genres)window.SS_GENRES=f.genres;
   window.SS_RESETPICK&&SS_RESETPICK();
+  /* what each source says per artist, for the ticket: liked-song count, playlists, followed, played recently */
+  window.SS_SRC=view==='levi'?{liked:LEVI.library.artists,view}:Object.assign({view},f.src,f.plc?{plc:f.plc}:{},f.rp?{rp:f.rp}:{});
   loadData(view==='levi'?LEVI:dataFor(view,f));
   ui();
 }
@@ -128,7 +130,7 @@ async function spotifyFinish(code,verifier){
   const get=async url=>{for(let i=0;i<4;i++){const x=await fetch(url,{headers:{Authorization:'Bearer '+tok}});
       if(x.status===429){await new Promise(ok=>setTimeout(ok,1000*(+x.headers.get('Retry-After')||2)));continue;}
       if(!x.ok)throw Error('Spotify '+x.status);return x.json();}throw Error('Spotify is busy');};
-  const f={service:'Spotify',src:{},n:{},genres:{}};
+  const f={service:'Spotify',src:{},n:{},genres:{},plc:{},rp:{}};
   const G=a=>{if(a&&a.name&&a.genres&&a.genres.length&&window.SS_BUCKETS_OF){const b=[...new Set(a.genres.flatMap(SS_BUCKETS_OF))];if(b.length)f.genres[a.name]=b;}};
   const step=async(src,label,fn)=>{f.src[src]={};f.n[src]=0;try{await fn(f.src[src],label);}catch(e){console.warn(label,e);}};
   await step('liked','liked songs',async c=>{let url='https://api.spotify.com/v1/me/tracks?limit=50';
@@ -142,12 +144,14 @@ async function spotifyFinish(code,verifier){
     let done=0;
     for(const pl of lists){const h=(pl.items&&pl.items.href)||(pl.tracks&&pl.tracks.href);done++;if(!h)continue;
       let u=h+(h.includes('?')?'&':'?')+'limit=100',pages=0;
-      try{while(u&&pages++<20){const p=await get(u);(p.items||[]).forEach(it=>{const t=it.track||it.item;(t?.artists||[]).forEach(a=>add(c,a.name));if(t)f.n.playlists++;});u=p.next;}}
+      const inList=new Set();
+      try{while(u&&pages++<20){const p=await get(u);(p.items||[]).forEach(it=>{const t=it.track||it.item;(t?.artists||[]).forEach(a=>{add(c,a.name);if(a.name)inList.add(a.name);});if(t)f.n.playlists++;});u=p.next;}}
       catch(e){/* playlists we can't open (Spotify limits some for test apps) are skipped */}
+      inList.forEach(n=>add(f.plc,n));
       status('Reading your playlists… '+done+' of '+lists.length);}});
   await step('recent','recent plays',async c=>{
     const p=await get('https://api.spotify.com/v1/me/player/recently-played?limit=50');
-    (p.items||[]).forEach(it=>(it.track?.artists||[]).forEach(a=>add(c,a.name)));f.n.recent+=(p.items||[]).length;
+    (p.items||[]).forEach(it=>(it.track?.artists||[]).forEach(a=>{add(c,a.name);add(f.rp,a.name);}));f.n.recent+=(p.items||[]).length;
     try{const t=await get('https://api.spotify.com/v1/me/top/artists?limit=50&time_range=medium_term');
       (t.items||[]).forEach((a,i)=>{add(c,a.name,8-i*.15);G(a);});f.n.recent+=(t.items||[]).length;}catch(e){}
     status('Reading your recent plays…');});
@@ -163,14 +167,15 @@ async function appleStart(){
   await loadMusicKit();
   const mk=await MusicKit.configure({developerToken:S.appleToken,app:{name:'SideStage',build:'1'}});
   await mk.authorize();
-  const f={service:'Apple Music',src:{},n:{}};
+  const f={service:'Apple Music',src:{},n:{},plc:{},rp:{}};
   const pages=async(path,each,label,max=200)=>{let n=0;while(path&&n++<max){const d=(await mk.api.music(path)).data;(d.data||[]).forEach(each);path=d.next||null;status(label());}};
   const step=async(src,fn)=>{f.src[src]={};f.n[src]=0;try{await fn(f.src[src]);}catch(e){console.warn(src,e);}};
   await step('liked',c=>pages('/v1/me/library/songs?limit=100',s=>{add(c,s.attributes?.artistName);f.n.liked++;},()=>'Reading your Apple Music library… '+fmt(f.n.liked)));
   await step('followed',c=>pages('/v1/me/library/artists?limit=100',a=>{add(c,a.attributes?.name);f.n.followed++;},()=>'Reading your library artists… '+fmt(f.n.followed)));
   await step('playlists',async c=>{const lists=[];await pages('/v1/me/library/playlists?limit=100',p=>lists.push(p.id),()=>'Finding your playlists…',10);
-    let i=0;for(const id of lists){i++;try{await pages('/v1/me/library/playlists/'+encodeURIComponent(id)+'/tracks?limit=100',s=>{add(c,s.attributes?.artistName);f.n.playlists++;},()=>'Reading your playlists… '+i+' of '+lists.length,20);}catch(e){}}});
-  await step('recent',c=>pages('/v1/me/recent/played/tracks?limit=30',s=>{add(c,s.attributes?.artistName);f.n.recent++;},()=>'Reading your recent plays…',5));
+    let i=0;for(const id of lists){i++;const inList=new Set();try{await pages('/v1/me/library/playlists/'+encodeURIComponent(id)+'/tracks?limit=100',s=>{const a=s.attributes?.artistName;add(c,a);if(a)inList.add(a);f.n.playlists++;},()=>'Reading your playlists… '+i+' of '+lists.length,20);}catch(e){}
+      inList.forEach(n=>add(f.plc,n));}});
+  await step('recent',c=>pages('/v1/me/recent/played/tracks?limit=30',s=>{add(c,s.attributes?.artistName);add(f.rp,s.attributes?.artistName);f.n.recent++;},()=>'Reading your recent plays…',5));
   use(f);
 }
 
