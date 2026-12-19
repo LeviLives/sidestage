@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270204-e92d6c15@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Chase Matthew & Lauren Alaina: All My Exes Tour at History Toron
+ to
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/chase-matthew-lauren-alaina-all-my-toron
+ to-ontario-02-04-2027/event/1000656DBE8EB9CA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/chase-matthew-lauren-al
+ aina-all-my-toronto-ontario-02-04-2027/event/1000656DBE8EB9CA
+END:VEVENT
+END:VCALENDAR

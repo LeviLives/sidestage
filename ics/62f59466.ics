@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270312-62f59466@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Amira Elfeky at Hard Luck Bar
+LOCATION:Hard Luck Bar\, Toronto\, ON
+URL:https://admitone.com/events/amira-elfeky-toronto-184134
+DESCRIPTION:Listing: https://admitone.com/events/amira-elfeky-toronto-18
+ 4134
+END:VEVENT
+END:VCALENDAR

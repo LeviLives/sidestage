@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20271022-81fd2b88@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Dreamer: The Supertramp Experience at Meridian Arts Centre: Geor
+ ge Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dreamer-the-supertramp-experience-toront
+ o-ontario-10-22-2027/event/10006566D35DB4DA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dreamer-the-supertramp-
+ experience-toronto-ontario-10-22-2027/event/10006566D35DB4DA
+END:VEVENT
+END:VCALENDAR

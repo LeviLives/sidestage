@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270325-dfd38d59@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Royal Wood at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/royal-wood-toronto-ontario-03-25-2027/ev
+ ent/1000652A7BFE4B5A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/royal-wood-toronto-onta
+ rio-03-25-2027/event/1000652A7BFE4B5A
+END:VEVENT
+END:VCALENDAR

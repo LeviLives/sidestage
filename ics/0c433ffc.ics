@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270214-0c433ffc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Bo Staloch at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/bo-staloch-the-horseshoe-tavern-ticke
+ ts/14321724
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/bo-staloch-the-horse
+ shoe-tavern-tickets/14321724
+END:VEVENT
+END:VCALENDAR

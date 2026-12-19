@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270211-a9e2f2fd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:2hollis: The Pirouette Tour at Coca-Cola Coliseum
+LOCATION:Coca-Cola Coliseum\, Toronto\, ON
+URL:https://www.ticketmaster.ca/2hollis-the-pirouette-tour-toronto-ontar
+ io-02-11-2027/event/10006554DD73E1B3
+DESCRIPTION:Listing: https://www.ticketmaster.ca/2hollis-the-pirouette-t
+ our-toronto-ontario-02-11-2027/event/10006554DD73E1B3
+END:VEVENT
+END:VCALENDAR

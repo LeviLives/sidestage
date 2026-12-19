@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270625-358932d5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Stray Kids World Tour [RUN IT TORONTO] at Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON
+URL:https://www.ticketmaster.ca/stray-kids-world-tour-run-it-toronto-ont
+ ario-06-25-2027/event/1000655EF725EB10
+DESCRIPTION:Listing: https://www.ticketmaster.ca/stray-kids-world-tour-r
+ un-it-toronto-ontario-06-25-2027/event/1000655EF725EB10
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270506-e46b8197@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Midnight Generation - Rooted Tour 2027 at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/midnight-generation-rooted-tour-2027-tor
+ onto-ontario-05-06-2027/event/10006564C31EC736
+DESCRIPTION:Listing: https://www.ticketmaster.ca/midnight-generation-roo
+ ted-tour-2027-toronto-ontario-05-06-2027/event/10006564C31EC736
+END:VEVENT
+END:VCALENDAR

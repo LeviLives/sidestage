@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261220-be69e20f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:OttaWassail at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/traditional-red-bird-ian-robb-ann-down
+ ey-and-shelley-posen-20-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/traditional-red-bird-
+ ian-robb-ann-downey-and-shelley-posen-20-december
+END:VEVENT
+END:VCALENDAR

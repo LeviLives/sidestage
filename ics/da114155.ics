@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261229-da114155@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Wouldn't Miss It feat Side Pocket at Night Oat
+LOCATION:Night Oat\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-night-oat-wouldn-t-miss-it-feat-s
+ ide-pocket-29-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-night-oat-wouldn
+ -t-miss-it-feat-side-pocket-29-december
+END:VEVENT
+END:VCALENDAR

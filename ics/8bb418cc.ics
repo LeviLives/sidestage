@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270416-8bb418cc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:BigXthaPlug - Better Over Time Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/bigxthaplug-better-over-time-tour-toront
+ o-ontario-04-16-2027/event/1000655EACCE8556
+DESCRIPTION:Listing: https://www.ticketmaster.ca/bigxthaplug-better-over
+ -time-tour-toronto-ontario-04-16-2027/event/1000655EACCE8556
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270723-8962162b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Slipknot: (sic)est Stadium Tour at Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON
+URL:https://www.ticketmaster.ca/slipknot-sicest-stadium-tour-toronto-ont
+ ario-07-23-2027/event/100065380DD06703
+DESCRIPTION:Listing: https://www.ticketmaster.ca/slipknot-sicest-stadium
+ -tour-toronto-ontario-07-23-2027/event/100065380DD06703
+END:VEVENT
+END:VCALENDAR

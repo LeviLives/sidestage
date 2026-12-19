@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270304-2dad619a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Flower Face: Kill The Muse Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/flower-face-kill-the-muse-tour-toronto-o
+ ntario-03-04-2027/event/1000655C2D9F58E9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/flower-face-kill-the-mu
+ se-tour-toronto-ontario-03-04-2027/event/1000655C2D9F58E9
+END:VEVENT
+END:VCALENDAR

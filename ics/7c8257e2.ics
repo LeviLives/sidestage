@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270108-7c8257e2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Nine Inch Nails Spotlight at Ground Control
+LOCATION:Ground Control\, Toronto\, ON
+URL:https://www.eventbrite.ca/e/nine-inch-nails-fest-music-videos-of-nin
+ -all-night-win-nin-vinyl-prize-tickets-2005035152114?aff=ebdsoporgprofil
+ e
+DESCRIPTION:Listing: https://www.eventbrite.ca/e/nine-inch-nails-fest-mu
+ sic-videos-of-nin-all-night-win-nin-vinyl-prize-tickets-2005035152114?af
+ f=ebdsoporgprofile
+END:VEVENT
+END:VCALENDAR

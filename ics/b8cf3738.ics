@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-b8cf3738@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Bad Suns Disappear Here: A Ten Year Celebration at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/bad-suns-disappear-here-a-ten-toronto-on
+ tario-02-06-2027/event/1000652AE9E6834F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/bad-suns-disappear-here
+ -a-ten-toronto-ontario-02-06-2027/event/1000652AE9E6834F
+END:VEVENT
+END:VCALENDAR

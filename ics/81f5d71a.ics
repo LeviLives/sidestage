@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270212-81f5d71a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Richard Finger at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/richard-finger-toronto-ontario-02-12-202
+ 7/event/10006524C836D71C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/richard-finger-toronto-
+ ontario-02-12-2027/event/10006524C836D71C
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270127-6aebe3dd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Storgårds & Hewitt at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/classical-national-arts-centre-angela-
+ hewitt-27-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/classical-national-ar
+ ts-centre-angela-hewitt-27-january
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270318-d4621a96@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Elon Gold Live at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/elon-gold-toronto-172449
+DESCRIPTION:Listing: https://admitone.com/events/elon-gold-toronto-17244
+ 9
+END:VEVENT
+END:VCALENDAR

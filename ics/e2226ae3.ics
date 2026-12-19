@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270623-e2226ae3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Whitney: Light Upon The Lake (10th Anniversary Tour) at Danforth
+  Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/whitney-light-upon-the-lake-10th-toronto
+ -ontario-06-23-2027/event/10006565E8A3E116
+DESCRIPTION:Listing: https://www.ticketmaster.ca/whitney-light-upon-the-
+ lake-10th-toronto-ontario-06-23-2027/event/10006565E8A3E116
+END:VEVENT
+END:VCALENDAR

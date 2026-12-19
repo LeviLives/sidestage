@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270630-2706907d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Two Friends Present: Big Bootie World at RBC Amphitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/two-friends-present-big-bootie-world-tor
+ onto-ontario-06-30-2027/event/10006557B1BEA9E1
+DESCRIPTION:Listing: https://www.ticketmaster.ca/two-friends-present-big
+ -bootie-world-toronto-ontario-06-30-2027/event/10006557B1BEA9E1
+END:VEVENT
+END:VCALENDAR

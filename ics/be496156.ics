@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270217-be496156@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Don Omar "The Last King World Tour" at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/don-omar-the-last-king-world-toronto-ont
+ ario-02-17-2027/event/100064D3C8F45ABA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/don-omar-the-last-king-
+ world-toronto-ontario-02-17-2027/event/100064D3C8F45ABA
+END:VEVENT
+END:VCALENDAR

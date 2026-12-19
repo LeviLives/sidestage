@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270506-8d2ead20@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:George Dalaras The Classics Tour at Meridian Hall
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/george-dalaras-live-in-concert-toronto-o
+ ntario-05-06-2027/event/10006537AA55881E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/george-dalaras-live-in-
+ concert-toronto-ontario-05-06-2027/event/10006537AA55881E
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-2db2ad73@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:License to Thrill: Music of James Bond at Meridian Arts Centre: 
+ George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/license-to-thrill-music-of-james-toronto
+ -ontario-01-23-2027/event/100064BE9AAEB01C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/license-to-thrill-music
+ -of-james-toronto-ontario-01-23-2027/event/100064BE9AAEB01C
+END:VEVENT
+END:VCALENDAR

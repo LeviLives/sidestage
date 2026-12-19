@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270112-703bca79@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Stella Lefty: Long Way Home Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/stella-lefty-long-way-home-tour-toronto-
+ ontario-01-12-2027/event/10006515C378AACF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/stella-lefty-long-way-h
+ ome-tour-toronto-ontario-01-12-2027/event/10006515C378AACF
+END:VEVENT
+END:VCALENDAR

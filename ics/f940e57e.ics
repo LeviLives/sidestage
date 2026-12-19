@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261230-f940e57e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Jeremy Fisher's Holiday Fam Jam at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-red-bird-jeremy-fisher-30-decembe
+ r-c40ad
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-red-bird-jeremy-
+ fisher-30-december-c40ad
+END:VEVENT
+END:VCALENDAR

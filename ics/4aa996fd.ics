@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270318-4aa996fd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Games We Play - "I Wish I Never Quit" US Tour at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketmaster.ca/event/Z7r9jZ1AAekbe
+DESCRIPTION:Listing: https://www.ticketmaster.ca/event/Z7r9jZ1AAekbe
+END:VEVENT
+END:VCALENDAR

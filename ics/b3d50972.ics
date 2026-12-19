@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270605-b3d50972@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Sunnyside Sessions with Marsh at Sunnyside Pavilion
+LOCATION:Sunnyside Pavilion\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/sunnyside-sessions-with-marsh-sunnysi
+ de-pavilion-tickets/14451064
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/sunnyside-sessions-w
+ ith-marsh-sunnyside-pavilion-tickets/14451064
+END:VEVENT
+END:VCALENDAR

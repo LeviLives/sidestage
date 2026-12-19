@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270416-2735a61f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Seven Spires & Aether Realm at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/seven-spires-aether-realm-the-garriso
+ n-tickets/15075973
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/seven-spires-aether-
+ realm-the-garrison-tickets/15075973
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270522-60ea46d6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Sydney Ross Mitchell at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://admitone.com/events/sydney-ross-mitchell-toronto-182996
+DESCRIPTION:Listing: https://admitone.com/events/sydney-ross-mitchell-to
+ ronto-182996
+END:VEVENT
+END:VCALENDAR

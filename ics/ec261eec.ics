@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-ec261eec@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Disco Bash at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/funk-rainbow-bistro-the-electric-compa
+ ny-31-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/funk-rainbow-bistro-t
+ he-electric-company-31-december
+END:VEVENT
+END:VCALENDAR

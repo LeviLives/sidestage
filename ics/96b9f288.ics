@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-96b9f288@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SEILER TRIO at Maureen Forrester Hall | Wilfrid Laurier Universi
+ ty
+LOCATION:Maureen Forrester Hall | Wilfrid Laurier University\, Waterloo\
+ , ON
+URL:https://www.ticketscene.ca/events/62270/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/62270/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270312-092f4d47@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Saints of Sickness Tour - Ventana & Deadly Apples at Ground 
+ Control
+LOCATION:Ground Control\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/the-saints-of-sickness-tour-ground-co
+ ntrol-tickets/14992863
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/the-saints-of-sickne
+ ss-tour-ground-control-tickets/14992863
+END:VEVENT
+END:VCALENDAR

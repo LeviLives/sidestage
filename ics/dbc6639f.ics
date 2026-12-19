@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270315-dbc6639f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:The Funeral Portrait - A Hex On The Nation at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-funeral-portrait-a-hex-on-toronto-on
+ tario-03-15-2027/event/1000655F4B9324FE
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-funeral-portrait-a-
+ hex-on-toronto-ontario-03-15-2027/event/1000655F4B9324FE
+END:VEVENT
+END:VCALENDAR

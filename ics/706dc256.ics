@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270401-706dc256@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Marc Anthony: THE LAST DANCE at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/marc-anthony-the-last-dance-toronto-onta
+ rio-04-01-2027/event/1000654ED0A53608
+DESCRIPTION:Listing: https://www.ticketmaster.ca/marc-anthony-the-last-d
+ ance-toronto-ontario-04-01-2027/event/1000654ED0A53608
+END:VEVENT
+END:VCALENDAR

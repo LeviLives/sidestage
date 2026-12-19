@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270126-2a81c33e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Richard Thompson & Band at Concert Hall
+LOCATION:Concert Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/richard-thompson-band-the-concert-hal
+ l-tickets/14365484
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/richard-thompson-ban
+ d-the-concert-hall-tickets/14365484
+END:VEVENT
+END:VCALENDAR

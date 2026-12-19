@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261220-324d337b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:The Diablo Manor X-mass Extravaganza! at Diablo Manor
+LOCATION:Diablo Manor\, Spencerville\, ON
+URL:https://www.ticketscene.ca/events/66501/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/66501/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270128-34b5e3c3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:DJ Meredith Marks at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dj-meredith-marks-toronto-ontario-01-28-
+ 2027/event/1000652BD7D67D1F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dj-meredith-marks-toron
+ to-ontario-01-28-2027/event/1000652BD7D67D1F
+END:VEVENT
+END:VCALENDAR

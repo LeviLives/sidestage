@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270212-f01c09e1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:NieR: Orchestra Concert 12026 [ YoRHa ] at Meridian Hall
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/nier-orchestra-concert-12026-yorha-toron
+ to-ontario-02-12-2027/event/100064748DC757A7
+DESCRIPTION:Listing: https://www.ticketmaster.ca/nier-orchestra-concert-
+ 12026-yorha-toronto-ontario-02-12-2027/event/100064748DC757A7
+END:VEVENT
+END:VCALENDAR

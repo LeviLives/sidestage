@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270303-fd502d9b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Cory Wong featuring dodie with special guest PREP at History Tor
+ onto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/cory-wong-featuring-dodie-with-special-t
+ oronto-ontario-03-03-2027/event/10006538A3BC7C24
+DESCRIPTION:Listing: https://www.ticketmaster.ca/cory-wong-featuring-dod
+ ie-with-special-toronto-ontario-03-03-2027/event/10006538A3BC7C24
+END:VEVENT
+END:VCALENDAR

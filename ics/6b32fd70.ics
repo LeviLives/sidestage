@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270210-6b32fd70@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART:20270210T190000
+DTEND:20270210T220000
+SUMMARY:Valley – Do You Need To Be Entertained? The Tour at London Music
+  Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/valley-do-you-need-to-be-entertai
+ ned-the-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/valley-do-you-ne
+ ed-to-be-entertained-the-tour/
+END:VEVENT
+END:VCALENDAR

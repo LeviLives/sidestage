@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270505-3089022d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Nathaniel Rateliff: Endless Horizon Tour at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.weare-inthefuture.com/tm-event/nathaniel-rateliff-endles
+ s-horizon-tour/
+DESCRIPTION:Listing: https://www.weare-inthefuture.com/tm-event/nathanie
+ l-rateliff-endless-horizon-tour/
+END:VEVENT
+END:VCALENDAR

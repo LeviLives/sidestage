@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270118-832df2a9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Them & I at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/them-i-toronto-ontario-01-18-2027/event/
+ 10006542DC153A47
+DESCRIPTION:Listing: https://www.ticketmaster.ca/them-i-toronto-ontario-
+ 01-18-2027/event/10006542DC153A47
+END:VEVENT
+END:VCALENDAR

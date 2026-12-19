@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270217-90ed49b3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Dexter and the Moonrocks: Friends That I Don't Like - Canadian T
+ our at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dexter-and-the-moonrocks-friends-that-to
+ ronto-ontario-02-17-2027/event/10006523A28B8194
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dexter-and-the-moonrock
+ s-friends-that-toronto-ontario-02-17-2027/event/10006523A28B8194
+END:VEVENT
+END:VCALENDAR

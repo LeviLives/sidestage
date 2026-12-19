@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270126-0ba45443@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:ALEXANDRA KAY - THE ONE WOMAN SHOW at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/alexandra-kay-the-one-woman-show-toronto
+ -ontario-01-26-2027/event/100065590316506D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/alexandra-kay-the-one-w
+ oman-show-toronto-ontario-01-26-2027/event/100065590316506D
+END:VEVENT
+END:VCALENDAR

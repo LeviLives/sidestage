@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270323-2ed8c889@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Boundaries at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/boundaries-toronto-ontario-03-23-2027/ev
+ ent/100065669D7FD910
+DESCRIPTION:Listing: https://www.ticketmaster.ca/boundaries-toronto-onta
+ rio-03-23-2027/event/100065669D7FD910
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270124-b6f7cb02@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Dancing with the Stars: Live! - 2027 Tour at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dancing-with-the-stars-live-2027-toronto
+ -ontario-01-24-2027/event/1000653CE43CF7B0
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dancing-with-the-stars-
+ live-2027-toronto-ontario-01-24-2027/event/1000653CE43CF7B0
+END:VEVENT
+END:VCALENDAR

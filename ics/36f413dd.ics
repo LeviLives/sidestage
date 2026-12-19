@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270129-36f413dd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:La Reezy at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://admitone.com/events/la-reezy-toronto-169448
+DESCRIPTION:Listing: https://admitone.com/events/la-reezy-toronto-169448
+END:VEVENT
+END:VCALENDAR

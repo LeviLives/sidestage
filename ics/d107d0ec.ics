@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270405-d107d0ec@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:The Backfires at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-backfires-toronto-ontario-04-05-2027
+ /event/1000656CDA4CD88C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-backfires-toronto-o
+ ntario-04-05-2027/event/1000656CDA4CD88C
+END:VEVENT
+END:VCALENDAR

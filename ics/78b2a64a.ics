@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270416-78b2a64a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Racing Mount Pleasant at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/racing-mount-pleasant-toronto-ontario-04
+ -16-2027/event/1000656D0C2C5C72
+DESCRIPTION:Listing: https://www.ticketmaster.ca/racing-mount-pleasant-t
+ oronto-ontario-04-16-2027/event/1000656D0C2C5C72
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270312-25082718@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:FOREVER K-POP - A celebration concert at Theatre at Great Canadi
+ an Toronto
+LOCATION:Theatre at Great Canadian Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/forever-kpop-a-celebration-concert-toron
+ to-ontario-03-12-2027/event/10006570C6B3C186
+DESCRIPTION:Listing: https://www.ticketmaster.ca/forever-kpop-a-celebrat
+ ion-concert-toronto-ontario-03-12-2027/event/10006570C6B3C186
+END:VEVENT
+END:VCALENDAR

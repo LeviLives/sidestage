@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-e38f32eb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:GZA and The Phunky Nomads at Bronson Centre
+LOCATION:Bronson Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/hip-hop-bronson-centre-gza-5-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/hip-hop-bronson-centr
+ e-gza-5-february
+END:VEVENT
+END:VCALENDAR

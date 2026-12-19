@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270421-7e54f4aa@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:BLOK3: Live in Toronto at Meridian Hall
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/blok3-live-in-toronto-toronto-ontario-04
+ -21-2027/event/10006578B6817A3A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/blok3-live-in-toronto-t
+ oronto-ontario-04-21-2027/event/10006578B6817A3A
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270319-8995ab4d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Declan J. Donovan at Adelaide Hall
+LOCATION:Adelaide Hall\, Toronto\, ON
+URL:https://admitone.com/events/declan-j-donovan-toronto-184178
+DESCRIPTION:Listing: https://admitone.com/events/declan-j-donovan-toront
+ o-184178
+END:VEVENT
+END:VCALENDAR

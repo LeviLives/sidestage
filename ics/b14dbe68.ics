@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270422-b14dbe68@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:James McMurtry and the Martial Law Review at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/james-mcmurtry-and-the-martial-the-ho
+ rseshoe-tavern-tickets/15068373
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/james-mcmurtry-and-t
+ he-martial-the-horseshoe-tavern-tickets/15068373
+END:VEVENT
+END:VCALENDAR

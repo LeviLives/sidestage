@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270318-4107e966@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Caroline Rose at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/caroline-rose-toronto-ontario-03-18-2027
+ /event/1000654F00812670
+DESCRIPTION:Listing: https://www.ticketmaster.ca/caroline-rose-toronto-o
+ ntario-03-18-2027/event/1000654F00812670
+END:VEVENT
+END:VCALENDAR

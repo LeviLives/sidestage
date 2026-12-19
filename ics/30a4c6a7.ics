@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270317-30a4c6a7@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:THROWN: UNWANTED NORTH AMERICA TOUR 2027 at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/thrown-unwanted-north-america-tour-2027-
+ toronto-ontario-03-17-2027/event/1000654F184383CF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/thrown-unwanted-north-a
+ merica-tour-2027-toronto-ontario-03-17-2027/event/1000654F184383CF
+END:VEVENT
+END:VCALENDAR

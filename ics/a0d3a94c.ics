@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270115-a0d3a94c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Andrew Packer at Comedy & Co.
+LOCATION:Comedy & Co.\, London\, ON
+URL:https://londonmusichall.com/events/andrew-packer-2/
+DESCRIPTION:Listing: https://londonmusichall.com/events/andrew-packer-2/
+END:VEVENT
+END:VCALENDAR

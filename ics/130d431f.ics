@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270820-130d431f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Sienna Spiro at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://admitone.com/events/sienna-spiro-toronto-181243
+DESCRIPTION:Listing: https://admitone.com/events/sienna-spiro-toronto-18
+ 1243
+END:VEVENT
+END:VCALENDAR

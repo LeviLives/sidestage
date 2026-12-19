@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270316-bb232d1f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Tommy Lefroy at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/tommy-lefroy-the-great-hall-tickets/1
+ 4383794
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/tommy-lefroy-the-gre
+ at-hall-tickets/14383794
+END:VEVENT
+END:VCALENDAR

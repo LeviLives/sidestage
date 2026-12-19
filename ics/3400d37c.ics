@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270404-3400d37c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Harsh 'O' Ullas - A Standup Solo By Harsh Gujral at Queen Elizab
+ eth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/harsh-gujral-toronto-176543
+DESCRIPTION:Listing: https://admitone.com/events/harsh-gujral-toronto-17
+ 6543
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270909-5a6428e2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:U2: The Greatest Show on Earth World Tour at Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON
+URL:https://www.ticketmaster.ca/u2-the-greatest-show-on-earth-toronto-on
+ tario-09-09-2027/event/10006577D87CABC5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/u2-the-greatest-show-on
+ -earth-toronto-ontario-09-09-2027/event/10006577D87CABC5
+END:VEVENT
+END:VCALENDAR

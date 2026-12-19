@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270313-d99289cb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Rose City Band at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/rose-city-band-the-horseshoe-tavern-t
+ ickets/14450604
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/rose-city-band-the-h
+ orseshoe-tavern-tickets/14450604
+END:VEVENT
+END:VCALENDAR

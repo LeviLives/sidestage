@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270420-38e0f758@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:The F16s - All Dogs Go To Heaven North America ?27 at Drake Unde
+ rground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-f16s-all-dogs-go-to-toronto-ontario-
+ 04-20-2027/event/10006553C2E68680
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-f16s-all-dogs-go-to
+ -toronto-ontario-04-20-2027/event/10006553C2E68680
+END:VEVENT
+END:VCALENDAR

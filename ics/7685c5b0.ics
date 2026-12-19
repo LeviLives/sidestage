@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270129-7685c5b0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Shrek Rave at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/shrek-rave-toronto-ontario-01-29-2027/ev
+ ent/100065739AE39BBF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/shrek-rave-toronto-onta
+ rio-01-29-2027/event/100065739AE39BBF
+END:VEVENT
+END:VCALENDAR

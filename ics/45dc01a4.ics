@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270201-45dc01a4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Ciarán - MOVED TO OPERA HOUSE at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ciaran-moved-to-opera-house-toronto-onta
+ rio-02-01-2027/event/10006565AA337043
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ciaran-moved-to-opera-h
+ ouse-toronto-ontario-02-01-2027/event/10006565AA337043
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270127-0046258c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:KatzPascale at Longboat Hall
+LOCATION:Longboat Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/katzpascale-longboat-hall-tickets/143
+ 13714
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/katzpascale-longboat
+ -hall-tickets/14313714
+END:VEVENT
+END:VCALENDAR

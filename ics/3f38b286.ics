@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270507-3f38b286@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Dominic Miller at Jane Mallett
+LOCATION:Jane Mallett\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dominic-miller-toronto-ontario-05-07-202
+ 7/event/10006573FBB31390
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dominic-miller-toronto-
+ ontario-05-07-2027/event/10006573FBB31390
+END:VEVENT
+END:VCALENDAR

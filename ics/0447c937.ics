@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270306-0447c937@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:JKYL & HYDE at System Saturdays at Rum Runners
+LOCATION:Rum Runners\, London\, ON
+URL:https://londonmusichall.com/events/jkyl-hyde-at-system-saturdays/
+DESCRIPTION:Listing: https://londonmusichall.com/events/jkyl-hyde-at-sys
+ tem-saturdays/
+END:VEVENT
+END:VCALENDAR

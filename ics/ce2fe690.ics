@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270316-ce2fe690@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Pink Martini at Roy Thomson Hall
+LOCATION:Roy Thomson Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/pink-martini-toronto-ontario-03-16-2027/
+ event/100064BCCF00AA87
+DESCRIPTION:Listing: https://www.ticketmaster.ca/pink-martini-toronto-on
+ tario-03-16-2027/event/100064BCCF00AA87
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270119-9c9eb32a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Presley Regier: Sensitive To The Room\, Sensitive To The Sound T
+ he Tour at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/presley-regier-sensitive-to-the-room-tor
+ onto-ontario-01-19-2027/event/100065639DB049B3
+DESCRIPTION:Listing: https://www.ticketmaster.ca/presley-regier-sensitiv
+ e-to-the-room-toronto-ontario-01-19-2027/event/100065639DB049B3
+END:VEVENT
+END:VCALENDAR

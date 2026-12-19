@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270419-1a453cdb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Cleo Sol - Gentlewoman Tour at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/cleo-sol-gentlewoman-tour-toronto-ontari
+ o-04-19-2027/event/10006538DDAFE8CA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/cleo-sol-gentlewoman-to
+ ur-toronto-ontario-04-19-2027/event/10006538DDAFE8CA
+END:VEVENT
+END:VCALENDAR

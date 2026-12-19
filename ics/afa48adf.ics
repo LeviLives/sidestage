@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270302-afa48adf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Vacations - Pursuit Of Anything Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/vacations-pursuit-of-anything-tour-toron
+ to-ontario-03-02-2027/event/1000653DEBACF9DE
+DESCRIPTION:Listing: https://www.ticketmaster.ca/vacations-pursuit-of-an
+ ything-tour-toronto-ontario-03-02-2027/event/1000653DEBACF9DE
+END:VEVENT
+END:VCALENDAR

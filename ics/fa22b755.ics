@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270116-fa22b755@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Dave Gunning at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-red-bird-dave-gunning-16-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-red-bird-dave-gu
+ nning-16-january
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270415-1348f544@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Chasing Abbey at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/chasing-abbey-toronto-ontario-04-15-2027
+ /event/1000652E986881DE
+DESCRIPTION:Listing: https://www.ticketmaster.ca/chasing-abbey-toronto-o
+ ntario-04-15-2027/event/1000652E986881DE
+END:VEVENT
+END:VCALENDAR

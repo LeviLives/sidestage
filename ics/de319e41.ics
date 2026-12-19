@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261220-de319e41@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:A Good Old Fashioned Christmas Showcase at Christ Church Bolton
+LOCATION:Christ Church Bolton\, BOLTON\, ON
+URL:https://www.ticketscene.ca/events/66622/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/66622/
+END:VEVENT
+END:VCALENDAR

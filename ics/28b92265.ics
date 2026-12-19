@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270311-28b92265@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Ashe: The Girl of Your Dreams Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ashe-the-girl-of-your-dreams-toronto-ont
+ ario-03-11-2027/event/10006553F080D040
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ashe-the-girl-of-your-d
+ reams-toronto-ontario-03-11-2027/event/10006553F080D040
+END:VEVENT
+END:VCALENDAR

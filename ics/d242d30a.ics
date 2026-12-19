@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270212-d242d30a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Backstreet Boys: Into The Millennium - Homecoming: Live in Canad
+ a at Rogers Centre
+LOCATION:Rogers Centre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/backstreet-boys-into-the-millennium-home
+ coming-toronto-ontario-02-12-2027/event/1000653E0472D695
+DESCRIPTION:Listing: https://www.ticketmaster.ca/backstreet-boys-into-th
+ e-millennium-homecoming-toronto-ontario-02-12-2027/event/1000653E0472D69
+ 5
+END:VEVENT
+END:VCALENDAR

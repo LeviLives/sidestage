@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270122-cc8effca@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Darren Frost at Hard Rock Hotel & Casino Ottawa
+LOCATION:Hard Rock Hotel & Casino Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa-darren-frost-22-
+ january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa
+ -darren-frost-22-january
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270718-181ca6ab@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Angine de Poitrine at RBC Amphitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/angine-de-poitrine-toronto-ontario-07-18
+ -2027/event/1000654FD5B0856A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/angine-de-poitrine-toro
+ nto-ontario-07-18-2027/event/1000654FD5B0856A
+END:VEVENT
+END:VCALENDAR

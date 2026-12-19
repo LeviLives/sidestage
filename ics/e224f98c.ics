@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-e224f98c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Q107 Presents Once Upon A Time - Paul James at Phoenix Concert
+LOCATION:Phoenix Concert\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/q107-presents-once-upon-a-the-phoenix
+ -concert-theatre-tickets/15085173
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/q107-presents-once-u
+ pon-a-the-phoenix-concert-theatre-tickets/15085173
+END:VEVENT
+END:VCALENDAR

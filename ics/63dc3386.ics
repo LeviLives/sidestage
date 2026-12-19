@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-63dc3386@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:A Very Hairy Merry Christmas Murder Mystery at Domino Theatre
+LOCATION:Domino Theatre\, Kingston\, ON
+URL:https://www.ticketscene.ca/events/66607/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/66607/
+END:VEVENT
+END:VCALENDAR

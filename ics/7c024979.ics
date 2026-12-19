@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270316-7c024979@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Westlife 25 - The Anniversary North American Tour at Scotiabank 
+ Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/westlife-25-the-anniversary-north-americ
+ an-toronto-ontario-03-16-2027/event/1000656BC3C8DD86
+DESCRIPTION:Listing: https://www.ticketmaster.ca/westlife-25-the-anniver
+ sary-north-american-toronto-ontario-03-16-2027/event/1000656BC3C8DD86
+END:VEVENT
+END:VCALENDAR

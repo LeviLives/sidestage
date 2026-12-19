@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270306-9800cdd6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Gabriel Jacoby - gutta child tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/gabriel-jacoby-gutta-child-tour-toronto-
+ ontario-03-06-2027/event/1000656F182E7E07
+DESCRIPTION:Listing: https://www.ticketmaster.ca/gabriel-jacoby-gutta-ch
+ ild-tour-toronto-ontario-03-06-2027/event/1000656F182E7E07
+END:VEVENT
+END:VCALENDAR

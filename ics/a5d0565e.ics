@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270612-a5d0565e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Scheherazade: Stories in Sound at Meridian Arts Centre: George W
+ eston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/scheherazade-stories-in-sound-toronto-on
+ tario-06-12-2027/event/100064BE9ABAB053
+DESCRIPTION:Listing: https://www.ticketmaster.ca/scheherazade-stories-in
+ -sound-toronto-ontario-06-12-2027/event/100064BE9ABAB053
+END:VEVENT
+END:VCALENDAR

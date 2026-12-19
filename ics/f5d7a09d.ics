@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-f5d7a09d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Candlelight Valentines: Classical Romance at Metropolitan Commun
+ ity Church of Toronto
+LOCATION:Metropolitan Community Church of Toronto\, Toronto\, ON
+URL:https://fever.pxf.io/c/6258866/1928078/16345?prodsku=271250&u=https%
+ 3A%2F%2Ffeverup.com%2Fm%2F271250&intsrc=APIG_15532
+DESCRIPTION:Listing: https://fever.pxf.io/c/6258866/1928078/16345?prodsk
+ u=271250&u=https%3A%2F%2Ffeverup.com%2Fm%2F271250&intsrc=APIG_15532
+END:VEVENT
+END:VCALENDAR

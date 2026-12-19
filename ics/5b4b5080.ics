@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270204-5b4b5080@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Ani Difranco at Bronson Centre
+LOCATION:Bronson Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-bronson-centre-ani-difranco-4-feb
+ ruary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-bronson-centre-a
+ ni-difranco-4-february
+END:VEVENT
+END:VCALENDAR

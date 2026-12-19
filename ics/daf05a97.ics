@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270508-daf05a97@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Delta Goodrem at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketmaster.ca/delta-goodrem-toronto-ontario-05-08-2027
+ /event/1000656AE347DFA0
+DESCRIPTION:Listing: https://www.ticketmaster.ca/delta-goodrem-toronto-o
+ ntario-05-08-2027/event/1000656AE347DFA0
+END:VEVENT
+END:VCALENDAR

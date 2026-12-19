@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270404-6bfb5264@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:VNV Nation - An Evening With at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/vnv-nation-an-evening-with-toronto-ontar
+ io-04-04-2027/event/1000634D26306DF2
+DESCRIPTION:Listing: https://www.ticketmaster.ca/vnv-nation-an-evening-w
+ ith-toronto-ontario-04-04-2027/event/1000634D26306DF2
+END:VEVENT
+END:VCALENDAR

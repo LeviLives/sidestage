@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270124-ae50c893@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Seb Lowe US 2027 at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/seb-lowe-us-2027-the-garrison-tickets
+ /14321694
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/seb-lowe-us-2027-the
+ -garrison-tickets/14321694
+END:VEVENT
+END:VCALENDAR

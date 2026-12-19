@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270427-49777d7a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Leon Bridges Presents: The Happiness Anytime Tour at Scotiabank 
+ Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/leon-bridges-presents-the-happiness-anyt
+ ime-toronto-ontario-04-27-2027/event/10006547B38C703E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/leon-bridges-presents-t
+ he-happiness-anytime-toronto-ontario-04-27-2027/event/10006547B38C703E
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270421-7f79dfad@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR at History Toron
+ to
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/tori-kelly-god-must-really-love-toronto-
+ ontario-04-21-2027/event/1000656D225F8EF9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/tori-kelly-god-must-rea
+ lly-love-toronto-ontario-04-21-2027/event/1000656D225F8EF9
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270211-2cbb3aa4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:SIMPLE PLAN: BIGGER THAN YOU THINK! Canada Tour at Canadian Tire
+  Centre
+LOCATION:Canadian Tire Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/pop-punk-canadian-tire-centre-simple-p
+ lan-11-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/pop-punk-canadian-tir
+ e-centre-simple-plan-11-february
+END:VEVENT
+END:VCALENDAR

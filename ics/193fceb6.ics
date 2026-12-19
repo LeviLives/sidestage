@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261220-193fceb6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Children's Christmas Party (Festa Das Criancas) at Our Lady of F
+ atima Parish
+LOCATION:Our Lady of Fatima Parish\, Kingston\, ON
+URL:https://www.ticketscene.ca/events/66584/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/66584/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261226-4081beb3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Bella Donna & Friends at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-rainbow-bistro-bella-donna-26-dec
+ ember
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-rainbow-bistro-b
+ ella-donna-26-december
+END:VEVENT
+END:VCALENDAR

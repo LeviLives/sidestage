@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270313-43e1c61a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Theory of a Deadman: The Northern Chaos Tour at Theatre at Great
+  Canadian Toronto
+LOCATION:Theatre at Great Canadian Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/silversun-pickups-tenterhooks-tour-toron
+ to-ontario-03-13-2027/event/10006564AD669F0E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/silversun-pickups-tente
+ rhooks-tour-toronto-ontario-03-13-2027/event/10006564AD669F0E
+END:VEVENT
+END:VCALENDAR

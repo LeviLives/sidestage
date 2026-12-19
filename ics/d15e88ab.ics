@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270307-d15e88ab@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Earth To Eve at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/earth-to-eve-toronto-ontario-03-07-2027/
+ event/10006553D39B9DF0
+DESCRIPTION:Listing: https://www.ticketmaster.ca/earth-to-eve-toronto-on
+ tario-03-07-2027/event/10006553D39B9DF0
+END:VEVENT
+END:VCALENDAR

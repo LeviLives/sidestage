@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270529-269043b5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Wicked: Part One in Concert at Meridian Hall
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/wicked-part-one-in-concert-toronto-ontar
+ io-05-29-2027/event/10006523F343448D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/wicked-part-one-in-conc
+ ert-toronto-ontario-05-29-2027/event/10006523F343448D
+END:VEVENT
+END:VCALENDAR

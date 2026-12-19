@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270228-c48ac528@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Katherine Li: I love you\, or whatever Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/katherine-li-i-love-you-or-toronto-ontar
+ io-02-28-2027/event/10006556DCE1367C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/katherine-li-i-love-you
+ -or-toronto-ontario-02-28-2027/event/10006556DCE1367C
+END:VEVENT
+END:VCALENDAR

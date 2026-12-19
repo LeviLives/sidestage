@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270526-e293217d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Carly Rae Jepsen: Day and Night Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/carly-rae-jepsen-day-and-night-toronto-o
+ ntario-05-26-2027/event/10006544C72C8970
+DESCRIPTION:Listing: https://www.ticketmaster.ca/carly-rae-jepsen-day-an
+ d-night-toronto-ontario-05-26-2027/event/10006544C72C8970
+END:VEVENT
+END:VCALENDAR

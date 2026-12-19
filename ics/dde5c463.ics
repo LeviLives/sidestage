@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-dde5c463@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:40 Years Of Keyboard Fantasies: The Music Of Beverly Glenn-Copel
+ and at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/40-years-of-keyboard-fantasies-the-toron
+ to-ontario-02-05-2027/event/100064CB91ADA0CB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/40-years-of-keyboard-fa
+ ntasies-the-toronto-ontario-02-05-2027/event/100064CB91ADA0CB
+END:VEVENT
+END:VCALENDAR

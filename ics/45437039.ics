@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-45437039@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Experience Joy! at Hard Rock Hotel & Casino Ottawa
+LOCATION:Hard Rock Hotel & Casino Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/dance-party-hard-rock-ottawa-joy-31-de
+ cember
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/dance-party-hard-rock
+ -ottawa-joy-31-december
+END:VEVENT
+END:VCALENDAR

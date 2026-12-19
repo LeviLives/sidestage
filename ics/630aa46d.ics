@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270515-630aa46d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:SERGIO GALLI (of Platinum Blonde) & THE BOX at Under the Neon Pa
+ lms at the El Mocambo
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/sergio-galli-of-platinum-blonde-under
+ -the-neon-palms-at-tickets/14433214
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/sergio-galli-of-plat
+ inum-blonde-under-the-neon-palms-at-tickets/14433214
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-03d95dcf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Caricature Drawing Workshop at Domino Theatre
+LOCATION:Domino Theatre\, Kingston\, ON
+URL:https://www.ticketscene.ca/events/66606/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/66606/
+END:VEVENT
+END:VCALENDAR

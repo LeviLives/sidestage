@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270302-b3b14cac@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Twin Temple - Doomed Lovers Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/twin-temple-doomed-lovers-tour-toronto-o
+ ntario-03-02-2027/event/1000653C190FA216
+DESCRIPTION:Listing: https://www.ticketmaster.ca/twin-temple-doomed-love
+ rs-tour-toronto-ontario-03-02-2027/event/1000653C190FA216
+END:VEVENT
+END:VCALENDAR

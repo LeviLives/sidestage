@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270507-61bcd7b9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Gurriers: Nobody's Coming to Save You Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/gurriers-nobodys-coming-to-save-you-toro
+ nto-ontario-05-07-2027/event/10006564AE199FCD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/gurriers-nobodys-coming
+ -to-save-you-toronto-ontario-05-07-2027/event/10006564AE199FCD
+END:VEVENT
+END:VCALENDAR

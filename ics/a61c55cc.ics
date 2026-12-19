@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-a61c55cc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pop/Rock Anthems: LIVE! w/ DMJ at House of Targ
+LOCATION:House of Targ\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/pop-house-of-targ-dmj-19-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/pop-house-of-targ-dmj
+ -19-december
+END:VEVENT
+END:VCALENDAR

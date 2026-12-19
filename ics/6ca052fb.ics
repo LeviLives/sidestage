@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270221-6ca052fb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Asaf Avidan at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/asaf-avidan-toronto-182010
+DESCRIPTION:Listing: https://admitone.com/events/asaf-avidan-toronto-182
+ 010
+END:VEVENT
+END:VCALENDAR

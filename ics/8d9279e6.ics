@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-8d9279e6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Andrea Bocelli at TD Coliseum
+LOCATION:TD Coliseum\, Hamilton\, ON
+URL:https://www.tdcoliseum.com/events/detail/andrea-bocelli26
+DESCRIPTION:Listing: https://www.tdcoliseum.com/events/detail/andrea-boc
+ elli26
+END:VEVENT
+END:VCALENDAR

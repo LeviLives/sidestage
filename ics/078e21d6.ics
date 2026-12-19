@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270222-078e21d6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Claud and the Live Music at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/claud-and-the-live-music-toronto-ontario
+ -02-22-2027/event/10006529BB3FC8C7
+DESCRIPTION:Listing: https://www.ticketmaster.ca/claud-and-the-live-musi
+ c-toronto-ontario-02-22-2027/event/10006529BB3FC8C7
+END:VEVENT
+END:VCALENDAR

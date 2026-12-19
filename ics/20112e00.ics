@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270305-20112e00@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Remi Wolf: The Mud Tour at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/remi-wolf-the-mud-tour-toronto-ontario-0
+ 3-05-2027/event/10006547EB618514
+DESCRIPTION:Listing: https://www.ticketmaster.ca/remi-wolf-the-mud-tour-
+ toronto-ontario-03-05-2027/event/10006547EB618514
+END:VEVENT
+END:VCALENDAR

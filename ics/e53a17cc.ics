@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270607-e53a17cc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:NATANYA - MORE ATTITUDE TOUR at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/natanya-more-attitude-tour-toronto-ontar
+ io-06-07-2027/event/10006579EED4E867
+DESCRIPTION:Listing: https://www.ticketmaster.ca/natanya-more-attitude-t
+ our-toronto-ontario-06-07-2027/event/10006579EED4E867
+END:VEVENT
+END:VCALENDAR

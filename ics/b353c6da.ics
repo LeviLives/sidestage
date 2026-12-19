@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270415-b353c6da@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Scott Bradlee's Postmodern Jukebox - The Future Is Vintage World
+  Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/scott-bradlees-postmodern-jukebox-the-fu
+ ture-toronto-ontario-04-15-2027/event/10006555D108CB2F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/scott-bradlees-postmode
+ rn-jukebox-the-future-toronto-ontario-04-15-2027/event/10006555D108CB2F
+END:VEVENT
+END:VCALENDAR

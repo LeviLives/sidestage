@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-4667d8b5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Emmet Cohen Trio at Meridian Arts Centre: George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/emmet-cohen-trio-toronto-ontario-03-20-2
+ 027/event/100064B24ECFE12C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/emmet-cohen-trio-toront
+ o-ontario-03-20-2027/event/100064B24ECFE12C
+END:VEVENT
+END:VCALENDAR

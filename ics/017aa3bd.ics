@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270522-017aa3bd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Cleopatrick at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/cleopatrick-toronto-ontario-05-22-2027/e
+ vent/10006547A0B7B58D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/cleopatrick-toronto-ont
+ ario-05-22-2027/event/10006547A0B7B58D
+END:VEVENT
+END:VCALENDAR

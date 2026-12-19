@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-99af04c1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Houndmouth: The Lordy Tour at HISTORY Ottawa
+LOCATION:HISTORY Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-history-ottawa-houndmouth-4-septe
+ mber-6c1ec
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-history-ottawa-h
+ oundmouth-4-september-6c1ec
+END:VEVENT
+END:VCALENDAR

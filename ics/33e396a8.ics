@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270317-33e396a8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Lake Street Dive - What About Flamingos? 2027 Tour at History To
+ ronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/lake-street-dive-what-about-flamingos-to
+ ronto-ontario-03-17-2027/event/10006554E217E8AD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/lake-street-dive-what-a
+ bout-flamingos-toronto-ontario-03-17-2027/event/10006554E217E8AD
+END:VEVENT
+END:VCALENDAR

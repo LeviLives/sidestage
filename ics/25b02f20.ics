@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-25b02f20@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Jon Bryant at Club SAW
+LOCATION:Club SAW\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-club-saw-jon-bryant-6-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-club-saw-jon-bry
+ ant-6-february
+END:VEVENT
+END:VCALENDAR

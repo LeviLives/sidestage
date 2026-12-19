@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270204-e2d3e45b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Toque at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/toque-the-horseshoe-tavern-tickets/14
+ 385624
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/toque-the-horseshoe-
+ tavern-tickets/14385624
+END:VEVENT
+END:VCALENDAR

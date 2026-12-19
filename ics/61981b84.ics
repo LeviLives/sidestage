@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270522-61981b84@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Agnes Obel at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/agnes-obel-toronto-ontario-05-22-2027/ev
+ ent/10006532B7F0BDBC
+DESCRIPTION:Listing: https://www.ticketmaster.ca/agnes-obel-toronto-onta
+ rio-05-22-2027/event/10006532B7F0BDBC
+END:VEVENT
+END:VCALENDAR

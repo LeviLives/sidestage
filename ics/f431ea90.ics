@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270926-f431ea90@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Tony Ann at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/tony-ann-toronto-ontario-09-26-2027/even
+ t/1000657BB8268F30
+DESCRIPTION:Listing: https://www.ticketmaster.ca/tony-ann-toronto-ontari
+ o-09-26-2027/event/1000657BB8268F30
+END:VEVENT
+END:VCALENDAR

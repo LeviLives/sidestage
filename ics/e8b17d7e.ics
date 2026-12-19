@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270122-e8b17d7e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:KOMPANY at NOIR (inside REBEL)
+LOCATION:NOIR (inside REBEL)\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/kompany-noir-inside-rebel-tickets/144
+ 25774
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/kompany-noir-inside-
+ rebel-tickets/14425774
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270412-ffdb75f8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Rikas North America 2027 at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketmaster.ca/rikas-north-america-2027-toronto-ontario
+ -04-12-2027/event/10006550DA5E37E4
+DESCRIPTION:Listing: https://www.ticketmaster.ca/rikas-north-america-202
+ 7-toronto-ontario-04-12-2027/event/10006550DA5E37E4
+END:VEVENT
+END:VCALENDAR

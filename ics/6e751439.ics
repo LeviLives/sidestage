@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-6e751439@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Swimming Paul - North America Tour 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/swimming-paul-north-america-tour-2027-to
+ ronto-ontario-02-06-2027/event/1000654629E76483
+DESCRIPTION:Listing: https://www.ticketmaster.ca/swimming-paul-north-ame
+ rica-tour-2027-toronto-ontario-02-06-2027/event/1000654629E76483
+END:VEVENT
+END:VCALENDAR

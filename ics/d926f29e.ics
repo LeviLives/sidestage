@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-d926f29e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Collette Savard Live! at The Robo Lounge
+LOCATION:The Robo Lounge\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-bar-robo-collette-savard-13-febru
+ ary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-bar-robo-collett
+ e-savard-13-february
+END:VEVENT
+END:VCALENDAR

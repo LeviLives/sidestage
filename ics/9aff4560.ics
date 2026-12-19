@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270122-9aff4560@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:KT Tunstall: 20th Anniversary "Eye To the Telescope" Tour at Dan
+ forth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/kt-tunstall-20th-anniversary-eye-to-toro
+ nto-ontario-01-22-2027/event/10006574938483A2
+DESCRIPTION:Listing: https://www.ticketmaster.ca/kt-tunstall-20th-annive
+ rsary-eye-to-toronto-ontario-01-22-2027/event/10006574938483A2
+END:VEVENT
+END:VCALENDAR

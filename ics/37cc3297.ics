@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270501-37cc3297@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Frank Turner & The Sleeping Souls: Last Evenings World Tour at H
+ istory Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/frank-turner-the-sleeping-souls-last-tor
+ onto-ontario-05-01-2027/event/10006554F39913D5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/frank-turner-the-sleepi
+ ng-souls-last-toronto-ontario-05-01-2027/event/10006554F39913D5
+END:VEVENT
+END:VCALENDAR

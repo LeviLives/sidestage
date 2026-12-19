@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270413-122b488a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Damascus Road Tour with Josiah Queen at Coca-Cola Coliseum
+LOCATION:Coca-Cola Coliseum\, Toronto\, ON
+URL:https://www.ticketmaster.ca/damascus-road-tour-with-josiah-queen-tor
+ onto-ontario-04-13-2027/event/10006521EF8BD3BF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/damascus-road-tour-with
+ -josiah-queen-toronto-ontario-04-13-2027/event/10006521EF8BD3BF
+END:VEVENT
+END:VCALENDAR

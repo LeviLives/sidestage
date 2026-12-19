@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270710-a6de2fcb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Ray LaMontagne - Trouble 20th Anniversary Tour at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ray-lamontagne-trouble-20th-anniversary-
+ tour-toronto-ontario-07-10-2027/event/1000625CF6AB543B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ray-lamontagne-trouble-
+ 20th-anniversary-tour-toronto-ontario-07-10-2027/event/1000625CF6AB543B
+END:VEVENT
+END:VCALENDAR

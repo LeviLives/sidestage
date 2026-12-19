@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270124-713143ea@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART:20270124T190000
+DTEND:20270124T220000
+SUMMARY:KT Tunstall: 20th Anniversary “Eye To the Telescope” Tour at Lon
+ don Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/kt-tunstall-20th-anniversary-eye-
+ to-the-telescope-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/kt-tunstall-20th
+ -anniversary-eye-to-the-telescope-tour/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270502-2a885b3f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:The Rock Orchestra by Candlelight at Slush Puppie Place
+LOCATION:Slush Puppie Place\, Kingston\, ON
+URL:https://www.slushpuppieplace.com/event/the-rock-orchestra-by-candlel
+ ight/
+DESCRIPTION:Listing: https://www.slushpuppieplace.com/event/the-rock-orc
+ hestra-by-candlelight/
+END:VEVENT
+END:VCALENDAR

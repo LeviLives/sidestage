@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270212-ffaa4bb5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Shrek Rave at 27 Club
+LOCATION:27 Club\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/dance-party-27-club-shrek-rave-12-febr
+ uary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/dance-party-27-club-s
+ hrek-rave-12-february
+END:VEVENT
+END:VCALENDAR

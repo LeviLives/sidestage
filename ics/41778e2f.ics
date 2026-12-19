@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270926-41778e2f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Fontaines D.C. at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/fontaines-dc-toronto-ontario-09-26-2027/
+ event/1000653DFBFA0976
+DESCRIPTION:Listing: https://www.ticketmaster.ca/fontaines-dc-toronto-on
+ tario-09-26-2027/event/1000653DFBFA0976
+END:VEVENT
+END:VCALENDAR

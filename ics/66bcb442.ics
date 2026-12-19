@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270225-66bcb442@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Death From Above 1979 - Private Lives Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/death-from-above-1979-private-lives-toro
+ nto-ontario-02-25-2027/event/1000649335517DAC
+DESCRIPTION:Listing: https://www.ticketmaster.ca/death-from-above-1979-p
+ rivate-lives-toronto-ontario-02-25-2027/event/1000649335517DAC
+END:VEVENT
+END:VCALENDAR

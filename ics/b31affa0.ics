@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-b31affa0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Christmas by Candlelight at Bronson Centre
+LOCATION:Bronson Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/classical-bronson-centre-19-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/classical-bronson-cen
+ tre-19-december
+END:VEVENT
+END:VCALENDAR

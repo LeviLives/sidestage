@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261223-b540a3f5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Thymes at The Rainbow at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-rainbow-bistro-the-thymes-23-dece
+ mber
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-rainbow-bistro-t
+ he-thymes-23-december
+END:VEVENT
+END:VCALENDAR

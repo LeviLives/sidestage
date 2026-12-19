@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270404-692dfa03@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Shayfer James - Distress Call\, Andromeda Tour 2027 at Lee's Pal
+ ace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/shayfer-james-distress-lees-palace-ti
+ ckets/14424424
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/shayfer-james-distre
+ ss-lees-palace-tickets/14424424
+END:VEVENT
+END:VCALENDAR

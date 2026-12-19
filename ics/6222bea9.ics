@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270531-6222bea9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Planet KPOP at Slush Puppie Place
+LOCATION:Slush Puppie Place\, Kingston\, ON
+URL:https://www.slushpuppieplace.com/event/planet-kpop/
+DESCRIPTION:Listing: https://www.slushpuppieplace.com/event/planet-kpop/
+END:VEVENT
+END:VCALENDAR

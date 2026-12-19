@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270208-2670c677@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Marian Hill ACT TWO: THE TOUR at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/marian-hill-act-two-the-the-great-hal
+ l-tickets/14310714
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/marian-hill-act-two-
+ the-the-great-hall-tickets/14310714
+END:VEVENT
+END:VCALENDAR

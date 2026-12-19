@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270410-c0a21770@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Cornelius Refractions North American Tour 2027 at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/cornelius-refractions-north-american-tou
+ r-2027-toronto-ontario-04-10-2027/event/10006550B664CB32
+DESCRIPTION:Listing: https://www.ticketmaster.ca/cornelius-refractions-n
+ orth-american-tour-2027-toronto-ontario-04-10-2027/event/10006550B664CB3
+ 2
+END:VEVENT
+END:VCALENDAR

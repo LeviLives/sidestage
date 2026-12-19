@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270329-573d8ad9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Ayra Starr: Starrgirl World Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ayra-starr-starrgirl-world-tour-toronto-
+ ontario-03-29-2027/event/10006546FCC6DAC9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ayra-starr-starrgirl-wo
+ rld-tour-toronto-ontario-03-29-2027/event/10006546FCC6DAC9
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270323-2735d47e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Skeete - Unfinished Business Tour at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/skeete-unfinished-business-tour-toronto-
+ ontario-03-23-2027/event/10006570DF04EDB0
+DESCRIPTION:Listing: https://www.ticketmaster.ca/skeete-unfinished-busin
+ ess-tour-toronto-ontario-03-23-2027/event/10006570DF04EDB0
+END:VEVENT
+END:VCALENDAR

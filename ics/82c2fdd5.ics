@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270421-82c2fdd5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Nothing But Thieves at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/nothing-but-thieves-the-stray-dogs-toron
+ to-ontario-04-21-2027/event/100064B6B65D232B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/nothing-but-thieves-the
+ -stray-dogs-toronto-ontario-04-21-2027/event/100064B6B65D232B
+END:VEVENT
+END:VCALENDAR

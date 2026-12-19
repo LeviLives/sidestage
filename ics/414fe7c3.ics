@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-414fe7c3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:An Odd Soul NYE featuring Keys N Krates\, Afrique Like Me\, Mave
+ s\, Sakiko Nagai and Lily at Standard Time
+LOCATION:Standard Time\, Toronto\, ON
+URL:https://ra.co/events/2577253
+DESCRIPTION:Listing: https://ra.co/events/2577253
+END:VEVENT
+END:VCALENDAR

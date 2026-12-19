@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270306-3fc9e40d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Sun Swagga Tour at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/bob-the-drag-queen-toronto-181242
+DESCRIPTION:Listing: https://admitone.com/events/bob-the-drag-queen-toro
+ nto-181242
+END:VEVENT
+END:VCALENDAR

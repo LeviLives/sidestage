@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270125-c3cbb525@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:The Story Of Ozzy Osbourne at Algonquin Commons Theatre
+LOCATION:Algonquin Commons Theatre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/metal-algonquin-commons-theatre-2027-0
+ 1-25
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/metal-algonquin-commo
+ ns-theatre-2027-01-25
+END:VEVENT
+END:VCALENDAR

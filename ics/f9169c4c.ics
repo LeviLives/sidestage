@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270406-f9169c4c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Vincent Lima at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/vincent-lima-toronto-ontario-04-06-2027/
+ event/10006553736C1CCB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/vincent-lima-toronto-on
+ tario-04-06-2027/event/10006553736C1CCB
+END:VEVENT
+END:VCALENDAR

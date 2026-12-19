@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270212-e9136b21@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantati
+ on at Coca-Cola Coliseum
+LOCATION:Coca-Cola Coliseum\, Toronto\, ON
+URL:https://www.ticketmaster.ca/meshuggah-the-fortyyear-anomaly-w-testam
+ ent-toronto-ontario-02-12-2027/event/10006554A59A5FE7
+DESCRIPTION:Listing: https://www.ticketmaster.ca/meshuggah-the-fortyyear
+ -anomaly-w-testament-toronto-ontario-02-12-2027/event/10006554A59A5FE7
+END:VEVENT
+END:VCALENDAR

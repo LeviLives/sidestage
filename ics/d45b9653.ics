@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-d45b9653@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Elliott BROOD at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/elliott-brood-the-horseshoe-tavern-ti
+ ckets/15056613
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/elliott-brood-the-ho
+ rseshoe-tavern-tickets/15056613
+END:VEVENT
+END:VCALENDAR

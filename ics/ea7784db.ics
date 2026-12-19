@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270430-ea7784db@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Shygirl - SWALLOW! LIVE at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/shygirl-swallow-live-toronto-ontario-04-
+ 30-2027/event/100065490085BF0B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/shygirl-swallow-live-to
+ ronto-ontario-04-30-2027/event/100065490085BF0B
+END:VEVENT
+END:VCALENDAR

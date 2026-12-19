@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270316-858cde45@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Wasia Project - Nocturne Live 2027 at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/wasia-project-nocturne-live-2027-toronto
+ -ontario-03-16-2027/event/10006531E16870A5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/wasia-project-nocturne-
+ live-2027-toronto-ontario-03-16-2027/event/10006531E16870A5
+END:VEVENT
+END:VCALENDAR

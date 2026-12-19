@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270209-b1a53eb8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART:20270209T190000
+DTEND:20270209T220000
+SUMMARY:SIMPLE PLAN: BIGGER THAN YOU THINK! Canada Tour at Slush Puppie 
+ Place
+LOCATION:Slush Puppie Place\, Kingston\, ON
+URL:https://www.slushpuppieplace.com/event/simple-plan-bigger-than-you-t
+ hink-canada-tour/
+DESCRIPTION:Listing: https://www.slushpuppieplace.com/event/simple-plan-
+ bigger-than-you-think-canada-tour/
+END:VEVENT
+END:VCALENDAR

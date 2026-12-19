@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270512-7c00b435@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Mass of the Fermenting Dregs at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/mass-of-the-fermenting-dregs-toronto-ont
+ ario-05-12-2027/event/10006504D69650BB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/mass-of-the-fermenting-
+ dregs-toronto-ontario-05-12-2027/event/10006504D69650BB
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270416-c8f426d6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:LEE AARON & ROUGH TRADE at Under the Neon Palms at the El Mocamb
+ o
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/lee-aaron-rough-trade-under-the-neon-
+ palms-at-tickets/14433204
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/lee-aaron-rough-trad
+ e-under-the-neon-palms-at-tickets/14433204
+END:VEVENT
+END:VCALENDAR

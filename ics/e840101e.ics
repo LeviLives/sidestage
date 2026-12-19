@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270130-e840101e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Refuse + Runaway Kit + Deer Fang at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/alternative-rainbow-bistro-refuse-30-j
+ anuary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/alternative-rainbow-b
+ istro-refuse-30-january
+END:VEVENT
+END:VCALENDAR

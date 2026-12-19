@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270601-db4f631a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:AUTHORITY ZERO & BELVEDERE MBBM Canadian Tour at Rum Runners
+LOCATION:Rum Runners\, London\, ON
+URL:https://londonmusichall.com/events/authority-zero-belvedere-mbbm-can
+ adian-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/authority-zero-b
+ elvedere-mbbm-canadian-tour/
+END:VEVENT
+END:VCALENDAR

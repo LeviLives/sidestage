@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-774dcd5f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Shakura S'Aida at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/r-b-national-arts-centre-shakura-s-aid
+ a-6-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/r-b-national-arts-cen
+ tre-shakura-s-aida-6-february
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270214-c9a11d75@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Strings From Paris at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/strings-from-paris-toronto-ontario-02-14
+ -2027/event/1000654E26F02FCF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/strings-from-paris-toro
+ nto-ontario-02-14-2027/event/1000654E26F02FCF
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-d17e4d38@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Houndmouth: The Lordy Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/houndmouth-the-lordy-tour-toronto-ontari
+ o-02-05-2027/event/1000649887C3A649
+DESCRIPTION:Listing: https://www.ticketmaster.ca/houndmouth-the-lordy-to
+ ur-toronto-ontario-02-05-2027/event/1000649887C3A649
+END:VEVENT
+END:VCALENDAR

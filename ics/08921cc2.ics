@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270121-08921cc2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Showman and Coole  - The Lonesome Ace Brothers at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/bluegrass-red-bird-showman-and-coole-2
+ 1-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/bluegrass-red-bird-sh
+ owman-and-coole-21-january
+END:VEVENT
+END:VCALENDAR

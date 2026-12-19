@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270227-dcdf2a0a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Angrybaby at 131 McCormack Street
+LOCATION:131 McCormack Street\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/angrybaby-131-mccormack-street-ticket
+ s/14450914?REFERRAL_ID=tmfeed
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/angrybaby-131-mccorm
+ ack-street-tickets/14450914?REFERRAL_ID=tmfeed
+END:VEVENT
+END:VCALENDAR

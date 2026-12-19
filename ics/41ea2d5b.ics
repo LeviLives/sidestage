@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261230-41ea2d5b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Erin Adair at Night Oat
+LOCATION:Night Oat\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-night-oat-erin-adair-30-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-night-oat-erin-a
+ dair-30-december
+END:VEVENT
+END:VCALENDAR

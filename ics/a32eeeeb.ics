@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270502-a32eeeeb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Frank Turner & The Sleeping Souls: Last Evenings World Tour at D
+ anforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/frank-turner-the-sleeping-souls-last-tor
+ onto-ontario-05-02-2027/event/10006570A0276BCD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/frank-turner-the-sleepi
+ ng-souls-last-toronto-ontario-05-02-2027/event/10006570A0276BCD
+END:VEVENT
+END:VCALENDAR

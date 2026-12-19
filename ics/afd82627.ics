@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270404-afd82627@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Death Cab for Cutie at History Ottawa
+LOCATION:History Ottawa\, Toronto\, ON
+URL:https://www.weare-inthefuture.com/tm-event/death-cab-for-cutie/
+DESCRIPTION:Listing: https://www.weare-inthefuture.com/tm-event/death-ca
+ b-for-cutie/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270602-ef33414b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Kings of Leon at RBC Amphitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/kings-of-leon-toronto-ontario-06-02-2027
+ /event/1000656470D028EE
+DESCRIPTION:Listing: https://www.ticketmaster.ca/kings-of-leon-toronto-o
+ ntario-06-02-2027/event/1000656470D028EE
+END:VEVENT
+END:VCALENDAR

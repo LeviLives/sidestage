@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270305-38c32321@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Two Lanes at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/two-lanes-toronto-ontario-03-05-2027/eve
+ nt/1000655D7DEA2802
+DESCRIPTION:Listing: https://www.ticketmaster.ca/two-lanes-toronto-ontar
+ io-03-05-2027/event/1000655D7DEA2802
+END:VEVENT
+END:VCALENDAR

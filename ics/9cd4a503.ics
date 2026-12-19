@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270314-9cd4a503@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Thao at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/thao-the-great-hall-tickets/14322854
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/thao-the-great-hall-
+ tickets/14322854
+END:VEVENT
+END:VCALENDAR

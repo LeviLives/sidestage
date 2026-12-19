@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270305-271df418@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:The Blushing Brides at Under the Neon Palms at the El Mocambo
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/the-blushing-brides-under-the-neon-pa
+ lms-at-tickets/14413654
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/the-blushing-brides-
+ under-the-neon-palms-at-tickets/14413654
+END:VEVENT
+END:VCALENDAR

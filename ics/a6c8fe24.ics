@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270121-a6c8fe24@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Sad Girl Café at GigSpace
+LOCATION:GigSpace\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/storytelling-gigspace-sad-girl-caf-21-
+ january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/storytelling-gigspace
+ -sad-girl-caf-21-january
+END:VEVENT
+END:VCALENDAR

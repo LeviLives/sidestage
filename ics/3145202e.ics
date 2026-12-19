@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270115-3145202e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Canada ADP Event - DO NOT PURCHASE at QPWZL National Events - TO
+ R
+LOCATION:QPWZL National Events - TOR\, Toronto\, ON
+URL:https://www.ticketmaster.ca/canada-adp-event-do-not-purchase-toronto
+ -ontario-01-15-2027/event/10006329E1394AB9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/canada-adp-event-do-not
+ -purchase-toronto-ontario-01-15-2027/event/10006329E1394AB9
+END:VEVENT
+END:VCALENDAR

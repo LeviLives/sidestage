@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-3b2b3393@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve 2027 Disco Fever Party at Hard Rock Hotel & Casin
+ o Ottawa
+LOCATION:Hard Rock Hotel & Casino Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/dance-party-hard-rock-ottawa-disco-fev
+ er-party-31-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/dance-party-hard-rock
+ -ottawa-disco-fever-party-31-december
+END:VEVENT
+END:VCALENDAR

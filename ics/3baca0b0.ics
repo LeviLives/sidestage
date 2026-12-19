@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270302-3baca0b0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Polyphia: BE NOT AFRAID World Tour at Theatre at Great Canadian 
+ Toronto
+LOCATION:Theatre at Great Canadian Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/polyphia-be-not-afraid-world-tour-toront
+ o-ontario-03-02-2027/event/100064CBB9F84344
+DESCRIPTION:Listing: https://www.ticketmaster.ca/polyphia-be-not-afraid-
+ world-tour-toronto-ontario-03-02-2027/event/100064CBB9F84344
+END:VEVENT
+END:VCALENDAR

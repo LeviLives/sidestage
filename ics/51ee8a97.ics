@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270412-51ee8a97@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Helena Deland with Special Guests at Longboat Hall
+LOCATION:Longboat Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/helena-deland-with-special-guests-lon
+ gboat-hall-tickets/14356664
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/helena-deland-with-s
+ pecial-guests-longboat-hall-tickets/14356664
+END:VEVENT
+END:VCALENDAR

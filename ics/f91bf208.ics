@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270508-f91bf208@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:TWRP: The ACTION SEQUENCE TOUR at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/twrp-the-action-sequence-tour-toronto-on
+ tario-05-08-2027/event/1000656248C22DFD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/twrp-the-action-sequenc
+ e-tour-toronto-ontario-05-08-2027/event/1000656248C22DFD
+END:VEVENT
+END:VCALENDAR

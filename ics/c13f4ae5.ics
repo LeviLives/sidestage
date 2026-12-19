@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270106-c13f4ae5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Same Time Tomorrow? at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-rainbow-bistro-same-time-tomorrow
+ -6-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-rainbow-bistro-s
+ ame-time-tomorrow-6-january
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270416-79975a42@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Hotel Mira w/ Con The Artist at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/hotel-mira-w-con-the-artist-toronto-onta
+ rio-04-16-2027/event/10006564BDFCB6E3
+DESCRIPTION:Listing: https://www.ticketmaster.ca/hotel-mira-w-con-the-ar
+ tist-toronto-ontario-04-16-2027/event/10006564BDFCB6E3
+END:VEVENT
+END:VCALENDAR

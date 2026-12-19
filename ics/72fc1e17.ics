@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270219-72fc1e17@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Romare Live at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/romare-live-toronto-ontario-02-19-2027/e
+ vent/10006532B5F2B9A1
+DESCRIPTION:Listing: https://www.ticketmaster.ca/romare-live-toronto-ont
+ ario-02-19-2027/event/10006532B5F2B9A1
+END:VEVENT
+END:VCALENDAR

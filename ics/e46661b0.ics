@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270506-e46661b0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Stewart Copeland: Police Deranged at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/stewart-copeland-police-deranged-toronto
+ -ontario-05-06-2027/event/10006569D9E89AE3
+DESCRIPTION:Listing: https://www.ticketmaster.ca/stewart-copeland-police
+ -deranged-toronto-ontario-05-06-2027/event/10006569D9E89AE3
+END:VEVENT
+END:VCALENDAR

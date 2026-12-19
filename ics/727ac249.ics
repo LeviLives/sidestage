@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270616-727ac249@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:"SALUT!" Julien Dassin sings Joe Dassin! - Greatest Hits at Elgi
+ n & Winter Garden Theatres
+LOCATION:Elgin & Winter Garden Theatres\, Toronto\, ON
+URL:https://www.ticketmaster.ca/salut-julien-dassin-sings-joe-dassin-tor
+ onto-ontario-06-16-2027/event/10006555D0D9CAE4
+DESCRIPTION:Listing: https://www.ticketmaster.ca/salut-julien-dassin-sin
+ gs-joe-dassin-toronto-ontario-06-16-2027/event/10006555D0D9CAE4
+END:VEVENT
+END:VCALENDAR

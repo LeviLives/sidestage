@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270129-1bd141d5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Crazy Babies at Rockpile Rock Bar
+LOCATION:Rockpile Rock Bar\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/crazy-babies-rockpile-rock-bar-ticket
+ s/15071823
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/crazy-babies-rockpil
+ e-rock-bar-tickets/15071823
+END:VEVENT
+END:VCALENDAR

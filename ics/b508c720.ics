@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270307-b508c720@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:sophia stel: the greatest tour of all time at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/sophia-stel-the-greatest-tour-of-toronto
+ -ontario-03-07-2027/event/1000655E91D656BD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/sophia-stel-the-greates
+ t-tour-of-toronto-ontario-03-07-2027/event/1000655E91D656BD
+END:VEVENT
+END:VCALENDAR

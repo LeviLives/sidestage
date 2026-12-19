@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270417-46797e43@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Silkroad Ensemble featuring Cécile McLorin Salvant at Meridian A
+ rts Centre: George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/silkroad-ensemble-featuring-cecile-mclor
+ in-salvant-toronto-ontario-04-17-2027/event/100064B250CFE34E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/silkroad-ensemble-featu
+ ring-cecile-mclorin-salvant-toronto-ontario-04-17-2027/event/100064B250C
+ FE34E
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261227-a047408d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Super Awesome Christmas House Party at Art House Cafe
+LOCATION:Art House Cafe\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/ska-art-house-cafe-your-girlfriend-27-
+ december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/ska-art-house-cafe-yo
+ ur-girlfriend-27-december
+END:VEVENT
+END:VCALENDAR

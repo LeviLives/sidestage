@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270510-19be45fb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:The Hu & Apocalyptica at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/the-hu-apocalyptica/
+DESCRIPTION:Listing: https://londonmusichall.com/events/the-hu-apocalypt
+ ica/
+END:VEVENT
+END:VCALENDAR

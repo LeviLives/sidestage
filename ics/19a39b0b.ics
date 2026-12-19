@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270214-19a39b0b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Your Name: A Symphonic Soirée at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/toronto-pops-orchestra-toronto-183465
+DESCRIPTION:Listing: https://admitone.com/events/toronto-pops-orchestra-
+ toronto-183465
+END:VEVENT
+END:VCALENDAR

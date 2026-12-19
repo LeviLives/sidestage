@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270225-edd9938e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:renforshort: Meet Me In The Lobby Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/renforshort-meet-me-in-the-lobby-toronto
+ -ontario-02-25-2027/event/10006563C61E7E73
+DESCRIPTION:Listing: https://www.ticketmaster.ca/renforshort-meet-me-in-
+ the-lobby-toronto-ontario-02-25-2027/event/10006563C61E7E73
+END:VEVENT
+END:VCALENDAR

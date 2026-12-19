@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270216-54af695c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:A Conversation with Larry David Special Guest Moderator Cazzie D
+ avid at Meridian Hall
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://admitone.com/events/larry-david-184521
+DESCRIPTION:Listing: https://admitone.com/events/larry-david-184521
+END:VEVENT
+END:VCALENDAR

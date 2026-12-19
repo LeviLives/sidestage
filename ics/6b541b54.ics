@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-6b541b54@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Yamato Drummers of Japan at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/yamato-drummers-of-japan-toronto-ontario
+ -02-05-2027/event/100064B5853768F9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/yamato-drummers-of-japa
+ n-toronto-ontario-02-05-2027/event/100064B5853768F9
+END:VEVENT
+END:VCALENDAR

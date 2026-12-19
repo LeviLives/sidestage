@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-e5021bf3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Julian Taylor at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-red-bird-julian-taylor-5-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-red-bird-julian-
+ taylor-5-february
+END:VEVENT
+END:VCALENDAR

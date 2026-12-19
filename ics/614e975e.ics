@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270319-614e975e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Zainab Johnson at Royal
+LOCATION:Royal\, Toronto\, ON
+URL:https://admitone.com/events/zainab-johnson-toronto-179484
+DESCRIPTION:Listing: https://admitone.com/events/zainab-johnson-toronto-
+ 179484
+END:VEVENT
+END:VCALENDAR

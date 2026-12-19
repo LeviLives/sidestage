@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270124-09f91a97@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:MERIDIAN VEIL + UNREQVITED + SERENE DARK at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/metal-rainbow-bistro-meridian-veil-24-
+ january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/metal-rainbow-bistro-
+ meridian-veil-24-january
+END:VEVENT
+END:VCALENDAR

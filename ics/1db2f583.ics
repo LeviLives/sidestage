@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270515-1db2f583@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Small Town Murder at Elgin
+LOCATION:Elgin\, Toronto\, ON
+URL:https://admitone.com/events/small-town-murder-toronto-184817
+DESCRIPTION:Listing: https://admitone.com/events/small-town-murder-toron
+ to-184817
+END:VEVENT
+END:VCALENDAR

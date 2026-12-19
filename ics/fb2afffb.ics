@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270115-fb2afffb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:GLEE NIGHT at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/glee-night-lees-palace-tickets/144110
+ 34
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/glee-night-lees-pala
+ ce-tickets/14411034
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-3e15b351@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:CYCLOPS at NOIR (inside REBEL)
+LOCATION:NOIR (inside REBEL)\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/cyclops-noir-inside-rebel-tickets/143
+ 77894
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/cyclops-noir-inside-
+ rebel-tickets/14377894
+END:VEVENT
+END:VCALENDAR

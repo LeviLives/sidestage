@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270326-71e6d488@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Power Trip at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/power-trip-toronto-ontario-03-26-2027/ev
+ ent/1000656CD038C929
+DESCRIPTION:Listing: https://www.ticketmaster.ca/power-trip-toronto-onta
+ rio-03-26-2027/event/1000656CD038C929
+END:VEVENT
+END:VCALENDAR

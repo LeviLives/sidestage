@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270321-263342bb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Danielle Ponder at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/danielle-ponder-toronto-ontario-03-21-20
+ 27/event/10006549EB9687FA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/danielle-ponder-toronto
+ -ontario-03-21-2027/event/10006549EB9687FA
+END:VEVENT
+END:VCALENDAR

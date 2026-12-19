@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270327-1acdce4d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Kenny Wayne Shepherd at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/kenny-wayne-shepherd-toronto-ontario-03-
+ 27-2027/event/1000652FC0DB4810
+DESCRIPTION:Listing: https://www.ticketmaster.ca/kenny-wayne-shepherd-to
+ ronto-ontario-03-27-2027/event/1000652FC0DB4810
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261226-f225cd13@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:The C.A. & Sonny Show at Irene's Pub
+LOCATION:Irene's Pub\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/pop-irenes-c-a-sonny-26-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/pop-irenes-c-a-sonny-
+ 26-december
+END:VEVENT
+END:VCALENDAR

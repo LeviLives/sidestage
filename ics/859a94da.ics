@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270130-859a94da@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Q107 Presents Once Upon A Time - Supersonic at Phoenix Concert
+LOCATION:Phoenix Concert\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/q107-presents-once-upon-a-the-phoenix
+ -concert-theatre-tickets/15085283
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/q107-presents-once-u
+ pon-a-the-phoenix-concert-theatre-tickets/15085283
+END:VEVENT
+END:VCALENDAR

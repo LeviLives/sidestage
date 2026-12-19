@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-bd0f64aa@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NU FAMILY VALUES: Nu Metal Night at Hard Luck Bar - Jan 23 2027 
+ at Hard Luck Bar
+LOCATION:Hard Luck Bar\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/nu-family-values-nu-metal-hard-luck-b
+ ar-tickets/14445854
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/nu-family-values-nu-
+ metal-hard-luck-bar-tickets/14445854
+END:VEVENT
+END:VCALENDAR

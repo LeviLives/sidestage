@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270226-468acc55@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Illusionize at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/illusionize-toronto-ontario-02-26-2027/e
+ vent/10006562CF2A89A1
+DESCRIPTION:Listing: https://www.ticketmaster.ca/illusionize-toronto-ont
+ ario-02-26-2027/event/10006562CF2A89A1
+END:VEVENT
+END:VCALENDAR

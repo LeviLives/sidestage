@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270426-1de3cbb2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:THE WOMBATS - A Guide to Love Loss And Desperation 20th Annivers
+ ary at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-wombats-a-guide-to-love-toronto-onta
+ rio-04-26-2027/event/1000654F207B97EB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-wombats-a-guide-to-
+ love-toronto-ontario-04-26-2027/event/1000654F207B97EB
+END:VEVENT
+END:VCALENDAR

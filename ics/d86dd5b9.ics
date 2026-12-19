@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270122-d86dd5b9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:April Wine with Andy Curran at Hard Rock Hotel & Casino Ottawa
+LOCATION:Hard Rock Hotel & Casino Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa-april-wine-22-ja
+ nuary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa
+ -april-wine-22-january
+END:VEVENT
+END:VCALENDAR

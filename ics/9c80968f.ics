@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270315-9c80968f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Dashboard Confessional - Unplugged 25th Anniversary at Massey Ha
+ ll
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dashboard-confessional-unplugged-25th-an
+ niversary-toronto-ontario-03-15-2027/event/10006565BAD3866D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dashboard-confessional-
+ unplugged-25th-anniversary-toronto-ontario-03-15-2027/event/10006565BAD3
+ 866D
+END:VEVENT
+END:VCALENDAR

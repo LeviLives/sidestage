@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270307-f8560b39@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Hey Rosetta! at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/hey-rosetta-toronto-ontario-03-07-2027/e
+ vent/10006537056E4F98
+DESCRIPTION:Listing: https://www.ticketmaster.ca/hey-rosetta-toronto-ont
+ ario-03-07-2027/event/10006537056E4F98
+END:VEVENT
+END:VCALENDAR

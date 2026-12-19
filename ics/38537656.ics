@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270214-38537656@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/kenshi-yonezu-20262027-world-tour-ghost-
+ toronto-ontario-02-14-2027/event/10006548B802F33E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/kenshi-yonezu-20262027-
+ world-tour-ghost-toronto-ontario-02-14-2027/event/10006548B802F33E
+END:VEVENT
+END:VCALENDAR

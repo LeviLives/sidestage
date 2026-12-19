@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270214-6bc184f1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Fiesta sinfónica at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/classical-national-arts-centre-nac-orc
+ hestra-14-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/classical-national-ar
+ ts-centre-nac-orchestra-14-february
+END:VEVENT
+END:VCALENDAR

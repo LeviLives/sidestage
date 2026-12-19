@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270403-3068d8f3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Vlad Holiday at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/vlad-holiday-drake-underground-ticket
+ s/14363154
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/vlad-holiday-drake-u
+ nderground-tickets/14363154
+END:VEVENT
+END:VCALENDAR

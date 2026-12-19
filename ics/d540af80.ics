@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-d540af80@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Forbidden Fruits: a sapphic new year's eve at Club SAW
+LOCATION:Club SAW\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/dance-party-club-saw-be-proud-producti
+ ons-31-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/dance-party-club-saw-
+ be-proud-productions-31-december
+END:VEVENT
+END:VCALENDAR

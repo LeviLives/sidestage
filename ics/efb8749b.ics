@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270725-efb8749b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:The Teskey Brothers and Durand Jones & The Indications at RBC Am
+ phitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-teskey-brothers-and-durand-jones-tor
+ onto-ontario-07-25-2027/event/1000656A3C6890E7
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-teskey-brothers-and
+ -durand-jones-toronto-ontario-07-25-2027/event/1000656A3C6890E7
+END:VEVENT
+END:VCALENDAR

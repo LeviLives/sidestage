@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270322-819eae89@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Beast In Black at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/beast-in-black-toronto-ontario-03-22-202
+ 7/event/10006553E072B4B4
+DESCRIPTION:Listing: https://www.ticketmaster.ca/beast-in-black-toronto-
+ ontario-03-22-2027/event/10006553E072B4B4
+END:VEVENT
+END:VCALENDAR

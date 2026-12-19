@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-8fe3fdfe@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:The Harbour Tour - Jon Bryant at Paradise
+LOCATION:Paradise\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/the-harbour-tour-paradise-theatre-tic
+ kets/14437014
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/the-harbour-tour-par
+ adise-theatre-tickets/14437014
+END:VEVENT
+END:VCALENDAR

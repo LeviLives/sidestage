@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-47c02776@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Siavash Shams Live In Toronto at Meridian Arts Centre: George We
+ ston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/siavash-shams-live-in-toronto-toronto-on
+ tario-12-19-2026/event/10006556BEEEE212
+DESCRIPTION:Listing: https://www.ticketmaster.ca/siavash-shams-live-in-t
+ oronto-toronto-ontario-12-19-2026/event/10006556BEEEE212
+END:VEVENT
+END:VCALENDAR

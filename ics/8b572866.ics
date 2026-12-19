@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270330-8b572866@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Niall Horan: Dinner Party Live On Tour at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/niall-horan-dinner-party-live-on-toronto
+ -ontario-03-30-2027/event/100064A6CA091FAD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/niall-horan-dinner-part
+ y-live-on-toronto-ontario-03-30-2027/event/100064A6CA091FAD
+END:VEVENT
+END:VCALENDAR

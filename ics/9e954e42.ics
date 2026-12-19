@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270513-9e954e42@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Snotty Nose Rez Kids - Daddy's Home Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/snotty-nose-rez-kids-daddys-home-toronto
+ -ontario-05-13-2027/event/1000656A955868FA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/snotty-nose-rez-kids-da
+ ddys-home-toronto-ontario-05-13-2027/event/1000656A955868FA
+END:VEVENT
+END:VCALENDAR

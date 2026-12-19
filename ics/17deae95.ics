@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270516-17deae95@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Shadow of Intent - Reclaimer 10th Anniversary North American Tou
+ r at Concert Hall
+LOCATION:Concert Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/shadow-of-intent-the-concert-hall-tic
+ kets/15079593
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/shadow-of-intent-the
+ -concert-hall-tickets/15079593
+END:VEVENT
+END:VCALENDAR

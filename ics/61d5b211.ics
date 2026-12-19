@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270314-61d5b211@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ANNA SHOEMAKER - THE BACK TO PENNSYLVANIA TOUR at Drake Undergro
+ und
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/anna-shoemaker-the-back-to-pennsylvania-
+ toronto-ontario-03-14-2027/event/10006529D0010CA7
+DESCRIPTION:Listing: https://www.ticketmaster.ca/anna-shoemaker-the-back
+ -to-pennsylvania-toronto-ontario-03-14-2027/event/10006529D0010CA7
+END:VEVENT
+END:VCALENDAR

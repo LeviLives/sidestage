@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270418-09ee6724@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:The Sound of Spring: Beethoven\, Elgar\, Ho at Meridian Arts Cen
+ tre: George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-sound-of-spring-beethoven-elgar-toro
+ nto-ontario-04-18-2027/event/100064BE9AB6B040
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-sound-of-spring-bee
+ thoven-elgar-toronto-ontario-04-18-2027/event/100064BE9AB6B040
+END:VEVENT
+END:VCALENDAR

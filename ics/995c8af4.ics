@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270813-995c8af4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Joshua Slone at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/joshua-slone-toronto-ontario-08-13-2027/
+ event/1000657BA58B761F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/joshua-slone-toronto-on
+ tario-08-13-2027/event/1000657BA58B761F
+END:VEVENT
+END:VCALENDAR

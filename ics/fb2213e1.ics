@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270409-fb2213e1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:ROYAL BLOOD: North America 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/royal-blood-north-america-2027-toronto-o
+ ntario-04-09-2027/event/1000655F2657F1C9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/royal-blood-north-ameri
+ ca-2027-toronto-ontario-04-09-2027/event/1000655F2657F1C9
+END:VEVENT
+END:VCALENDAR

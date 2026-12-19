@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270122-e6e08c0f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Ninajirachi's I Love My Computer and It Loves Me Tour at History
+  Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ninajirachis-i-love-my-computer-and-toro
+ nto-ontario-01-22-2027/event/10006531B741DA87
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ninajirachis-i-love-my-
+ computer-and-toronto-ontario-01-22-2027/event/10006531B741DA87
+END:VEVENT
+END:VCALENDAR

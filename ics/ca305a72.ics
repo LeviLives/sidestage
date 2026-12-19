@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270325-ca305a72@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:SZN4: I Fear Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/szn4-i-fear-tour-toronto-ontario-03-25-2
+ 027/event/100065770057E443
+DESCRIPTION:Listing: https://www.ticketmaster.ca/szn4-i-fear-tour-toront
+ o-ontario-03-25-2027/event/100065770057E443
+END:VEVENT
+END:VCALENDAR

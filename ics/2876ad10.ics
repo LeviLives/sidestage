@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270409-2876ad10@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Trans-Canada Highwaymen at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/trans-canada-highwaymen-stephen-p
+ age-more-berg-chris-murphy-craig-northey/
+DESCRIPTION:Listing: https://londonmusichall.com/events/trans-canada-hig
+ hwaymen-stephen-page-more-berg-chris-murphy-craig-northey/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270108-9211aa85@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:The Escapist Music + Picnic For Two live at Avant Garde Bar\, Ot
+ tawa at Avant-Garde Bar
+LOCATION:Avant-Garde Bar\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/alternative-avant-garde-bar-the-escapi
+ st-music-8-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/alternative-avant-gar
+ de-bar-the-escapist-music-8-january
+END:VEVENT
+END:VCALENDAR

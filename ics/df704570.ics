@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270117-df704570@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:KIRK MACDONALD With Pat Bianchi & Bernd Reiter at The Robo Loung
+ e
+LOCATION:The Robo Lounge\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-bar-robo-kirk-macdonald-17-januar
+ y
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-bar-robo-kirk-ma
+ cdonald-17-january
+END:VEVENT
+END:VCALENDAR

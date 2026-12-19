@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261230-d7cd8354@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Odd Mob at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/odd-mob-toronto-ontario-12-30-2026/event
+ /10006545AA1E976C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/odd-mob-toronto-ontario
+ -12-30-2026/event/10006545AA1E976C
+END:VEVENT
+END:VCALENDAR

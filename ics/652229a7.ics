@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270415-652229a7@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Melrose Avenue: The 50 Shades of G'Day Tour at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/melrose-avenue-the-50-shades-lees-pal
+ ace-tickets/15055773
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/melrose-avenue-the-5
+ 0-shades-lees-palace-tickets/15055773
+END:VEVENT
+END:VCALENDAR

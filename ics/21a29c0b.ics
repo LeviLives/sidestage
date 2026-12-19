@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270408-21a29c0b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Gustavo Santaolalla Ronroco North America Tour 2027 at Meridian 
+ Arts Centre: George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/gustavo-santaolalla-ronroco-north-americ
+ a-tour-toronto-ontario-04-08-2027/event/1000653CD5E4D9AC
+DESCRIPTION:Listing: https://www.ticketmaster.ca/gustavo-santaolalla-ron
+ roco-north-america-tour-toronto-ontario-04-08-2027/event/1000653CD5E4D9A
+ C
+END:VEVENT
+END:VCALENDAR

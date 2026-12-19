@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270311-ffb1f5b5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Cigarettes @ Sunset at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/cigarettes-sunset-toronto-ontario-03-11-
+ 2027/event/1000656DAB569071
+DESCRIPTION:Listing: https://www.ticketmaster.ca/cigarettes-sunset-toron
+ to-ontario-03-11-2027/event/1000656DAB569071
+END:VEVENT
+END:VCALENDAR

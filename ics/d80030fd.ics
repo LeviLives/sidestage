@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270515-d80030fd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Damien Rice o 25th Anniversary Tour at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/damien-rice-o-25th-anniversary-tour-toro
+ nto-ontario-05-15-2027/event/1000654ADF09DF2E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/damien-rice-o-25th-anni
+ versary-tour-toronto-ontario-05-15-2027/event/1000654ADF09DF2E
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270117-48d05d52@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Sister Raygun + 7ATE9 at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-rainbow-bistro-sister-raygun-17-j
+ anuary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-rainbow-bistro-s
+ ister-raygun-17-january
+END:VEVENT
+END:VCALENDAR

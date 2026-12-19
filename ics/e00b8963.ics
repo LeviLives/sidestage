@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270420-e00b8963@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ha*Ash - No Me Hablen de Amor at Meridian Hall
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/haash-no-me-hablen-de-amor-toronto-ontar
+ io-04-20-2027/event/10006532BBE7C67F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/haash-no-me-hablen-de-a
+ mor-toronto-ontario-04-20-2027/event/10006532BBE7C67F
+END:VEVENT
+END:VCALENDAR

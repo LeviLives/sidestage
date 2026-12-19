@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270429-75accb71@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:The Wailers - Exodus 2027 World Tour: Album of the Century at Op
+ era House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-wailers-exodus-2027-world-tour-toron
+ to-ontario-04-29-2027/event/10006554054E4442
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-wailers-exodus-2027
+ -world-tour-toronto-ontario-04-29-2027/event/10006554054E4442
+END:VEVENT
+END:VCALENDAR

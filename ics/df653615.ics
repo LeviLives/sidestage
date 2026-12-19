@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-df653615@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:OttaWassail at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/traditional-red-bird-finest-kind-19-de
+ cember
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/traditional-red-bird-
+ finest-kind-19-december
+END:VEVENT
+END:VCALENDAR

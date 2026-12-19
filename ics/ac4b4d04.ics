@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270225-ac4b4d04@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:The Jack Wharff Band - The Coming Home World Tour 2027 at Horses
+ hoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-jack-wharff-band-the-coming-toronto-
+ ontario-02-25-2027/event/1000657030F0F27C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-jack-wharff-band-th
+ e-coming-toronto-ontario-02-25-2027/event/1000657030F0F27C
+END:VEVENT
+END:VCALENDAR

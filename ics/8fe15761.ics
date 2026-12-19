@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270410-8fe15761@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:DUBFIRE at 131 McCormack Street
+LOCATION:131 McCormack Street\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/dubfire-131-mccormack-street-tickets/
+ 14443124?REFERRAL_ID=tmfeed
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/dubfire-131-mccormac
+ k-street-tickets/14443124?REFERRAL_ID=tmfeed
+END:VEVENT
+END:VCALENDAR

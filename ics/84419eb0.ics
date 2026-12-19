@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-84419eb0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Garnet Rogers at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-red-bird-garnet-rogers-13-februar
+ y-52d63
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-red-bird-garnet-
+ rogers-13-february-52d63
+END:VEVENT
+END:VCALENDAR

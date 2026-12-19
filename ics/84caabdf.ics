@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270219-84caabdf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:galdive & rum.gold: A Friend Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/galdive-rumgold-a-friend-tour-toronto-on
+ tario-02-19-2027/event/10006562B8926828
+DESCRIPTION:Listing: https://www.ticketmaster.ca/galdive-rumgold-a-frien
+ d-tour-toronto-ontario-02-19-2027/event/10006562B8926828
+END:VEVENT
+END:VCALENDAR

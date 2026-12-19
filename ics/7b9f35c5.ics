@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270221-7b9f35c5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:FLO - Therapy At The Club Tour at REBEL
+LOCATION:REBEL\, Toronto\, ON
+URL:https://www.ticketmaster.ca/flo-therapy-at-the-club-tour-toronto-ont
+ ario-02-21-2027/event/10006542DE08417E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/flo-therapy-at-the-club
+ -tour-toronto-ontario-02-21-2027/event/10006542DE08417E
+END:VEVENT
+END:VCALENDAR

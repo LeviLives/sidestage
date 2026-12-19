@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270410-b797c426@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Trans-Canada Highwaymen at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.weare-inthefuture.com/tm-event/trans-canada-highwaymen/
+DESCRIPTION:Listing: https://www.weare-inthefuture.com/tm-event/trans-ca
+ nada-highwaymen/
+END:VEVENT
+END:VCALENDAR

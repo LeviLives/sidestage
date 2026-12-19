@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270412-c94c2dd5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Calvin Harris - North America Tour at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/calvin-harris-north-america-tour-toronto
+ -ontario-04-12-2027/event/10006548B4AFEB7A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/calvin-harris-north-ame
+ rica-tour-toronto-ontario-04-12-2027/event/10006548B4AFEB7A
+END:VEVENT
+END:VCALENDAR

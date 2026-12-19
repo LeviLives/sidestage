@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270313-3dbe3111@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Pivot Gang at Annabel's
+LOCATION:Annabel's\, Toronto\, ON
+URL:https://admitone.com/events/pivot-gang-toronto-182798
+DESCRIPTION:Listing: https://admitone.com/events/pivot-gang-toronto-1827
+ 98
+END:VEVENT
+END:VCALENDAR

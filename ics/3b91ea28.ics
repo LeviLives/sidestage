@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270129-3b91ea28@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:The Musical Box: "...and then there was...PHIL" at Danforth Musi
+ c Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-musical-box-and-then-there-toronto-o
+ ntario-01-29-2027/event/1000642EF36F1789
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-musical-box-and-the
+ n-there-toronto-ontario-01-29-2027/event/1000642EF36F1789
+END:VEVENT
+END:VCALENDAR

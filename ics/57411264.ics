@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270116-57411264@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:TRL at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/trl-lees-palace-tickets/14371984
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/trl-lees-palace-tick
+ ets/14371984
+END:VEVENT
+END:VCALENDAR

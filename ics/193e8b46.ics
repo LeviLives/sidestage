@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270211-193e8b46@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:TEBEY: That’s Gonna Leave A Memory Tour at Rum Runners
+LOCATION:Rum Runners\, London\, ON
+URL:https://londonmusichall.com/events/tebey-thats-gonna-leave-a-memory-
+ tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/tebey-thats-gonn
+ a-leave-a-memory-tour/
+END:VEVENT
+END:VCALENDAR

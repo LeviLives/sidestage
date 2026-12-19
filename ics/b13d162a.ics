@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270417-b13d162a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Dwayne Gretzky- 90’s Tour at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/dwayne-gretzky-90s-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/dwayne-gretzky-9
+ 0s-tour/
+END:VEVENT
+END:VCALENDAR

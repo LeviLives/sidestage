@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270128-516cdc5e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Rayland Baxter: The True Violet Tour at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/rayland-baxter-the-true-violet-the-gr
+ eat-hall-tickets/14321734
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/rayland-baxter-the-t
+ rue-violet-the-great-hall-tickets/14321734
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261222-6b1a786c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Wry & Ginger at Night Oat
+LOCATION:Night Oat\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/indie-night-oat-wry-ginger-22-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/indie-night-oat-wry-g
+ inger-22-december
+END:VEVENT
+END:VCALENDAR

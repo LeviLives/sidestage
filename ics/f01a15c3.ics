@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270212-f01a15c3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Riordan Presents "Remapped" Toronto at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/riordan-presents-remapped-toronto-toront
+ o-ontario-02-12-2027/event/10006547266DD665
+DESCRIPTION:Listing: https://www.ticketmaster.ca/riordan-presents-remapp
+ ed-toronto-toronto-ontario-02-12-2027/event/10006547266DD665
+END:VEVENT
+END:VCALENDAR

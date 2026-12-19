@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270118-0f3f7105@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:No One is Disposable at Club SAW
+LOCATION:Club SAW\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/experimental-club-saw-g-orgie-gagn-18-
+ january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/experimental-club-saw
+ -g-orgie-gagn-18-january
+END:VEVENT
+END:VCALENDAR

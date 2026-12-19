@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270305-ab39fbf2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Gus Dapperton: 4 Dear Life Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/gus-dapperton-4-dear-life-tour-toronto-o
+ ntario-03-05-2027/event/10006554C2D3B432
+DESCRIPTION:Listing: https://www.ticketmaster.ca/gus-dapperton-4-dear-li
+ fe-tour-toronto-ontario-03-05-2027/event/10006554C2D3B432
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270309-8ee2f50d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Def Leppard and Goo Goo Dolls at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/def-leppard-and-goo-goo-dolls-toronto-on
+ tario-03-09-2027/event/10006542DE7542BD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/def-leppard-and-goo-goo
+ -dolls-toronto-ontario-03-09-2027/event/10006542DE7542BD
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270625-ae0baf80@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Slayyyter: wor$t man in the world tour at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-toronto-
+ ontario-06-25-2027/event/10006555B8BBA10A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/slayyyter-wort-man-in-t
+ he-world-toronto-ontario-06-25-2027/event/10006555B8BBA10A
+END:VEVENT
+END:VCALENDAR

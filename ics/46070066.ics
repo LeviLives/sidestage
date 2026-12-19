@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261227-46070066@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:The Sunday Night Revue at Irene's Pub
+LOCATION:Irene's Pub\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-irenes-the-sunday-night-revue-27-
+ december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-irenes-the-sunda
+ y-night-revue-27-december
+END:VEVENT
+END:VCALENDAR

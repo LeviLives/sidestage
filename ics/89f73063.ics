@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270330-89f73063@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Lambrini Girls: No Refunds Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/lambrini-girls-no-refunds-tour-toronto-o
+ ntario-03-30-2027/event/1000654E31B165C5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/lambrini-girls-no-refun
+ ds-tour-toronto-ontario-03-30-2027/event/1000654E31B165C5
+END:VEVENT
+END:VCALENDAR

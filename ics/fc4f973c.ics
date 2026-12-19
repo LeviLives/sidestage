@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270106-fc4f973c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Bluegrass Wednesdays ft. The Dusty Drifters at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/bluegrass-red-bird-the-dusty-drifters-
+ 6-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/bluegrass-red-bird-th
+ e-dusty-drifters-6-january
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270113-f80f8c0b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Supersonic Hearts Band Live Showcase at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/funk-rainbow-bistro-supersonic-hearts-
+ band-13-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/funk-rainbow-bistro-s
+ upersonic-hearts-band-13-january
+END:VEVENT
+END:VCALENDAR

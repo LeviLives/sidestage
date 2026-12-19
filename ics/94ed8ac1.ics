@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-94ed8ac1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Candlelight: Vivaldi's Four Seasons at Metropolitan Community Ch
+ urch of Toronto
+LOCATION:Metropolitan Community Church of Toronto\, Toronto\, ON
+URL:https://fever.pxf.io/c/6258866/1928078/16345?prodsku=86858&u=https%3
+ A%2F%2Ffeverup.com%2Fm%2F86858&intsrc=APIG_15532
+DESCRIPTION:Listing: https://fever.pxf.io/c/6258866/1928078/16345?prodsk
+ u=86858&u=https%3A%2F%2Ffeverup.com%2Fm%2F86858&intsrc=APIG_15532
+END:VEVENT
+END:VCALENDAR

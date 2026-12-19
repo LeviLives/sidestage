@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270226-fc43e5f4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Death From Above 1979 at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/death-from-above-1979-2/
+DESCRIPTION:Listing: https://londonmusichall.com/events/death-from-above
+ -1979-2/
+END:VEVENT
+END:VCALENDAR

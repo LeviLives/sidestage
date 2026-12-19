@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270729-81f1e584@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Greta Van Fleet - Into The Beginning at RBC Amphitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/greta-van-fleet-into-the-beginning-toron
+ to-ontario-07-29-2027/event/1000653CF2C026FE
+DESCRIPTION:Listing: https://www.ticketmaster.ca/greta-van-fleet-into-th
+ e-beginning-toronto-ontario-07-29-2027/event/1000653CF2C026FE
+END:VEVENT
+END:VCALENDAR

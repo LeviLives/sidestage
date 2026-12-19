@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-a3679396@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Konstantinos Argiros Live in Toronto at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/konstantinos-argiros-live-in-toronto-tor
+ onto-ontario-03-20-2027/event/10006574B83AD999
+DESCRIPTION:Listing: https://www.ticketmaster.ca/konstantinos-argiros-li
+ ve-in-toronto-toronto-ontario-03-20-2027/event/10006574B83AD999
+END:VEVENT
+END:VCALENDAR

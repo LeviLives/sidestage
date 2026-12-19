@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270406-3a7887bd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Lukas Graham at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/lukas-graham-toronto-ontario-04-06-2027/
+ event/100065322260F657
+DESCRIPTION:Listing: https://www.ticketmaster.ca/lukas-graham-toronto-on
+ tario-04-06-2027/event/100065322260F657
+END:VEVENT
+END:VCALENDAR

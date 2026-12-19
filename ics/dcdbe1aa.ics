@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270417-dcdbe1aa@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:The People's Economist Tour with Gary Stevenson at Queen Elizabe
+ th
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/gary-stevenson-toronto-182295
+DESCRIPTION:Listing: https://admitone.com/events/gary-stevenson-toronto-
+ 182295
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270129-b476db56@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Academy Order\, Mata Paradox\, DJ RZR\, DJ Order Amoris at Domin
+ ion Tavern
+LOCATION:Dominion Tavern\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/alternative-dominion-tavern-27-01-29
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/alternative-dominion-
+ tavern-27-01-29
+END:VEVENT
+END:VCALENDAR

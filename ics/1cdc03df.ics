@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261223-1cdc03df@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Open Mic w/ Eliza at Night Oat
+LOCATION:Night Oat\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-night-oat-open-mic-w-eliza-23-dec
+ ember
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-night-oat-open-m
+ ic-w-eliza-23-december
+END:VEVENT
+END:VCALENDAR

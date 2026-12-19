@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270311-18e613ca@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:FEID - FERXXO - THE GREEN STAR Tour 2027 at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/feid-ferxxo-the-green-star-tour-toronto-
+ ontario-03-11-2027/event/10006562AA635702
+DESCRIPTION:Listing: https://www.ticketmaster.ca/feid-ferxxo-the-green-s
+ tar-tour-toronto-ontario-03-11-2027/event/10006562AA635702
+END:VEVENT
+END:VCALENDAR

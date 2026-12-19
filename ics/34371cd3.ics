@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270410-34371cd3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Susannah Joffe - The Dust Settles Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/susannah-joffe-the-dust-settles-tour-tor
+ onto-ontario-04-10-2027/event/1000655ABDB497EA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/susannah-joffe-the-dust
+ -settles-tour-toronto-ontario-04-10-2027/event/1000655ABDB497EA
+END:VEVENT
+END:VCALENDAR

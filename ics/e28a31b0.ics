@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270128-e28a31b0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Bree Runway at Longboat Hall
+LOCATION:Longboat Hall\, Toronto\, ON
+URL:https://admitone.com/events/bree-runway-toronto-178892
+DESCRIPTION:Listing: https://admitone.com/events/bree-runway-toronto-178
+ 892
+END:VEVENT
+END:VCALENDAR

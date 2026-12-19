@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261227-f9adea66@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Break For LOVE Holiday Party with Starting From Scratch\, Dino &
+  Terry & More at TBA - Harmony Social House - 739 Queen St W\, Toronto\,
+  ON M6J 1G1\, Canada
+LOCATION:TBA - Harmony Social House - 739 Queen St W\, Toronto\, ON M6J 
+ 1G1\, Canada\, Toronto\, ON
+URL:https://ra.co/events/2586870
+DESCRIPTION:Listing: https://ra.co/events/2586870
+END:VEVENT
+END:VCALENDAR

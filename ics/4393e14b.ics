@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270305-4393e14b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Sun Swagga Tour at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/sun-swagga-tour-toronto-181513
+DESCRIPTION:Listing: https://admitone.com/events/sun-swagga-tour-toronto
+ -181513
+END:VEVENT
+END:VCALENDAR

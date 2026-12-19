@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-80b6aba0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Among Legends / LYFE SK!LLZ / Kevin Murphy's Murder / Bôser at B
+ ovine Sex Club
+LOCATION:Bovine Sex Club\, Toronto\, ON
+URL:https://www.eventbrite.ca/e/among-legends-lyfe-skllz-kevin-murphys-m
+ urder-boser-tickets-2004380800932
+DESCRIPTION:Listing: https://www.eventbrite.ca/e/among-legends-lyfe-skll
+ z-kevin-murphys-murder-boser-tickets-2004380800932
+END:VEVENT
+END:VCALENDAR

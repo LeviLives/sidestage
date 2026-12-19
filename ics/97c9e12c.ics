@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270203-97c9e12c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Ani DiFranco at Concert Hall
+LOCATION:Concert Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ani-difranco-toronto-ontario-02-03-2027/
+ event/10006566B7363578
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ani-difranco-toronto-on
+ tario-02-03-2027/event/10006566B7363578
+END:VEVENT
+END:VCALENDAR

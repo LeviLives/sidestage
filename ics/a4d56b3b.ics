@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270416-a4d56b3b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Trent McClellan The Be Nice Tour at Royal
+LOCATION:Royal\, Toronto\, ON
+URL:https://admitone.com/events/trent-mcclellan-toronto-182793
+DESCRIPTION:Listing: https://admitone.com/events/trent-mcclellan-toronto
+ -182793
+END:VEVENT
+END:VCALENDAR

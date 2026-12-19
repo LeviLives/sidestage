@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270220-3393ce0c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Dame Atlas with Special Guests at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/dame-atlas-with-special-guests-lees-p
+ alace-tickets/15026313
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/dame-atlas-with-spec
+ ial-guests-lees-palace-tickets/15026313
+END:VEVENT
+END:VCALENDAR

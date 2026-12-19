@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-31753e21@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Girl Ultra: el Tour de RRRomeo at Dance Cave
+LOCATION:Dance Cave\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/girl-ultra-el-tour-de-the-dance-cave-
+ tickets/14359854
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/girl-ultra-el-tour-d
+ e-the-dance-cave-tickets/14359854
+END:VEVENT
+END:VCALENDAR

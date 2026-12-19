@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270429-de1548a5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Klangphonics: The ZEST Tour at Concert Hall
+LOCATION:Concert Hall\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/klangphonics-the-zest-tour-the-concer
+ t-hall-tickets/15026133
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/klangphonics-the-zes
+ t-tour-the-concert-hall-tickets/15026133
+END:VEVENT
+END:VCALENDAR

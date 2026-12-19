@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261227-c60d8130@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Rarity & Like Pacific 10th Anniversary at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/rarity-like-pacific-10th-anniversary-tor
+ onto-ontario-12-27-2026/event/10006573D2F23726
+DESCRIPTION:Listing: https://www.ticketmaster.ca/rarity-like-pacific-10t
+ h-anniversary-toronto-ontario-12-27-2026/event/10006573D2F23726
+END:VEVENT
+END:VCALENDAR

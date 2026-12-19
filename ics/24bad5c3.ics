@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270412-24bad5c3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Elder - North American Tour 2026 at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/elder-north-american-tour-2026-toronto-o
+ ntario-04-12-2027/event/100064A8A696ECC7
+DESCRIPTION:Listing: https://www.ticketmaster.ca/elder-north-american-to
+ ur-2026-toronto-ontario-04-12-2027/event/100064A8A696ECC7
+END:VEVENT
+END:VCALENDAR

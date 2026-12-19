@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-33ffd885@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:BirdDog\, Honeyblind\, and Fantomfez @ Avant-Garde at Avant-Gard
+ e Bar
+LOCATION:Avant-Garde Bar\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/alternative-avant-garde-bar-birddog-19
+ -december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/alternative-avant-gar
+ de-bar-birddog-19-december
+END:VEVENT
+END:VCALENDAR

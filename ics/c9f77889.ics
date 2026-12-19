@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261225-c9f77889@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Главная рок-вечеринка Америки в OTTAWA — с About Love Band! at A
+ vant-Garde Bar
+LOCATION:Avant-Garde Bar\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-avant-garde-bar-about-love-band-2
+ 5-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-avant-garde-bar-
+ about-love-band-25-december
+END:VEVENT
+END:VCALENDAR

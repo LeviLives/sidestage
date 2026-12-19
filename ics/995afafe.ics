@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-995afafe@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Warrant at Hard Rock Hotel & Casino Ottawa
+LOCATION:Hard Rock Hotel & Casino Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa-warrant-13-febru
+ ary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa
+ -warrant-13-february
+END:VEVENT
+END:VCALENDAR

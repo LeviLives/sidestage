@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-dabc5edf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Candlelight: The Best of Frank Sinatra & Nat King Cole at Paradi
+ se
+LOCATION:Paradise\, Toronto\, ON
+URL:https://fever.pxf.io/c/6258866/1928078/16345?prodsku=146900&u=https%
+ 3A%2F%2Ffeverup.com%2Fm%2F146900&intsrc=APIG_15532
+DESCRIPTION:Listing: https://fever.pxf.io/c/6258866/1928078/16345?prodsk
+ u=146900&u=https%3A%2F%2Ffeverup.com%2Fm%2F146900&intsrc=APIG_15532
+END:VEVENT
+END:VCALENDAR

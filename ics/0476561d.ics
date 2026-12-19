@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270328-0476561d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Arthur Hill: Arthway Round the World Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/arthur-hill-arthway-round-the-world-toro
+ nto-ontario-03-28-2027/event/1000651925549FF5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/arthur-hill-arthway-rou
+ nd-the-world-toronto-ontario-03-28-2027/event/1000651925549FF5
+END:VEVENT
+END:VCALENDAR

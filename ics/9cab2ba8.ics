@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-9cab2ba8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Steve Strongman & Rob Szabo 22nd Annual Holiday Show at Dallas
+LOCATION:Dallas\, Kitchener\, ON
+URL:https://www.ticketscene.ca/events/65921/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/65921/
+END:VEVENT
+END:VCALENDAR

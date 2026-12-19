@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270430-97c96486@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Bôa at Phoenix Concert
+LOCATION:Phoenix Concert\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/ba-the-phoenix-concert-theatre-ticket
+ s/15068363
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/ba-the-phoenix-conce
+ rt-theatre-tickets/15068363
+END:VEVENT
+END:VCALENDAR

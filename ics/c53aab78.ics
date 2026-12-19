@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270304-c53aab78@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:SAGA at Under the Neon Palms at the El Mocambo
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/saga-under-the-neon-palms-at-tickets/
+ 14431724
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/saga-under-the-neon-
+ palms-at-tickets/14431724
+END:VEVENT
+END:VCALENDAR

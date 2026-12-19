@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270331-3e281a06@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Michelle Branch: Everywhere And Back Again Tour at History Toron
+ to
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/michelle-branch-everywhere-and-back-agai
+ n-toronto-ontario-03-31-2027/event/10006546D398799A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/michelle-branch-everywh
+ ere-and-back-again-toronto-ontario-03-31-2027/event/10006546D398799A
+END:VEVENT
+END:VCALENDAR

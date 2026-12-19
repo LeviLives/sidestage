@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-9d4e99aa@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Foil Arms and Hog at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/foil-arms-and-hog-toronto-178757
+DESCRIPTION:Listing: https://admitone.com/events/foil-arms-and-hog-toron
+ to-178757
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270606-ad373744@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Haute & Freddy - Bigger Disgrace Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/haute-freddy-bigger-disgrace-tour-toront
+ o-ontario-06-06-2027/event/1000657D38D533BA
+DESCRIPTION:Listing: https://www.ticketmaster.ca/haute-freddy-bigger-dis
+ grace-tour-toronto-ontario-06-06-2027/event/1000657D38D533BA
+END:VEVENT
+END:VCALENDAR

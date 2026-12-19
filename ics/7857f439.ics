@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270211-7857f439@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Jackson Dean at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/jackson-dean-toronto-ontario-02-11-2027/
+ event/100064E77D2C2E28
+DESCRIPTION:Listing: https://www.ticketmaster.ca/jackson-dean-toronto-on
+ tario-02-11-2027/event/100064E77D2C2E28
+END:VEVENT
+END:VCALENDAR

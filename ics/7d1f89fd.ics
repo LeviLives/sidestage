@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-7d1f89fd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:The Rambles with Loch Nisse Monster and Liam S. Russell & band a
+ t Irene's Pub
+LOCATION:Irene's Pub\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-irenes-the-rambles-19-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-irenes-the-rambl
+ es-19-december
+END:VEVENT
+END:VCALENDAR

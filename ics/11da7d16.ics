@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270114-11da7d16@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Yoann Bourgeois & Patrick Watson: Breathtaking fusion of live mu
+ sic and dance at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/indie-national-arts-centre-patrick-wat
+ son-14-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/indie-national-arts-c
+ entre-patrick-watson-14-january
+END:VEVENT
+END:VCALENDAR

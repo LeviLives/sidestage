@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261229-bf9dad3e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Trans-Siberian Orchestra - The Ghosts Of Christmas Eve at Scotia
+ bank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/transsiberian-orchestra-the-ghosts-of-ch
+ ristmas-toronto-ontario-12-29-2026/event/1000650DC30A3737
+DESCRIPTION:Listing: https://www.ticketmaster.ca/transsiberian-orchestra
+ -the-ghosts-of-christmas-toronto-ontario-12-29-2026/event/1000650DC30A37
+ 37
+END:VEVENT
+END:VCALENDAR

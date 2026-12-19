@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270509-cb284e91@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Lancey Foux at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/lancey-foux-toronto-ontario-05-09-2027/e
+ vent/10006577D81AAB06
+DESCRIPTION:Listing: https://www.ticketmaster.ca/lancey-foux-toronto-ont
+ ario-05-09-2027/event/10006577D81AAB06
+END:VEVENT
+END:VCALENDAR

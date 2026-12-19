@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270401-81fe06df@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kid Francescoli: A Kind Wave Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/kid-francescoli-a-kind-wave-tour-toronto
+ -ontario-04-01-2027/event/10006522B81AD182
+DESCRIPTION:Listing: https://www.ticketmaster.ca/kid-francescoli-a-kind-
+ wave-tour-toronto-ontario-04-01-2027/event/10006522B81AD182
+END:VEVENT
+END:VCALENDAR

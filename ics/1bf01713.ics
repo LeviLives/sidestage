@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270924-1bf01713@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Eros Ramazzotti - UNA HISTORIA IMPORTANTE at Coca-Cola Coliseum
+LOCATION:Coca-Cola Coliseum\, Toronto\, ON
+URL:https://www.ticketmaster.ca/eros-ramazzotti-una-historia-importante-
+ toronto-ontario-09-24-2027/event/1000628AC03624E0
+DESCRIPTION:Listing: https://www.ticketmaster.ca/eros-ramazzotti-una-his
+ toria-importante-toronto-ontario-09-24-2027/event/1000628AC03624E0
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270422-4906bcd5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:The Growlers - City Club Live at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-growlers-city-club-live-toronto-onta
+ rio-04-22-2027/event/1000654F20C89898
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-growlers-city-club-
+ live-toronto-ontario-04-22-2027/event/1000654F20C89898
+END:VEVENT
+END:VCALENDAR

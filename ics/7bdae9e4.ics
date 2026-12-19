@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270509-7bdae9e4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:THAT CHOIR: THE UNIVERSE WITHIN YOU at Church of St. Mary Magdal
+ ene
+LOCATION:Church of St. Mary Magdalene\, Toronto\, ON
+URL:https://www.zeffy.com/en-CA/ticketing/that-choir-the-universe-within
+ -you-in-toronto
+DESCRIPTION:Listing: https://www.zeffy.com/en-CA/ticketing/that-choir-th
+ e-universe-within-you-in-toronto
+END:VEVENT
+END:VCALENDAR

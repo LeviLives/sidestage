@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270110-473dc907@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Alan Vuong at Longboat Hall
+LOCATION:Longboat Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/alan-vuong-toronto-ontario-01-10-2027/ev
+ ent/10006566B788360F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/alan-vuong-toronto-onta
+ rio-01-10-2027/event/10006566B788360F
+END:VEVENT
+END:VCALENDAR

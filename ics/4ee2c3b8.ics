@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-4ee2c3b8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Bella Poarch Presents Picnic at the Cemetery Tour at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketmaster.ca/bella-poarch-presents-picnic-at-the-toro
+ nto-ontario-02-06-2027/event/10006542066BCB0B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/bella-poarch-presents-p
+ icnic-at-the-toronto-ontario-02-06-2027/event/10006542066BCB0B
+END:VEVENT
+END:VCALENDAR

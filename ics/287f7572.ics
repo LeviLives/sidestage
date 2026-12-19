@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270210-287f7572@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Schumann\, Goldscheider\, Mercer & Bancroft Returns at National 
+ Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/classical-national-arts-centre-nationa
+ l-arts-centre-orchestra-10-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/classical-national-ar
+ ts-centre-national-arts-centre-orchestra-10-february
+END:VEVENT
+END:VCALENDAR

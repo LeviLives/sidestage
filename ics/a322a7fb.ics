@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270516-a322a7fb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Ocean Alley North America '27 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ocean-alley-north-america-27-toronto-ont
+ ario-05-16-2027/event/100065577FCF36FD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ocean-alley-north-ameri
+ ca-27-toronto-ontario-05-16-2027/event/100065577FCF36FD
+END:VEVENT
+END:VCALENDAR

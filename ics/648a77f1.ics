@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270215-648a77f1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Jonah Yano at Longboat Hall
+LOCATION:Longboat Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/jonah-yano-toronto-ontario-02-15-2027/ev
+ ent/10006566264EC7AD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/jonah-yano-toronto-onta
+ rio-02-15-2027/event/10006566264EC7AD
+END:VEVENT
+END:VCALENDAR

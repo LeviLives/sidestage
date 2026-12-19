@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270204-c8e89405@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Le R Premier at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/hip-hop-national-arts-centre-le-r-prem
+ ier-4-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/hip-hop-national-arts
+ -centre-le-r-premier-4-february
+END:VEVENT
+END:VCALENDAR

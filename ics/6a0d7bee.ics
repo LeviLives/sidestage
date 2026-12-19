@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270326-6a0d7bee@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Dj Suzy - Kira Krash Tour at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dj-suzy-kira-krash-tour-toronto-ontario-
+ 03-26-2027/event/10006553DF2DB2A8
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dj-suzy-kira-krash-tour
+ -toronto-ontario-03-26-2027/event/10006553DF2DB2A8
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-d9781742@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Burton Cummings at Theatre at Great Canadian Toronto
+LOCATION:Theatre at Great Canadian Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/burton-cummings-toronto-ontario-02-13-20
+ 27/event/10006574DB3A49ED
+DESCRIPTION:Listing: https://www.ticketmaster.ca/burton-cummings-toronto
+ -ontario-02-13-2027/event/10006574DB3A49ED
+END:VEVENT
+END:VCALENDAR

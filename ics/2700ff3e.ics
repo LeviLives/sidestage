@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270319-2700ff3e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Radio Free Alice at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/radio-free-alice-the-horseshoe-tavern
+ -tickets/14428404
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/radio-free-alice-the
+ -horseshoe-tavern-tickets/14428404
+END:VEVENT
+END:VCALENDAR

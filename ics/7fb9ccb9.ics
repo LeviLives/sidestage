@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270130-7fb9ccb9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Silver Creek & Main Street Revival: The Music of TOM PETTY and T
+ HE BAND at Bronson Centre
+LOCATION:Bronson Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/cover-tribute-bronson-centre-silver-cr
+ eek-main-street-revival-30-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/cover-tribute-bronson
+ -centre-silver-creek-main-street-revival-30-january
+END:VEVENT
+END:VCALENDAR

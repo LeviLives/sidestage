@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270429-06370e1d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:ACTORS with Bonnie Trash at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/actors-with-bonnie-trash-lees-palace-
+ tickets/14193244
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/actors-with-bonnie-t
+ rash-lees-palace-tickets/14193244
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270130-2245602d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Classic Albums Live: Fleetwood Mac at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-national-arts-centre-classic-albu
+ ms-live-30-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-national-arts-ce
+ ntre-classic-albums-live-30-january
+END:VEVENT
+END:VCALENDAR

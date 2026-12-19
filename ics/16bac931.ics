@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270306-16bac931@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:ROAR with Special Guests at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/roar-with-special-guests-lees-palace-
+ tickets/14200484
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/roar-with-special-gu
+ ests-lees-palace-tickets/14200484
+END:VEVENT
+END:VCALENDAR

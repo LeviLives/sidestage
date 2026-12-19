@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-748a1ecf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Ross Morgan Quartet at The Robo Lounge
+LOCATION:The Robo Lounge\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-bar-robo-ross-morgan-quartet-23-j
+ anuary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-bar-robo-ross-mo
+ rgan-quartet-23-january
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270721-3943e2f7@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Matchbox Twenty - 30 at RBC Amphitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/matchbox-twenty-30-toronto-ontario-07-21
+ -2027/event/100065498830518F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/matchbox-twenty-30-toro
+ nto-ontario-07-21-2027/event/100065498830518F
+END:VEVENT
+END:VCALENDAR

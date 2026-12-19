@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270412-750c1fc9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Temper City: Self Aware Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/temper-city-self-aware-tour-toronto-onta
+ rio-04-12-2027/event/100065579236633C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/temper-city-self-aware-
+ tour-toronto-ontario-04-12-2027/event/100065579236633C
+END:VEVENT
+END:VCALENDAR

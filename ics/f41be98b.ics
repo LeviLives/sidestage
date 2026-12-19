@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270225-f41be98b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Candlelight: 90s Hip-Hop on Strings at Metropolitan Community Ch
+ urch of Toronto
+LOCATION:Metropolitan Community Church of Toronto\, Toronto\, ON
+URL:https://fever.pxf.io/c/6258866/1928078/16345?prodsku=852973&u=https%
+ 3A%2F%2Ffeverup.com%2Fm%2F852973&intsrc=APIG_15532
+DESCRIPTION:Listing: https://fever.pxf.io/c/6258866/1928078/16345?prodsk
+ u=852973&u=https%3A%2F%2Ffeverup.com%2Fm%2F852973&intsrc=APIG_15532
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-db677674@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Aurora's Reef NYE Party at Night Oat
+LOCATION:Night Oat\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/reggae-night-oat-aurora-s-reef-nye-par
+ ty-31-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/reggae-night-oat-auro
+ ra-s-reef-nye-party-31-december
+END:VEVENT
+END:VCALENDAR

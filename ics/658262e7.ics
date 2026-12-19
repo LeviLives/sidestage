@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-658262e7@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Pierre Kwenders: Triangle d'Or at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/pierre-kwenders-triangle-dor-toronto-ont
+ ario-03-20-2027/event/10006539DD6227DD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/pierre-kwenders-triangl
+ e-dor-toronto-ontario-03-20-2027/event/10006539DD6227DD
+END:VEVENT
+END:VCALENDAR

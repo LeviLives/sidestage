@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270306-33e2e9ee@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:KATILIN BUTTS - THE HELLO\, HONKY TONK TOUR at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketmaster.ca/katilin-butts-the-hello-honky-tonk-toron
+ to-ontario-03-06-2027/event/1000656DA25F8180
+DESCRIPTION:Listing: https://www.ticketmaster.ca/katilin-butts-the-hello
+ -honky-tonk-toronto-ontario-03-06-2027/event/1000656DA25F8180
+END:VEVENT
+END:VCALENDAR

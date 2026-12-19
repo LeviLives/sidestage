@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270504-4caf929e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Paloma Morphy at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketmaster.ca/paloma-morphy-toronto-ontario-05-04-2027
+ /event/100064A5F895CC3D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/paloma-morphy-toronto-o
+ ntario-05-04-2027/event/100064A5F895CC3D
+END:VEVENT
+END:VCALENDAR

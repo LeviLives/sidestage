@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270321-650b3761@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Benjamin Steer at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/benjamin-steer-toronto-ontario-03-21-202
+ 7/event/1000656DDE39EC27
+DESCRIPTION:Listing: https://www.ticketmaster.ca/benjamin-steer-toronto-
+ ontario-03-21-2027/event/1000656DDE39EC27
+END:VEVENT
+END:VCALENDAR

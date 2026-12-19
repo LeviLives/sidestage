@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270627-ae61db56@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Lizzy McAlpine: The Over Country Tour at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/lizzy-mcalpine-the-over-country-tour-tor
+ onto-ontario-06-27-2027/event/10006532A18F8C90
+DESCRIPTION:Listing: https://www.ticketmaster.ca/lizzy-mcalpine-the-over
+ -country-tour-toronto-ontario-06-27-2027/event/10006532A18F8C90
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270227-d2ee3cb8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Dropkick Murphys- ST. PATRICK’S DAY 2027 * SOLD OUT * at London 
+ Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/dropkick-murphys-st-patricks-day-
+ 2027/
+DESCRIPTION:Listing: https://londonmusichall.com/events/dropkick-murphys
+ -st-patricks-day-2027/
+END:VEVENT
+END:VCALENDAR

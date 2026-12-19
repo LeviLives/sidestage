@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270604-abe638cb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Xana with special guest - Where Else Would I Go? at Adelaide Hal
+ l
+LOCATION:Adelaide Hall\, Toronto\, ON
+URL:https://admitone.com/events/xana-toronto-184121
+DESCRIPTION:Listing: https://admitone.com/events/xana-toronto-184121
+END:VEVENT
+END:VCALENDAR

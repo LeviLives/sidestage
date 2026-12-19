@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-1828181a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:An Evening with Daniel Greaves at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-red-bird-daniel-greaves-23-januar
+ y
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-red-bird-daniel-
+ greaves-23-january
+END:VEVENT
+END:VCALENDAR

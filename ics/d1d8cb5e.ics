@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270226-d1d8cb5e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Godspeed You! Black Emperor at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/godspeed-you-black-emperor-toronto-ontar
+ io-02-26-2027/event/10006531D84B5297
+DESCRIPTION:Listing: https://www.ticketmaster.ca/godspeed-you-black-empe
+ ror-toronto-ontario-02-26-2027/event/10006531D84B5297
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270315-4c25f55a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Jake Xerxes Fussell at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/jake-xerxes-fussell-the-garrison-tick
+ ets/14312254
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/jake-xerxes-fussell-
+ the-garrison-tickets/14312254
+END:VEVENT
+END:VCALENDAR

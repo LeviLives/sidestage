@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270410-193f8bf2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:The Interrupters at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-interrupters-toronto-ontario-04-10-2
+ 027/event/10006531EF199858
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-interrupters-toront
+ o-ontario-04-10-2027/event/10006531EF199858
+END:VEVENT
+END:VCALENDAR

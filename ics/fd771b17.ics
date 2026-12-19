@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270117-fd771b17@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:SUNDAY AFTERNOON SOCIAL W/ KORA - January 17th 2027 at 14 Logan 
+ Ave. @ Lakeshore Ave.
+LOCATION:14 Logan Ave. @ Lakeshore Ave.\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/sunday-afternoon-social-w-kora-14-log
+ an-ave-lakeshore-tickets/15064493
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/sunday-afternoon-soc
+ ial-w-kora-14-logan-ave-lakeshore-tickets/15064493
+END:VEVENT
+END:VCALENDAR

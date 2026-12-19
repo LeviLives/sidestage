@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270804-0a635133@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Bon Jovi at Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON
+URL:https://www.ticketmaster.ca/bon-jovi-forever-tour-toronto-ontario-08
+ -04-2027/event/10006550982280F5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/bon-jovi-forever-tour-t
+ oronto-ontario-08-04-2027/event/10006550982280F5
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270307-f1d1a1b1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:East Meets West: Harmony Across Cultures at Meridian Arts Centre
+ : George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/east-meets-west-harmony-across-cultures-
+ toronto-ontario-03-07-2027/event/100064BE9AB2B029
+DESCRIPTION:Listing: https://www.ticketmaster.ca/east-meets-west-harmony
+ -across-cultures-toronto-ontario-03-07-2027/event/100064BE9AB2B029
+END:VEVENT
+END:VCALENDAR

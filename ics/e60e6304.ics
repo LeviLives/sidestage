@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270225-e60e6304@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Dudes Behind The Foods Live at Annabel's
+LOCATION:Annabel's\, Toronto\, ON
+URL:https://admitone.com/events/dudes-behind-the-food-toronto-182233
+DESCRIPTION:Listing: https://admitone.com/events/dudes-behind-the-food-t
+ oronto-182233
+END:VEVENT
+END:VCALENDAR

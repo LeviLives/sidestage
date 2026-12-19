@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270311-94d164c4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Kameron Marlowe- Take You Down With Me Tour at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/kameron-marlowe-take-you-down-wit
+ h-me-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/kameron-marlowe-
+ take-you-down-with-me-tour/
+END:VEVENT
+END:VCALENDAR

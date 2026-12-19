@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270330-2bb6402d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Ninth Key - MOVED TO THE MOD CLUB at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ninth-key-moved-to-the-mod-toronto-ontar
+ io-03-30-2027/event/10006554D52CD54D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ninth-key-moved-to-the-
+ mod-toronto-ontario-03-30-2027/event/10006554D52CD54D
+END:VEVENT
+END:VCALENDAR

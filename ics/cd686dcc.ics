@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270504-cd686dcc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:elbow at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/elbow-toronto-ontario-05-04-2027/event/1
+ 000657BC0869D77
+DESCRIPTION:Listing: https://www.ticketmaster.ca/elbow-toronto-ontario-0
+ 5-04-2027/event/1000657BC0869D77
+END:VEVENT
+END:VCALENDAR

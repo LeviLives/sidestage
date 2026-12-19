@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270513-da4c7419@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PRESIDENT: LIVE ACROSS NORTH AMERICA 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/president-live-across-north-america-2027
+ -toronto-ontario-05-13-2027/event/10006577B595710D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/president-live-across-n
+ orth-america-2027-toronto-ontario-05-13-2027/event/10006577B595710D
+END:VEVENT
+END:VCALENDAR

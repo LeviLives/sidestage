@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270411-7f4127e0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Hannaford Street Silver presents April in Brass at Jane Mallett
+LOCATION:Jane Mallett\, Toronto\, ON
+URL:https://www.ticketmaster.ca/hannaford-street-silver-presents-april-i
+ n-toronto-ontario-04-11-2027/event/100064FED4EE23AB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/hannaford-street-silver
+ -presents-april-in-toronto-ontario-04-11-2027/event/100064FED4EE23AB
+END:VEVENT
+END:VCALENDAR

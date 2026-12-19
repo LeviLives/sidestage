@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-9baad806@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Skydiggers at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/skydiggers-toronto-ontario-12-19-2026/ev
+ ent/100064D2B8E90CE4
+DESCRIPTION:Listing: https://www.ticketmaster.ca/skydiggers-toronto-onta
+ rio-12-19-2026/event/100064D2B8E90CE4
+END:VEVENT
+END:VCALENDAR

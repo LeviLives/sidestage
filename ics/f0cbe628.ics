@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270213-f0cbe628@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Michael Kaeshammer: My Valentine at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-national-arts-centre-michael-kaes
+ hammer-13-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-national-arts-ce
+ ntre-michael-kaeshammer-13-february
+END:VEVENT
+END:VCALENDAR

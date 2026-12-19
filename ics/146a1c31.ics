@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-146a1c31@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:SIPPY “GREMLIN RETURNS” TOUR at System Saturdays at Rum Runners
+LOCATION:Rum Runners\, London\, ON
+URL:https://londonmusichall.com/events/sippy-gremlin-returns-tour-at-sys
+ tem-saturdays/
+DESCRIPTION:Listing: https://londonmusichall.com/events/sippy-gremlin-re
+ turns-tour-at-system-saturdays/
+END:VEVENT
+END:VCALENDAR

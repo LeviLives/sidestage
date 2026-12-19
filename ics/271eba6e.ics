@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-271eba6e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Hans Williams at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketmaster.ca/hans-williams-toronto-ontario-02-05-2027
+ /event/10006542B562C45B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/hans-williams-toronto-o
+ ntario-02-05-2027/event/10006542B562C45B
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270501-f95df08e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:SiM - HOOMAN AFTER ALL WORLD TOUR at Phoenix Concert
+LOCATION:Phoenix Concert\, Toronto\, ON
+URL:https://www.ticketmaster.ca/sim-hooman-after-all-world-tour-toronto-
+ ontario-05-01-2027/event/10006564C119BC67
+DESCRIPTION:Listing: https://www.ticketmaster.ca/sim-hooman-after-all-wo
+ rld-tour-toronto-ontario-05-01-2027/event/10006564C119BC67
+END:VEVENT
+END:VCALENDAR

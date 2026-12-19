@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-65453b9c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Jacques Greene at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/jacques-greene-toronto-ontario-02-05-202
+ 7/event/1000656207CDD60C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/jacques-greene-toronto-
+ ontario-02-05-2027/event/1000656207CDD60C
+END:VEVENT
+END:VCALENDAR

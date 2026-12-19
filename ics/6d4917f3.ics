@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270210-6d4917f3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Nat & Alex Wolff - The Soon Tour at Garrison
+LOCATION:Garrison\, Toronto\, ON
+URL:https://www.ticketmaster.ca/nat-alex-wolff-the-soon-tour-toronto-ont
+ ario-02-10-2027/event/10006579B87A8CBF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/nat-alex-wolff-the-soon
+ -tour-toronto-ontario-02-10-2027/event/10006579B87A8CBF
+END:VEVENT
+END:VCALENDAR

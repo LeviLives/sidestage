@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261223-69972409@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Mason Kruger Trio: A Jazz Tuned Christmas at Art House Cafe
+LOCATION:Art House Cafe\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-art-house-cafe-mason-kruger-trio-
+ 23-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-art-house-cafe-m
+ ason-kruger-trio-23-december
+END:VEVENT
+END:VCALENDAR

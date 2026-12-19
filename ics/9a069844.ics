@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270214-9a069844@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Hannaford Street Silver Band presents Brass Tango at Jane Mallet
+ t
+LOCATION:Jane Mallett\, Toronto\, ON
+URL:https://www.ticketmaster.ca/hannaford-street-silver-band-presents-br
+ ass-toronto-ontario-02-14-2027/event/100064FED2871A5F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/hannaford-street-silver
+ -band-presents-brass-toronto-ontario-02-14-2027/event/100064FED2871A5F
+END:VEVENT
+END:VCALENDAR

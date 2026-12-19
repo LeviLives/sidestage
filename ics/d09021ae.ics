@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270722-d09021ae@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Fall Out Boy: Twilight Of The Punks at Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON
+URL:https://www.ticketmaster.ca/fall-out-boy-twilight-of-the-toronto-ont
+ ario-07-22-2027/event/10006564CDFED572
+DESCRIPTION:Listing: https://www.ticketmaster.ca/fall-out-boy-twilight-o
+ f-the-toronto-ontario-07-22-2027/event/10006564CDFED572
+END:VEVENT
+END:VCALENDAR

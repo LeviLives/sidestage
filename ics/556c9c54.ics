@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270309-556c9c54@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Forrest Nolan - Indie Movie Soundtrack Live at Great Hall
+LOCATION:Great Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/forrest-nolan-indie-movie-soundtrack-liv
+ e-toronto-ontario-03-09-2027/event/10006577C16781C5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/forrest-nolan-indie-mov
+ ie-soundtrack-live-toronto-ontario-03-09-2027/event/10006577C16781C5
+END:VEVENT
+END:VCALENDAR

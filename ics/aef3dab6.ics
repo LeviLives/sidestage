@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261226-aef3dab6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Von Rex and Friends ft. Lynn Miles\, Calum Jackson\, Jake Von Wu
+ rden & more at Irene's Pub
+LOCATION:Irene's Pub\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-irenes-von-rex-26-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-irenes-von-rex-2
+ 6-december
+END:VEVENT
+END:VCALENDAR

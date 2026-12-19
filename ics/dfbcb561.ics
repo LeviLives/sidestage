@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270129-dfbcb561@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Dead Tired (ft. George Pettit of Alexisonfire) at Rum Runners
+LOCATION:Rum Runners\, London\, ON
+URL:https://londonmusichall.com/events/dead-tired-with-evil-age-strange-
+ ways-and-age-of-despair/
+DESCRIPTION:Listing: https://londonmusichall.com/events/dead-tired-with-
+ evil-age-strange-ways-and-age-of-despair/
+END:VEVENT
+END:VCALENDAR

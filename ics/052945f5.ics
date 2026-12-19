@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270303-052945f5@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Northlane: THE ANEMOIA TOUR at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/northlane-the-anemoia-tour-toronto-ontar
+ io-03-03-2027/event/10006531E34E764E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/northlane-the-anemoia-t
+ our-toronto-ontario-03-03-2027/event/10006531E34E764E
+END:VEVENT
+END:VCALENDAR

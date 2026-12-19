@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270421-18fb1c17@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Foy Vance World Tour 2026 & 2027 at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/foy-vance-world-tour-2026-2027-toronto-o
+ ntario-04-21-2027/event/10006451D2F363B1
+DESCRIPTION:Listing: https://www.ticketmaster.ca/foy-vance-world-tour-20
+ 26-2027-toronto-ontario-04-21-2027/event/10006451D2F363B1
+END:VEVENT
+END:VCALENDAR

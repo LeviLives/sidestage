@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270317-f8c4b26c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Charley Crockett at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/charley-crockett-toronto-ontario-03-17-2
+ 027/event/1000656CC1F7B31B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/charley-crockett-toront
+ o-ontario-03-17-2027/event/1000656CC1F7B31B
+END:VEVENT
+END:VCALENDAR

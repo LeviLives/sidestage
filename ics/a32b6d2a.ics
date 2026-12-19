@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270311-a32b6d2a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Dogpark at Lee's Palace
+LOCATION:Lee's Palace\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/dogpark-lees-palace-tickets/15050503
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/dogpark-lees-palace-
+ tickets/15050503
+END:VEVENT
+END:VCALENDAR

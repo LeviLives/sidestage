@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270515-2075d298@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:David Cross at Queen Elizabeth
+LOCATION:Queen Elizabeth\, Toronto\, ON
+URL:https://admitone.com/events/david-cross-toronto-181731
+DESCRIPTION:Listing: https://admitone.com/events/david-cross-toronto-181
+ 731
+END:VEVENT
+END:VCALENDAR

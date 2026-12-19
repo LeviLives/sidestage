@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270318-da34864a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:SIGNAL HILL at Under the Neon Palms at the El Mocambo
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/signal-hill-under-the-neon-palms-at-t
+ ickets/14439474
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/signal-hill-under-th
+ e-neon-palms-at-tickets/14439474
+END:VEVENT
+END:VCALENDAR

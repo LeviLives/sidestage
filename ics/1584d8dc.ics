@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270122-1584d8dc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Sam Cousineau and Valerie Lacombe at The Robo Lounge
+LOCATION:The Robo Lounge\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-bar-robo-sam-cousineau-and-valeri
+ e-lacombe-22-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-bar-robo-sam-cou
+ sineau-and-valerie-lacombe-22-january
+END:VEVENT
+END:VCALENDAR

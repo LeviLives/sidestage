@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270518-9052dd75@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Angus & Julia Stone at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/angus-julia-stone-toronto-ontario-05-18-
+ 2027/event/10006563AAC759B9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/angus-julia-stone-toron
+ to-ontario-05-18-2027/event/10006563AAC759B9
+END:VEVENT
+END:VCALENDAR

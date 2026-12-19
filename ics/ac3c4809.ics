@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270216-ac3c4809@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Chelsea Cutler - IS THIS THE END? Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/chelsea-cutler-is-this-the-end-toronto-o
+ ntario-02-16-2027/event/1000653CFFA44EFD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/chelsea-cutler-is-this-
+ the-end-toronto-ontario-02-16-2027/event/1000653CFFA44EFD
+END:VEVENT
+END:VCALENDAR

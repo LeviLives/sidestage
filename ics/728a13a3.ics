@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270115-728a13a3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Emo Night Toronto at Sneaky Dee's at Sneaky Dee's
+LOCATION:Sneaky Dee's\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/emo-night-toronto-at-sneaky-sneaky-de
+ es-concert-venue-tickets/15063023
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/emo-night-toronto-at
+ -sneaky-sneaky-dees-concert-venue-tickets/15063023
+END:VEVENT
+END:VCALENDAR

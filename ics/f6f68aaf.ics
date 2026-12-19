@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270209-f6f68aaf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Onslaught + VOID at Rainbow Bistro
+LOCATION:Rainbow Bistro\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/metal-rainbow-bistro-onslaught-9-febru
+ ary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/metal-rainbow-bistro-
+ onslaught-9-february
+END:VEVENT
+END:VCALENDAR

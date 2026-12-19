@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270221-e3b52ac6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:CURRENTS: OUR FATES LIE IN TANDEM at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/currents-our-fates-lie-in-tandem-toronto
+ -ontario-02-21-2027/event/1000655D857E31DF
+DESCRIPTION:Listing: https://www.ticketmaster.ca/currents-our-fates-lie-
+ in-tandem-toronto-ontario-02-21-2027/event/1000655D857E31DF
+END:VEVENT
+END:VCALENDAR

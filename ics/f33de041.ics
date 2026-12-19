@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-f33de041@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Comfortably Numb – Canada’s Pink Floyd Show at Algonquin Commons
+  Theatre
+LOCATION:Algonquin Commons Theatre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/cover-tribute-algonquin-commons-pink-f
+ loyd-show
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/cover-tribute-algonqu
+ in-commons-pink-floyd-show
+END:VEVENT
+END:VCALENDAR

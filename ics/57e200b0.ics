@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270220-57e200b0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Westwood & pryme! at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://admitone.com/events/westwood-pryme-toronto-183974
+DESCRIPTION:Listing: https://admitone.com/events/westwood-pryme-toronto-
+ 183974
+END:VEVENT
+END:VCALENDAR

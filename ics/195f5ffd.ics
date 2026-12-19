@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270426-195f5ffd@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Haiden Henderson at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/haiden-henderson-toronto-ontario-04-26-2
+ 027/event/10006535CF7255FB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/haiden-henderson-toront
+ o-ontario-04-26-2027/event/10006535CF7255FB
+END:VEVENT
+END:VCALENDAR

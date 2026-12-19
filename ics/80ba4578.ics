@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261227-80ba4578@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Country Music Appreciation Club with Matthew and Curtis Chaffey 
+ - Matinée at Irene's Pub
+LOCATION:Irene's Pub\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/country-irenes-matthew-and-curtis-chaf
+ fey-27-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/country-irenes-matthe
+ w-and-curtis-chaffey-27-december
+END:VEVENT
+END:VCALENDAR

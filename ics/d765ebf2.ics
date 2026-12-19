@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270423-d765ebf2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Ty Myers: The Legal Tour 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ty-myers-the-legal-tour-2027-toronto-ont
+ ario-04-23-2027/event/1000657D05E0DE72
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ty-myers-the-legal-tour
+ -2027-toronto-ontario-04-23-2027/event/1000657D05E0DE72
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270131-e7c7b525@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:La Roux - The Old Flames Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/la-roux-the-old-flames-tour-toronto-onta
+ rio-01-31-2027/event/10006528F840581E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/la-roux-the-old-flames-
+ tour-toronto-ontario-01-31-2027/event/10006528F840581E
+END:VEVENT
+END:VCALENDAR

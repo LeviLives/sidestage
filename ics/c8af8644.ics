@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270126-c8af8644@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:The Womack Sisters at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-womack-sisters-toronto-ontario-01-26
+ -2027/event/1000657787DD2F0A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-womack-sisters-toro
+ nto-ontario-01-26-2027/event/1000657787DD2F0A
+END:VEVENT
+END:VCALENDAR

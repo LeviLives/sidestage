@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261225-13dc58a9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Birds of a Feather at Hard Rock Hotel & Casino Ottawa
+LOCATION:Hard Rock Hotel & Casino Ottawa\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa-birds-of-a-feath
+ er-25-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-hard-rock-ottawa
+ -birds-of-a-feather-25-december
+END:VEVENT
+END:VCALENDAR

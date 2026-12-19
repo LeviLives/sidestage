@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270401-8cb145ee@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:brakence - the marroW tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/brakence-the-marrow-tour-toronto-ontario
+ -04-01-2027/event/10006556E6605169
+DESCRIPTION:Listing: https://www.ticketmaster.ca/brakence-the-marrow-tou
+ r-toronto-ontario-04-01-2027/event/10006556E6605169
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270424-7c127e0d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Sam Fender: North America Tour '27 at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/sam-fender-north-america-tour-27-toronto
+ -ontario-04-24-2027/event/1000656ACA76BE29
+DESCRIPTION:Listing: https://www.ticketmaster.ca/sam-fender-north-americ
+ a-tour-27-toronto-ontario-04-24-2027/event/1000656ACA76BE29
+END:VEVENT
+END:VCALENDAR

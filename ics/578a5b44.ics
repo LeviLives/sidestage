@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270115-578a5b44@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Chris Lorenzo at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/chris-lorenzo-toronto-ontario-01-15-2027
+ /event/10006550124F29C5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/chris-lorenzo-toronto-o
+ ntario-01-15-2027/event/10006550124F29C5
+END:VEVENT
+END:VCALENDAR

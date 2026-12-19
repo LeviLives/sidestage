@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261226-f602e477@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:The Everything Bagel Toasts the Avant-Garde Bar at Avant-Garde B
+ ar
+LOCATION:Avant-Garde Bar\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/alternative-avant-garde-bar-the-everyt
+ hing-bagel-26-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/alternative-avant-gar
+ de-bar-the-everything-bagel-26-december
+END:VEVENT
+END:VCALENDAR

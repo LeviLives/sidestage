@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270504-d526f44f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Broken by the Scream at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/broken-by-the-scream-toronto-ontario-05-
+ 04-2027/event/1000655AB7218AF3
+DESCRIPTION:Listing: https://www.ticketmaster.ca/broken-by-the-scream-to
+ ronto-ontario-05-04-2027/event/1000655AB7218AF3
+END:VEVENT
+END:VCALENDAR

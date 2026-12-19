@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270325-847ded99@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:SAINT LEVANT - AFANDI WORLD TOUR at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/saint-levant-afandi-world-tour-toronto-o
+ ntario-03-25-2027/event/10006519F08E9E4C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/saint-levant-afandi-wor
+ ld-tour-toronto-ontario-03-25-2027/event/10006519F08E9E4C
+END:VEVENT
+END:VCALENDAR

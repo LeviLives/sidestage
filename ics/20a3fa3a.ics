@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270226-20a3fa3a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Global Underground & Ozmozis presents Spencer Brown Nubreed Tour
+  at Demo Room
+LOCATION:Demo Room\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/spencer-brown-nubreed-tour-demo-room-
+ tickets/14444834
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/spencer-brown-nubree
+ d-tour-demo-room-tickets/14444834
+END:VEVENT
+END:VCALENDAR

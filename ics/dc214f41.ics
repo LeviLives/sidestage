@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261228-dc214f41@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Clara Night Series & Orot Present: ZEHAVI @ FYE Ultraclub at FYE
+  Ultra Club
+LOCATION:FYE Ultra Club\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/clara-night-series-orot-fye-ultra-clu
+ b-tickets/14418904
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/clara-night-series-o
+ rot-fye-ultra-club-tickets/14418904
+END:VEVENT
+END:VCALENDAR

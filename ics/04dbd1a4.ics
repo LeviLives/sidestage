@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261219-04dbd1a4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Northern Outlaw Wrestling presents: Seasons Beatings! With speci
+ al guests Soul Saver at The Lion Brewery
+LOCATION:The Lion Brewery\, Waterloo\, ON
+URL:https://www.ticketscene.ca/events/66656/
+DESCRIPTION:Listing: https://www.ticketscene.ca/events/66656/
+END:VEVENT
+END:VCALENDAR

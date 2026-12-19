@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270407-2daafcac@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:HYUKOH [33] TOUR at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/hyukoh-33-tour-toronto-ontario-04-07-202
+ 7/event/1000655EC2EDA195
+DESCRIPTION:Listing: https://www.ticketmaster.ca/hyukoh-33-tour-toronto-
+ ontario-04-07-2027/event/1000655EC2EDA195
+END:VEVENT
+END:VCALENDAR

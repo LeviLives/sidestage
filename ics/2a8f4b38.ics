@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270420-2a8f4b38@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ricky Montgomery: The Monty Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ricky-montgomery-the-monty-tour-toronto-
+ ontario-04-20-2027/event/100065611FAF9914
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ricky-montgomery-the-mo
+ nty-tour-toronto-ontario-04-20-2027/event/100065611FAF9914
+END:VEVENT
+END:VCALENDAR

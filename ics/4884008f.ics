@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270226-4884008f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Interplanetary Criminal at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/interplanetary-criminal-toronto-ontario-
+ 02-26-2027/event/1000654914339D6A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/interplanetary-criminal
+ -toronto-ontario-02-26-2027/event/1000654914339D6A
+END:VEVENT
+END:VCALENDAR

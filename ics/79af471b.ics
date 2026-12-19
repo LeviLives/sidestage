@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20271002-79af471b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Lisa LeBlanc at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/lisa-leblanc-toronto-ontario-10-02-2027/
+ event/1000651FC5B90822
+DESCRIPTION:Listing: https://www.ticketmaster.ca/lisa-leblanc-toronto-on
+ tario-10-02-2027/event/1000651FC5B90822
+END:VEVENT
+END:VCALENDAR

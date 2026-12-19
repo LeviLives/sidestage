@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261220-47569198@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Choir! Choir! Choir!: Un-Silent Night at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/pop-national-arts-centre-choir-choir-c
+ hoir-20-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/pop-national-arts-cen
+ tre-choir-choir-choir-20-december
+END:VEVENT
+END:VCALENDAR

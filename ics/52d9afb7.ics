@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270313-52d9afb7@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Boy Throb's Real Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/boy-throbs-real-tour-toronto-ontario-03-
+ 13-2027/event/1000655C4B157BF5
+DESCRIPTION:Listing: https://www.ticketmaster.ca/boy-throbs-real-tour-to
+ ronto-ontario-03-13-2027/event/1000655C4B157BF5
+END:VEVENT
+END:VCALENDAR

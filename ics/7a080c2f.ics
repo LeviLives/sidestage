@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270211-7a080c2f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Art of the Duo at GigSpace
+LOCATION:GigSpace\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-gigspace-tim-bedner-with-special-
+ guest-steve-amirault-11-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-gigspace-tim-bed
+ ner-with-special-guest-steve-amirault-11-february
+END:VEVENT
+END:VCALENDAR

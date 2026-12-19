@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270409-a6748408@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Beach Bunny: Out of Office Tour with special guest Daisy Grenade
+  at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/beach-bunny-out-of-office-tour-toronto-o
+ ntario-04-09-2027/event/10006562DE609C22
+DESCRIPTION:Listing: https://www.ticketmaster.ca/beach-bunny-out-of-offi
+ ce-tour-toronto-ontario-04-09-2027/event/10006562DE609C22
+END:VEVENT
+END:VCALENDAR

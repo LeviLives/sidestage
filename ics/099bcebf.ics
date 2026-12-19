@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270117-099bcebf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Candlelight Markham: Coldplay & Imagine Dragons at Toronto Marri
+ ott Markham
+LOCATION:Toronto Marriott Markham\, Toronto\, ON
+URL:https://fever.pxf.io/c/6258866/1928078/16345?prodsku=320575&u=https%
+ 3A%2F%2Ffeverup.com%2Fm%2F320575&intsrc=APIG_15532
+DESCRIPTION:Listing: https://fever.pxf.io/c/6258866/1928078/16345?prodsk
+ u=320575&u=https%3A%2F%2Ffeverup.com%2Fm%2F320575&intsrc=APIG_15532
+END:VEVENT
+END:VCALENDAR

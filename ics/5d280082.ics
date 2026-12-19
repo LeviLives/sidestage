@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270326-5d280082@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Morat - YEM World Tour 2027 at History
+LOCATION:History\, Toronto\, ON
+URL:https://www.ticketmaster.ca/morat-yem-world-tour-2027-toronto-ontari
+ o-03-26-2027/event/100064B27543259C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/morat-yem-world-tour-20
+ 27-toronto-ontario-03-26-2027/event/100064B27543259C
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270413-79f094f8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:DIIV- ZIRP! The World at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/diiv-zirp-the-world-toronto-ontario-04-1
+ 3-2027/event/10006556EBE75D05
+DESCRIPTION:Listing: https://www.ticketmaster.ca/diiv-zirp-the-world-tor
+ onto-ontario-04-13-2027/event/10006556EBE75D05
+END:VEVENT
+END:VCALENDAR

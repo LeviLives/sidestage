@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270107-53c86dc4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Krystal Jessup w/ Austin Campbell & Ness at LIVE! on Elgin
+LOCATION:LIVE! on Elgin\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-live-on-elgin-krystal-jessup-7-ja
+ nuary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-live-on-elgin-kr
+ ystal-jessup-7-january
+END:VEVENT
+END:VCALENDAR

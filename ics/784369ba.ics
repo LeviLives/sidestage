@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-784369ba@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Wing Night (The Band): New Year's Eve at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/wing-night-the-band-new-years-toronto-on
+ tario-12-31-2026/event/100065479188CE91
+DESCRIPTION:Listing: https://www.ticketmaster.ca/wing-night-the-band-new
+ -years-toronto-ontario-12-31-2026/event/100065479188CE91
+END:VEVENT
+END:VCALENDAR

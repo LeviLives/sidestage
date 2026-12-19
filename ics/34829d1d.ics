@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261221-34829d1d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Peter Woods and Nick Gummeson Holiday Show at The Robo Lounge
+LOCATION:The Robo Lounge\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-bar-robo-peter-woods-and-nick-gum
+ meson-21-december
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-bar-robo-peter-w
+ oods-and-nick-gummeson-21-december
+END:VEVENT
+END:VCALENDAR

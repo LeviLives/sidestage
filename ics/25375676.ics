@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-25375676@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dwayne Gretzky New Year's Eve 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dwayne-gretzky-new-years-eve-2027-toront
+ o-ontario-12-31-2026/event/1000655EEAD8D9C9
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dwayne-gretzky-new-year
+ s-eve-2027-toronto-ontario-12-31-2026/event/1000655EEAD8D9C9
+END:VEVENT
+END:VCALENDAR

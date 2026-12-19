@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261231-f7b9e16d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Years Eve 2027 at Back Alley @ Queen and Dufferin
+LOCATION:Back Alley @ Queen and Dufferin\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/new-years-eve-2027-back-alley-queen-a
+ nd-tickets/15074403
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/new-years-eve-2027-b
+ ack-alley-queen-and-tickets/15074403
+END:VEVENT
+END:VCALENDAR

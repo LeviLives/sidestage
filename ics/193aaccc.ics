@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-193aaccc@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:SIMPLE PLAN: BIGGER THAN YOU THINK! Canada Tour at Scotiabank Ar
+ ena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-toront
+ o-ontario-02-05-2027/event/10006542927768CB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/simple-plan-bigger-than
+ -you-think-toronto-ontario-02-05-2027/event/10006542927768CB
+END:VEVENT
+END:VCALENDAR

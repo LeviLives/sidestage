@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270505-2e0cbe22@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Leo Middea - Notícias De Puglia Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/leo-middea-noticias-de-puglia-tour-toron
+ to-ontario-05-05-2027/event/1000655F45D921BC
+DESCRIPTION:Listing: https://www.ticketmaster.ca/leo-middea-noticias-de-
+ puglia-tour-toronto-ontario-05-05-2027/event/1000655F45D921BC
+END:VEVENT
+END:VCALENDAR

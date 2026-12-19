@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-f85ab4b3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Christian Kuria - EAST TOUR at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/christian-kuria-east-tour-toronto-ontari
+ o-03-20-2027/event/1000653E91E66A0F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/christian-kuria-east-to
+ ur-toronto-ontario-03-20-2027/event/1000653E91E66A0F
+END:VEVENT
+END:VCALENDAR

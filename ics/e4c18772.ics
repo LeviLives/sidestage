@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270424-e4c18772@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:The Chats US TOUR at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-chats-us-tour-toronto-ontario-04-24-
+ 2027/event/100065551799626B
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-chats-us-tour-toron
+ to-ontario-04-24-2027/event/100065551799626B
+END:VEVENT
+END:VCALENDAR

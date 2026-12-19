@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-ffa7ce46@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Valley - Do You Need To Be Entertained? The Tour at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/valley-do-you-need-to-be-toronto-ontario
+ -03-20-2027/event/1000652EE7F895D1
+DESCRIPTION:Listing: https://www.ticketmaster.ca/valley-do-you-need-to-b
+ e-toronto-ontario-03-20-2027/event/1000652EE7F895D1
+END:VEVENT
+END:VCALENDAR

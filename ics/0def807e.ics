@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270218-0def807e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Alan Walker at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/alan-walker-toronto-ontario-02-18-2027/e
+ vent/1000652A2B607319
+DESCRIPTION:Listing: https://www.ticketmaster.ca/alan-walker-toronto-ont
+ ario-02-18-2027/event/1000652A2B607319
+END:VEVENT
+END:VCALENDAR

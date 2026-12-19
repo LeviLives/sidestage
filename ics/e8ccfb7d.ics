@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270101-e8ccfb7d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Wax Shadows\, All Vinyl at Ground Control
+LOCATION:Ground Control\, Toronto\, ON
+URL:https://www.eventbrite.ca/e/wax-shadows-all-vinyl-goth-post-punk-dar
+ kwave-new-wave-industrial-tickets-2004718852052?aff=ebdsoporgprofile
+DESCRIPTION:Listing: https://www.eventbrite.ca/e/wax-shadows-all-vinyl-g
+ oth-post-punk-darkwave-new-wave-industrial-tickets-2004718852052?aff=ebd
+ soporgprofile
+END:VEVENT
+END:VCALENDAR

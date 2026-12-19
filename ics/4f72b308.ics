@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270227-4f72b308@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Richard Clayderman: Eternal Love - Live in Toronto at Meridian H
+ all
+LOCATION:Meridian Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/richard-clayderman-eternal-love-live-in-
+ toronto-ontario-02-27-2027/event/10006505D3C4CB33
+DESCRIPTION:Listing: https://www.ticketmaster.ca/richard-clayderman-eter
+ nal-love-live-in-toronto-ontario-02-27-2027/event/10006505D3C4CB33
+END:VEVENT
+END:VCALENDAR

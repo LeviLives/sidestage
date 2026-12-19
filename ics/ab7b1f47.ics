@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270328-ab7b1f47@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Alex Sampson at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/alex-sampson-toronto-ontario-03-28-2027/
+ event/1000655C00ADE582
+DESCRIPTION:Listing: https://www.ticketmaster.ca/alex-sampson-toronto-on
+ tario-03-28-2027/event/1000655C00ADE582
+END:VEVENT
+END:VCALENDAR

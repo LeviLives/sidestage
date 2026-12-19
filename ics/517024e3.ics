@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-517024e3@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Nolan Stoqua - Album Support Tour at Art House Cafe
+LOCATION:Art House Cafe\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-art-house-cafe-nolan-stoqua-5-feb
+ ruary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-art-house-cafe-n
+ olan-stoqua-5-february
+END:VEVENT
+END:VCALENDAR

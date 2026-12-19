@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-26ecccd2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART:20270123T190000
+DTEND:20270123T220000
+SUMMARY:KT Tunstall - Eye to the Telescope 20th Anniversary Tour at Bron
+ son Centre
+LOCATION:Bronson Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/rock-bronson-centre-kt-tunstall-23-jan
+ uary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/rock-bronson-centre-k
+ t-tunstall-23-january
+END:VEVENT
+END:VCALENDAR

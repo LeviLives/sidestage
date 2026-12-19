@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-64336bc9@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Honeymoon Suite at Under the Neon Palms at the El Mocambo
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/honeymoon-suite-under-the-neon-palms-
+ at-tickets/14431704
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/honeymoon-suite-unde
+ r-the-neon-palms-at-tickets/14431704
+END:VEVENT
+END:VCALENDAR

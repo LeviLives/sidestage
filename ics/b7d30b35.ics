@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270316-b7d30b35@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Less Than Jake / Gob - All My Best Friends Are Canadian Tour at 
+ History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/less-than-jake-gob-all-my-toronto-ontari
+ o-03-16-2027/event/1000655DFC1DDDAE
+DESCRIPTION:Listing: https://www.ticketmaster.ca/less-than-jake-gob-all-
+ my-toronto-ontario-03-16-2027/event/1000655DFC1DDDAE
+END:VEVENT
+END:VCALENDAR

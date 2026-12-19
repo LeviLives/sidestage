@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270417-97dcb43a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:SUPERSONIC at Under the Neon Palms at the El Mocambo
+LOCATION:Under the Neon Palms at the El Mocambo\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/supersonic-under-the-neon-palms-at-ti
+ ckets/14451354
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/supersonic-under-the
+ -neon-palms-at-tickets/14451354
+END:VEVENT
+END:VCALENDAR

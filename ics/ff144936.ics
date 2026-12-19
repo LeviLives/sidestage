@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270403-ff144936@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Welcome Back My Friends: An Evening With Emerson\, Lake\, & Palm
+ er at VENUE: LONDON MUSIC HALL
+LOCATION:VENUE: LONDON MUSIC HALL\, London\, ON
+URL:https://londonmusichall.com/events/an-evening-with-emerson-lake-palm
+ er/
+DESCRIPTION:Listing: https://londonmusichall.com/events/an-evening-with-
+ emerson-lake-palmer/
+END:VEVENT
+END:VCALENDAR

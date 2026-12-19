@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270309-803ef67e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Way Dynamic at TD Music Hall
+LOCATION:TD Music Hall\, Toronto\, ON
+URL:https://www.weare-inthefuture.com/tm-event/way-dynamic/
+DESCRIPTION:Listing: https://www.weare-inthefuture.com/tm-event/way-dyna
+ mic/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270223-3ad13c81@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:MorMor at Horseshoe Tavern
+LOCATION:Horseshoe Tavern\, Toronto\, ON
+URL:https://www.ticketmaster.ca/mormor-toronto-ontario-02-23-2027/event/
+ 10006556A7D4867A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/mormor-toronto-ontario-
+ 02-23-2027/event/10006556A7D4867A
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270501-5412082c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:August Burns Red- Seasons of Surrender Tour at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/august-burns-red-seasons-of-surre
+ nder-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/august-burns-red
+ -seasons-of-surrender-tour/
+END:VEVENT
+END:VCALENDAR

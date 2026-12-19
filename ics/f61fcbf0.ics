@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270218-f61fcbf0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Gracie Abrams: The Look at My Life Tour presented by Capital One
+  at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/gracie-abrams-the-look-at-my-toronto-ont
+ ario-02-18-2027/event/100064ACDD6154D0
+DESCRIPTION:Listing: https://www.ticketmaster.ca/gracie-abrams-the-look-
+ at-my-toronto-ontario-02-18-2027/event/100064ACDD6154D0
+END:VEVENT
+END:VCALENDAR

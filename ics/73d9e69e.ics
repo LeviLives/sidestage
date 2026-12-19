@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270203-73d9e69e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:FRENCH 79: CLOSE TO THE GIANTS TOUR at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/french-79-close-to-the-giants-toronto-on
+ tario-02-03-2027/event/100064882ADCF8D2
+DESCRIPTION:Listing: https://www.ticketmaster.ca/french-79-close-to-the-
+ giants-toronto-ontario-02-03-2027/event/100064882ADCF8D2
+END:VEVENT
+END:VCALENDAR

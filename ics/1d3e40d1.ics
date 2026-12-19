@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270511-1d3e40d1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:The Warning - Everything's Falling World Tour at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-warning-everythings-falling-world-to
+ ur-toronto-ontario-05-11-2027/event/1000652AFFBFC4B8
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-warning-everythings
+ -falling-world-tour-toronto-ontario-05-11-2027/event/1000652AFFBFC4B8
+END:VEVENT
+END:VCALENDAR

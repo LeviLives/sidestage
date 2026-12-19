@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270205-9bce2c5b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Kirk Diamond Live at the National Arts Centre! at National Arts 
+ Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/reggae-national-arts-centre-kirk-diamo
+ nd-5-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/reggae-national-arts-
+ centre-kirk-diamond-5-february
+END:VEVENT
+END:VCALENDAR

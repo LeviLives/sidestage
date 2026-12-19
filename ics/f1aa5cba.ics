@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261230-f1aa5cba@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Andrew Bayer: A Light That Guides Weary Travelers Home at Mod Cl
+ ub
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/andrew-bayer-a-light-that-guides-toronto
+ -ontario-12-30-2026/event/10006529C1FAD90A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/andrew-bayer-a-light-th
+ at-guides-toronto-ontario-12-30-2026/event/10006529C1FAD90A
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270409-a9f7d183@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Worldpeace DMT at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/worldpeace-dmt-toronto-ontario-04-09-202
+ 7/event/100065504E8EBA5F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/worldpeace-dmt-toronto-
+ ontario-04-09-2027/event/100065504E8EBA5F
+END:VEVENT
+END:VCALENDAR

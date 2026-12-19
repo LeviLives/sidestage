@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270417-e989f29f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:A Special Evening with Dan Mangan at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/a-special-evening-with-dan-mangan-toront
+ o-ontario-04-17-2027/event/1000655EE09DCBEB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/a-special-evening-with-
+ dan-mangan-toronto-ontario-04-17-2027/event/1000655EE09DCBEB
+END:VEVENT
+END:VCALENDAR

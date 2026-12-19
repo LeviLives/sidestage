@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270207-fae461e0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Graham Lindsey at Red Bird
+LOCATION:Red Bird\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-red-bird-graham-lindsey-7-februar
+ y-1dc40
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-red-bird-graham-
+ lindsey-7-february-1dc40
+END:VEVENT
+END:VCALENDAR

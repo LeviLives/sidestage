@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261226-84f7eb26@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:ØTTA | Boxing Day Special at CODA
+LOCATION:CODA\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/tta-boxing-day-special-coda-tickets/1
+ 4406964
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/tta-boxing-day-speci
+ al-coda-tickets/14406964
+END:VEVENT
+END:VCALENDAR

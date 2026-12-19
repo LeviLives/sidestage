@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270312-0c53202e@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Mary Wallopers at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-mary-wallopers-toronto-ontario-03-12
+ -2027/event/10006505C0A56C05
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-mary-wallopers-toro
+ nto-ontario-03-12-2027/event/10006505C0A56C05
+END:VEVENT
+END:VCALENDAR

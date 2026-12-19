@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270307-67ce7dcf@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Dinosaur Jr. - Spring Tour 2027 at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/dinosaur-jr-spring-tour-2027-toronto-ont
+ ario-03-07-2027/event/10006515E97AB51C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/dinosaur-jr-spring-tour
+ -2027-toronto-ontario-03-07-2027/event/10006515E97AB51C
+END:VEVENT
+END:VCALENDAR

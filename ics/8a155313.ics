@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270612-8a155313@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Riley Green: That's Just Me Tour at RBC Amphitheatre
+LOCATION:RBC Amphitheatre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/riley-green-thats-just-me-tour-toronto-o
+ ntario-06-12-2027/event/10006532CB6FEB16
+DESCRIPTION:Listing: https://www.ticketmaster.ca/riley-green-thats-just-
+ me-tour-toronto-ontario-06-12-2027/event/10006532CB6FEB16
+END:VEVENT
+END:VCALENDAR

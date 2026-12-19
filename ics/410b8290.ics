@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270226-410b8290@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Babyfxce E - The Xperience Tour at Concert Hall
+LOCATION:Concert Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/babyfxce-e-the-xperience-tour-toronto-on
+ tario-02-26-2027/event/10006553286A43DB
+DESCRIPTION:Listing: https://www.ticketmaster.ca/babyfxce-e-the-xperienc
+ e-tour-toronto-ontario-02-26-2027/event/10006553286A43DB
+END:VEVENT
+END:VCALENDAR

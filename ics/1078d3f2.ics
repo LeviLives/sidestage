@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270406-1078d3f2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:NOGA EREZ - DUCK SEASON TOUR 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/noga-erez-duck-season-tour-2027-toronto-
+ ontario-04-06-2027/event/1000656B9B2389AD
+DESCRIPTION:Listing: https://www.ticketmaster.ca/noga-erez-duck-season-t
+ our-2027-toronto-ontario-04-06-2027/event/1000656B9B2389AD
+END:VEVENT
+END:VCALENDAR

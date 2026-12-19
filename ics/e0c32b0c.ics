@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270319-e0c32b0c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Tiffany Day - Halo World Tour at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/tiffany-day-halo-world-tour-toronto-onta
+ rio-03-19-2027/event/10006569CE9E8BD8
+DESCRIPTION:Listing: https://www.ticketmaster.ca/tiffany-day-halo-world-
+ tour-toronto-ontario-03-19-2027/event/10006569CE9E8BD8
+END:VEVENT
+END:VCALENDAR

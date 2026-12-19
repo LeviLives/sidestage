@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270411-fb833ccb@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:The Interrupters at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/the-interrupters-2/
+DESCRIPTION:Listing: https://londonmusichall.com/events/the-interrupters
+ -2/
+END:VEVENT
+END:VCALENDAR

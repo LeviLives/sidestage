@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20271020-f5fcc0d2@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:King Gizzard and the Lizard Wizard at Theatre at Great Canadian 
+ Toronto
+LOCATION:Theatre at Great Canadian Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/king-gizzard-and-the-lizard-wizard-toron
+ to-ontario-10-20-2027/event/10006565D1B5B10D
+DESCRIPTION:Listing: https://www.ticketmaster.ca/king-gizzard-and-the-li
+ zard-wizard-toronto-ontario-10-20-2027/event/10006565D1B5B10D
+END:VEVENT
+END:VCALENDAR

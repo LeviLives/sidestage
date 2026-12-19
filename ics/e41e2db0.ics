@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270930-e41e2db0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:The Dead South at Massey Hall
+LOCATION:Massey Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/the-dead-south-toronto-ontario-09-30-202
+ 7/event/10006565BE018B4F
+DESCRIPTION:Listing: https://www.ticketmaster.ca/the-dead-south-toronto-
+ ontario-09-30-2027/event/10006565BE018B4F
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270410-a1b39f81@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Chris Franjola at Royal
+LOCATION:Royal\, Toronto\, ON
+URL:https://admitone.com/events/chris-franjola-toronto-175775
+DESCRIPTION:Listing: https://admitone.com/events/chris-franjola-toronto-
+ 175775
+END:VEVENT
+END:VCALENDAR

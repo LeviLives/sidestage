@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261230-338403fa@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Mugs & Melodies at Art House Cafe
+LOCATION:Art House Cafe\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/folk-art-house-cafe-alyssa-hope-30-dec
+ ember
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/folk-art-house-cafe-a
+ lyssa-hope-30-december
+END:VEVENT
+END:VCALENDAR

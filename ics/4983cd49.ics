@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270305-4983cd49@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Jeff Martin at TD Music Hall - Allied Music Centre
+LOCATION:TD Music Hall - Allied Music Centre\, Toronto\, ON
+URL:https://www.ticketmaster.ca/jeff-martin-toronto-ontario-03-05-2027/e
+ vent/1000655ECA9AAD95
+DESCRIPTION:Listing: https://www.ticketmaster.ca/jeff-martin-toronto-ont
+ ario-03-05-2027/event/1000655ECA9AAD95
+END:VEVENT
+END:VCALENDAR

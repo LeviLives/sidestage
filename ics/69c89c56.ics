@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270123-69c89c56@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:WolfGANG Sessions #30 with John Storgårds at National Arts Centr
+ e
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/classical-national-arts-centre-john-st
+ org-rds-23-january
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/classical-national-ar
+ ts-centre-john-storg-rds-23-january
+END:VEVENT
+END:VCALENDAR

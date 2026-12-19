@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270529-abebdd3f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Ty Segall at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/ty-segall-toronto-ontario-05-29-2027/eve
+ nt/1000656AB1449393
+DESCRIPTION:Listing: https://www.ticketmaster.ca/ty-segall-toronto-ontar
+ io-05-29-2027/event/1000656AB1449393
+END:VEVENT
+END:VCALENDAR

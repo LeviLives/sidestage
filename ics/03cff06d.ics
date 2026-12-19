@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270320-03cff06d@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:SAINT LEVANT – AFANDI WORLD TOUR at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/saint-levant-afandi-world-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/saint-levant-afa
+ ndi-world-tour/
+END:VEVENT
+END:VCALENDAR

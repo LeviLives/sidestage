@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270512-38a41966@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:John Michael Howell: The Poet Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/john-michael-howell-the-poet-tour-toront
+ o-ontario-05-12-2027/event/10006569E582A92A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/john-michael-howell-the
+ -poet-tour-toronto-ontario-05-12-2027/event/10006569E582A92A
+END:VEVENT
+END:VCALENDAR

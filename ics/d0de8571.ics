@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20271014-d0de8571@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Charlotte Cardin - Midnight\, mon amour Tour at Coca-Cola Colise
+ um
+LOCATION:Coca-Cola Coliseum\, Toronto\, ON
+URL:https://www.ticketmaster.ca/charlotte-cardin-midnight-mon-amour-tour
+ -toronto-ontario-10-14-2027/event/100065501B235D5A
+DESCRIPTION:Listing: https://www.ticketmaster.ca/charlotte-cardin-midnig
+ ht-mon-amour-tour-toronto-ontario-10-14-2027/event/100065501B235D5A
+END:VEVENT
+END:VCALENDAR

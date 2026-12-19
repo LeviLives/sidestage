@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270211-15c3fec4@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Flore Laurentienne at National Arts Centre
+LOCATION:National Arts Centre\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/electronic-national-arts-centre-flore-
+ laurentienne-11-february
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/electronic-national-a
+ rts-centre-flore-laurentienne-11-february
+END:VEVENT
+END:VCALENDAR

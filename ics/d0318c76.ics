@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270309-d0318c76@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Overpass at Drake Underground
+LOCATION:Drake Underground\, Toronto\, ON
+URL:https://www.ticketmaster.ca/overpass-toronto-ontario-03-09-2027/even
+ t/10006577FBABDF56
+DESCRIPTION:Listing: https://www.ticketmaster.ca/overpass-toronto-ontari
+ o-03-09-2027/event/10006577FBABDF56
+END:VEVENT
+END:VCALENDAR

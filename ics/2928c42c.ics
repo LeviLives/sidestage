@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270303-2928c42c@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Yoke Lore - Kisses + Fists Tour at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/yoke-lore-kisses-fists-tour-toronto-onta
+ rio-03-03-2027/event/10006577BF527F08
+DESCRIPTION:Listing: https://www.ticketmaster.ca/yoke-lore-kisses-fists-
+ tour-toronto-ontario-03-03-2027/event/10006577BF527F08
+END:VEVENT
+END:VCALENDAR

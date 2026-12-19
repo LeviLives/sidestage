@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270216-5d186382@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Penelope Road at Mod Club
+LOCATION:Mod Club\, Toronto\, ON
+URL:https://www.ticketmaster.ca/penelope-road-toronto-ontario-02-16-2027
+ /event/10006556B93CD4D1
+DESCRIPTION:Listing: https://www.ticketmaster.ca/penelope-road-toronto-o
+ ntario-02-16-2027/event/10006556B93CD4D1
+END:VEVENT
+END:VCALENDAR

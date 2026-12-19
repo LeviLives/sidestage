@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270306-e0cee6ef@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Air Supply - A Matter Of Time Canada Tour at Theatre at Great Ca
+ nadian Toronto
+LOCATION:Theatre at Great Canadian Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/air-supply-a-matter-of-time-toronto-onta
+ rio-03-06-2027/event/1000652CB32B13A6
+DESCRIPTION:Listing: https://www.ticketmaster.ca/air-supply-a-matter-of-
+ time-toronto-ontario-03-06-2027/event/1000652CB32B13A6
+END:VEVENT
+END:VCALENDAR

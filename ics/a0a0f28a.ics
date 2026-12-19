@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270522-a0a0f28a@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Loathe- No Stranger To You Tour at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/loathe-no-stranger-to-you-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/loathe-no-strang
+ er-to-you-tour/
+END:VEVENT
+END:VCALENDAR

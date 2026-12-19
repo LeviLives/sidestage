@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270428-2a12d70f@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Kingfishr - Weight Of The Feather Tour 2027 at History Toronto
+LOCATION:History Toronto\, Toronto\, ON
+URL:https://www.ticketmaster.ca/kingfishr-weight-of-the-feather-tour-tor
+ onto-ontario-04-28-2027/event/10006577E9AFC236
+DESCRIPTION:Listing: https://www.ticketmaster.ca/kingfishr-weight-of-the
+ -feather-tour-toronto-ontario-04-28-2027/event/10006577E9AFC236
+END:VEVENT
+END:VCALENDAR

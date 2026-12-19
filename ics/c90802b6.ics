@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270216-c90802b6@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Dexter and The Moonrocks: Friends That I Don’t Like- The Canadia
+ n Tour at London Music Hall
+LOCATION:London Music Hall\, London\, ON
+URL:https://londonmusichall.com/events/dexter-and-the-moonrocks-friends-
+ that-i-dont-like-the-canadian-tour/
+DESCRIPTION:Listing: https://londonmusichall.com/events/dexter-and-the-m
+ oonrocks-friends-that-i-dont-like-the-canadian-tour/
+END:VEVENT
+END:VCALENDAR

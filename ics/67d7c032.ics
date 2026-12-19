@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270206-67d7c032@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:$15 cover: The Don Washington Duo at The Robo Lounge
+LOCATION:The Robo Lounge\, Ottawa\, ON
+URL:https://www.ottawagigs.ca/gig/jazz-bar-robo-don-washington-duo-6-feb
+ ruary
+DESCRIPTION:Listing: https://www.ottawagigs.ca/gig/jazz-bar-robo-don-was
+ hington-duo-6-february
+END:VEVENT
+END:VCALENDAR

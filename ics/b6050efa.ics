@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270109-b6050efa@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Walterstock 5 at Rockpile Rock Bar
+LOCATION:Rockpile Rock Bar\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/walterstock-5-rockpile-rock-bar-ticke
+ ts/14410964
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/walterstock-5-rockpi
+ le-rock-bar-tickets/14410964
+END:VEVENT
+END:VCALENDAR

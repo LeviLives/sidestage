@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270216-7d67bee8@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:James Marriott World Tour at Opera House
+LOCATION:Opera House\, Toronto\, ON
+URL:https://www.ticketmaster.ca/james-marriott-world-tour-toronto-ontari
+ o-02-16-2027/event/1000653105D1CD5E
+DESCRIPTION:Listing: https://www.ticketmaster.ca/james-marriott-world-to
+ ur-toronto-ontario-02-16-2027/event/1000653105D1CD5E
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270507-3d4421f0@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Harry Styles: Together\, Together at Rogers Stadium
+LOCATION:Rogers Stadium\, Toronto\, ON
+URL:https://www.ticketmaster.ca/harry-styles-together-together-toronto-o
+ ntario-05-07-2027/event/10006529D6B422E4
+DESCRIPTION:Listing: https://www.ticketmaster.ca/harry-styles-together-t
+ ogether-toronto-ontario-05-07-2027/event/10006529D6B422E4
+END:VEVENT
+END:VCALENDAR

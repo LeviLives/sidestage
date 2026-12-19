@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270309-6bb00772@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Islandman at Dance Cave
+LOCATION:Dance Cave\, Toronto\, ON
+URL:https://www.ticketweb.ca/event/islandman-the-dance-cave-tickets/1440
+ 9254
+DESCRIPTION:Listing: https://www.ticketweb.ca/event/islandman-the-dance-
+ cave-tickets/14409254
+END:VEVENT
+END:VCALENDAR

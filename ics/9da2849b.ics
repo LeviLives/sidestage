@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261220-9da2849b@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:THAT CHOIR CAROLS at Church of St. Mary Magdalene
+LOCATION:Church of St. Mary Magdalene\, Toronto\, ON
+URL:https://www.zeffy.com/en-CA/ticketing/that-choir-carols-in-toronto
+DESCRIPTION:Listing: https://www.zeffy.com/en-CA/ticketing/that-choir-ca
+ rols-in-toronto
+END:VEVENT
+END:VCALENDAR

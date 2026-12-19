@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270220-ae3f3187@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:John Pizzarelli and Catherine Russell: Ella\, Joe\, and Oscar at
+  Meridian Arts Centre: George Weston
+LOCATION:Meridian Arts Centre: George Weston\, Toronto\, ON
+URL:https://www.ticketmaster.ca/john-pizzarelli-and-catherine-russell-el
+ la-toronto-ontario-02-20-2027/event/100064B24D1ADF50
+DESCRIPTION:Listing: https://www.ticketmaster.ca/john-pizzarelli-and-cat
+ herine-russell-ella-toronto-ontario-02-20-2027/event/100064B24D1ADF50
+END:VEVENT
+END:VCALENDAR

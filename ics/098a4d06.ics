@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20270324-098a4d06@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Experien
+ ce at Scotiabank Arena
+LOCATION:Scotiabank Arena\, Toronto\, ON
+URL:https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-toron
+ to-ontario-03-24-2027/event/1000656B90865C8C
+DESCRIPTION:Listing: https://www.ticketmaster.ca/jhene-aiko-presents-ark
+ -to-agartha-toronto-ontario-03-24-2027/event/1000656B90865C8C
+END:VEVENT
+END:VCALENDAR

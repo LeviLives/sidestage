@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SideStage//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20261222-a9fe7fe1@sidestage
+DTSTAMP:20261219T153920Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Night Lovell at Danforth Music Hall
+LOCATION:Danforth Music Hall\, Toronto\, ON
+URL:https://www.ticketmaster.ca/night-lovell-toronto-ontario-12-22-2026/
+ event/10006538E03FED30
+DESCRIPTION:Listing: https://www.ticketmaster.ca/night-lovell-toronto-on
+ tario-12-22-2026/event/10006538E03FED30
+END:VEVENT
+END:VCALENDAR
