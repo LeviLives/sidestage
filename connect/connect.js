@@ -98,6 +98,8 @@ function ui(){
     who.append(view==='you'?'Your '+src+': '+fmt(mine)+' artists':view==='shared'?(both?fmt(both)+' artists you and Levi both like':'No artists in common with shows yet'):"Levi's picks. Your "+src,long);
     const d=document.createElement('button');d.className='disconnect';d.textContent='Disconnect';
     d.onclick=()=>{store.clear();show('levi');};
+    if(window.SS_HISTORY&&SS_HISTORY.ready()&&f.service==='Spotify'){const h=document.createElement('button');h.className='disconnect hist';
+      h.textContent=SS_HISTORY.on()?'History':'Keep history';h.title='Listening history: total time and first listen';h.onclick=()=>SS_HISTORY.panel();who.append(h);}
     who.append(d);who.hidden=false;
   }
   window.SS_RELAYOUT&&setTimeout(SS_RELAYOUT);
@@ -136,7 +138,12 @@ async function spotifyStart(){
 async function spotifyFinish(code,verifier){
   const r=await fetch('https://accounts.spotify.com/api/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},
     body:new URLSearchParams({grant_type:'authorization_code',code,redirect_uri:REDIRECT,client_id:S.spotifyClientId,code_verifier:verifier})});
-  const tok=(await r.json()).access_token; if(!tok)return alert('Spotify sign-in did not finish. If you are not on the tester list yet, ask Levi to add your Spotify email.');
+  const tj=await r.json(),tok=tj.access_token; if(!tok)return alert('Spotify sign-in did not finish. If you are not on the tester list yet, ask Levi to add your Spotify email.');
+  /* "Keep my listening history" was pressed: hand the refresh token to SideStage's history server (connect/history.js),
+     which stores it encrypted. Otherwise the refresh token is dropped here, as before. */
+  if(window.SS_HISTORY&&SS_HISTORY.wanted()){status('Turning on your listening history…');
+    try{const j=await SS_HISTORY.enrol(tj.refresh_token);setTimeout(()=>SS_HISTORY.panel('History is on. '+(j.added?'Saved your last '+j.added+' plays. ':'')+'New plays are added every 30 minutes.'),400);}
+    catch(e){setTimeout(()=>alert('History: '+e.message),300);}}
   const get=async url=>{for(let i=0;i<4;i++){const x=await fetch(url,{headers:{Authorization:'Bearer '+tok}});
       if(x.status===429){await new Promise(ok=>setTimeout(ok,1000*(+x.headers.get('Retry-After')||2)));continue;}
       if(!x.ok)throw Error('Spotify '+x.status);return x.json();}throw Error('Spotify is busy');};
@@ -194,6 +201,7 @@ async function appleStart(){
   use(f);
 }
 
+window.SS_SPOTIFY_START=spotifyStart;   // used by connect/history.js to sign in again for history
 function buttons(){
   const bar=document.createElement('div');bar.id='connect';
   const who=document.createElement('div');who.id='who';who.setAttribute('role','status');who.hidden=true;
