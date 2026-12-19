@@ -1,0 +1,21 @@
+/* QuestionsPanel styles. Uses the host page's CSS variables when present (Day Board names), with fallbacks. */
+.qp { font-size: 15px; }
+.qp-head { display: flex; align-items: baseline; gap: 8px; margin: 0 0 4px; }
+.qp-title { font-weight: 800; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted, #59606a); }
+.qp-hint, .qp-empty { color: var(--muted, #59606a); font-size: 13px; margin: 0 0 8px; }
+.qp-q { border-top: 2px solid var(--fill, #e9ecf0); padding: 10px 0 8px; margin: 0; }
+.qp-q.qp-done { opacity: 0.6; }
+.qp-meta { display: flex; gap: 8px; font-size: 12px; color: var(--muted, #59606a); font-weight: 700; }
+.qp-from { background: var(--fill, #e9ecf0); border-radius: 8px; padding: 0 7px; }
+.qp-text { font-weight: 700; margin: 4px 0 2px; }
+.qp-why { color: var(--muted, #59606a); font-size: 13px; margin: 0 0 4px; }
+.qp-choices { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.qp-choice { display: inline-flex; align-items: center; gap: 6px; border: 2px solid var(--outline, #2b2f36); border-radius: 10px; padding: 3px 10px; cursor: pointer; background: var(--card, #fff); }
+.qp-choice.rec { border-style: dashed; }
+.qp-choice input { margin: 0; accent-color: var(--accent, #24292f); }
+.qp-rec { font-style: normal; font-size: 11px; font-weight: 800; color: var(--muted, #59606a); text-transform: uppercase; letter-spacing: 0.04em; }
+.qp-textin { width: 100%; font: inherit; font-size: 14px; color: var(--text, #1f2328); background: var(--card, #fff); border: 2px solid var(--outline, #2b2f36); border-radius: 10px; padding: 6px 8px; resize: vertical; }
+.qp-actions { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
+.qp-send { font: inherit; font-size: 13px; font-weight: 700; min-height: 30px; padding: 2px 14px; border-radius: 10px; border: 2px solid var(--outline, #2b2f36); background: var(--accent, #24292f); color: var(--bg, #fff); cursor: pointer; }
+.qp-send:disabled { opacity: 0.5; cursor: default; }
+.qp-status { font-size: 13px; color: var(--muted, #59606a); }

@@ -1,0 +1,141 @@
+/*
+  Levi's UI kit, tokens (v1). One set of role names, four looks lifted from his approved UIs.
+
+  Pick a look on the <html> element:
+    <html data-kit-theme="paper">    SpeckLog light (warm paper, thick dark outline). The default.
+    <html data-kit-theme="cream">    RepCues light (cream, peach accent, black outline, colour-block buttons).
+    <html data-kit-theme="doodle">   Hangout marker doodle on graph paper (wobbly corners, sticker shadow).
+    <html data-kit-theme="sidestage"> SideStage dark. The ONLY dark look; use it for SideStage only.
+
+  Components (components/kit.css) read only the --k-* role names below, so every component works in every look.
+  There is no prefers-color-scheme dark switch on purpose (Levi 2026-12-18: light mode for his apps).
+
+  Sources (read only):
+    paper     ~/Acne app/acne-tracker-site/site.css (:root) and AcneTracker/Views/Shared/AppUI.swift (UIConst)
+    cream     ~/Workout App/Shared/CruiseTheme.swift (light values, outline widths, radii)
+    doodle    ~/project_ideas/hangout-planner/app/public/css/tokens.css and base.css
+    sidestage ~/project_ideas/sidestage-site/index.html (:root) and web.css
+*/
+
+:root {
+  /* ---- scale: the same in every look ---- */
+  --k-1: 4px; --k-2: 8px; --k-3: 12px; --k-4: 16px; --k-5: 24px; --k-6: 32px; --k-7: 48px; --k-8: 64px;
+  --k-text-xs: 12px; --k-text-sm: 14px; --k-text-md: 16px; --k-text-lg: 20px; --k-text-xl: 26px; --k-text-2xl: 34px;
+  --k-line: 1.45; --k-line-tight: 1.15;
+  --k-tap: 44px;               /* smallest tap target */
+  --k-page-max: 1200px;        /* content width on a laptop */
+  --k-target-w: 1512px;        /* the screenshot size every page must fit (AGENTS.md) */
+  --k-target-h: 860px;
+  --k-dur: 160ms; --k-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --k-avatar-radius: 28%;      /* rounded squares, never circles (Levi 2026-12-18) */
+
+  /* ---- paper (SpeckLog light), the default ---- */
+  --k-bg: #e6e1d7;
+  --k-surface: #f1ede5;        /* cards */
+  --k-ink: #26241f;
+  --k-muted: #5b574f;
+  --k-outline: #39362e;
+  --k-fill: #ddd7cb;           /* controls inside a card, quiet backgrounds */
+  --k-callout: #e9e3d8;        /* a highlighted note inside a card */
+  --k-accent: #302d26;         /* primary button fill */
+  --k-accent-ink: #f1ede5;     /* text on the accent */
+  --k-link: #302d26;
+  --k-select: #302d26;         /* selection ring */
+  --k-danger: #a3271c; --k-danger-fill: #f3d9d3;
+  --k-ok: #2d6b36; --k-ok-fill: #d6ead2;
+  --k-warn-fill: #f4e6bf;
+  --k-field: #f6f3ed;          /* text fields */
+  --k-stroke: 3px;             /* cards, big buttons */
+  --k-stroke-thin: 2px;        /* chips, fields, small buttons */
+  --k-r-card: 22px; --k-r-control: 14px; --k-r-field: 14px; --k-r-chip: 999px;
+  --k-shadow: none; --k-shadow-sm: none; --k-shadow-press: none; --k-shadow-pop: 0 10px 30px rgba(38, 36, 31, 0.18);
+  --k-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --k-font-head: var(--k-font);
+  --k-weight: 475; --k-weight-strong: 700; --k-weight-head: 800; --k-head-spacing: -0.02em;
+  --k-paper-image: none;       /* page background picture (the doodle grid) */
+  --k-scrim: rgba(23, 19, 16, 0.4);
+
+  /* aliases for the questions panel and the Day Board, which already use these names */
+  --card: var(--k-surface); --outline: var(--k-outline); --muted: var(--k-muted); --accent: var(--k-accent); --fill: var(--k-fill);
+  color-scheme: light;
+}
+
+/* ---- cream (RepCues light) ---- */
+:root[data-kit-theme="cream"] {
+  --k-bg: #faf2e6;             /* canvas 0.98 0.95 0.90 */
+  --k-surface: #fffaf0;        /* surface 1 0.98 0.94 */
+  --k-ink: #261714;
+  --k-muted: #5e4537;
+  --k-outline: #000000;
+  --k-fill: #f0e3d1;           /* controlFill: buttons inside a panel are colour blocks with no outline */
+  --k-callout: #f6ebdc;
+  --k-accent: #fabda1;         /* the peach */
+  --k-accent-ink: #21120f;     /* buttonInk */
+  --k-link: #9c3d33;           /* linkInk */
+  --k-select: #9c3d33;
+  --k-danger: #b31f1a; --k-danger-fill: #fadbd4;
+  --k-ok: #297833; --k-ok-fill: #99d994;   /* done: sage green for finished things */
+  --k-warn-fill: #fbe7c0;
+  --k-field: #fffdf8;
+  --k-stroke: 2.5px; --k-stroke-thin: 2.25px;
+  --k-r-card: 18px; --k-r-control: 11px; --k-r-field: 8px; --k-r-chip: 11px;  /* rounded rectangles, never capsules */
+  --k-weight: 500; --k-weight-head: 800;
+}
+
+/* ---- doodle (Hangout marker doodle on graph paper) ---- */
+:root[data-kit-theme="doodle"] {
+  --k-bg: #fbfaf3;
+  --k-surface: #fffef9;
+  --k-ink: #23202b;
+  --k-muted: #6a6675;
+  --k-outline: #23202b;
+  --k-fill: #efede6;
+  --k-callout: #fff6c2;        /* sun-soft */
+  --k-accent: #ffe95c;         /* the highlighter: the one thing to press */
+  --k-accent-ink: #23202b;
+  --k-link: #2f7fd6;
+  --k-select: #23202b;
+  --k-danger: #e2475b; --k-danger-fill: #ffe1de;
+  --k-ok: #3fb57f; --k-ok-fill: #ddf5e8;
+  --k-warn-fill: #fff6c2;
+  --k-field: #ffffff;
+  --k-stroke: 2.5px; --k-stroke-thin: 2px;
+  /* hand-drawn corners: each corner a little different */
+  --k-r-card: 18px 24px 16px 26px / 24px 16px 26px 18px;
+  --k-r-control: 26px 30px 24px 32px / 30px 24px 32px 26px;
+  --k-r-field: 14px 19px 12px 20px / 19px 12px 20px 14px;
+  --k-r-chip: 26px 30px 24px 32px / 30px 24px 32px 26px;
+  --k-shadow: 3px 4px 0 #23202b; --k-shadow-sm: 2px 2px 0 #23202b; --k-shadow-press: 1px 1px 0 #23202b;
+  --k-font: "Kalam", "Chalkboard SE", "Comic Sans MS", system-ui, sans-serif;
+  --k-font-head: "Permanent Marker", "Marker Felt", "Chalkboard SE", "Comic Sans MS", cursive;
+  --k-weight: 400; --k-weight-strong: 700; --k-weight-head: 400; --k-head-spacing: 0.01em;
+  --k-paper-image: linear-gradient(#dfe9f3 1px, transparent 1px), linear-gradient(90deg, #dfe9f3 1px, transparent 1px);
+  /* marker colours, for tags and tinted cards */
+  --k-mint: #ddf5e8; --k-sky: #ddefff; --k-lilac: #ece6ff; --k-coral: #ffe1de; --k-sun: #fff6c2;
+}
+
+/* ---- sidestage (dark; SideStage only) ---- */
+:root[data-kit-theme="sidestage"] {
+  --k-bg: #131416;
+  --k-surface: #1b1c1f;
+  --k-ink: #f6f4ed;
+  --k-muted: #b0b1b4;
+  --k-outline: #37383d;
+  --k-fill: #202124;
+  --k-callout: #26272b;
+  --k-accent: #dbfc77;         /* lime */
+  --k-accent-ink: #121411;
+  --k-link: #dbfc77;
+  --k-select: #dbfc77;
+  --k-danger: #ff9a92; --k-danger-fill: #ff3b3040;
+  --k-ok: #7fe0a6; --k-ok-fill: #2fbf6d2e;
+  --k-warn-fill: #ff6b3d26;
+  --k-field: #202124;
+  --k-orange: #ff7959;
+  --k-stroke: 1px; --k-stroke-thin: 1px;
+  --k-r-card: 18px; --k-r-control: 9px; --k-r-field: 9px; --k-r-chip: 99px;
+  --k-shadow-pop: 0 18px 40px #000000b0;
+  --k-weight: 450; --k-weight-head: 800; --k-head-spacing: -0.05em;
+  --k-scrim: rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}

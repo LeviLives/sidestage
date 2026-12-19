@@ -1,0 +1,3 @@
+/* Optional: the doodle look's two marker fonts from Google Fonts (the Hangout planner loads the same).
+   Without this file the doodle look falls back to the Mac's own Marker Felt and Chalkboard SE, so it still works offline. */
+@import url("https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Permanent+Marker&display=swap");
