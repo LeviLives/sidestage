@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-kit-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road kit · UI kit</title>
+<!-- Every road piece, live. Opened from the kit gallery (#item=road) or directly. Plain-words guide: "How this works.md". -->
+<script src="../theme-from-url.js"></script>
+<link rel="stylesheet" href="../../tokens/fonts.css">
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../kit.css">
+<script src="road.js"></script>
+<style>
+  .r-main { display: grid; grid-template-rows: auto 1fr; min-height: 0; }
+  .r-panel { padding: 18px 24px 28px; }
+  .r-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px; }
+  .r-tile { display: flex; flex-direction: column; gap: 6px; }
+  .r-box { background: #dfe8d6; border-radius: 12px; overflow: hidden; }
+  .r-cap { font-size: 13px; color: var(--k-muted); }
+  .r-cap code { font-size: 12px; background: var(--k-fill); padding: 1px 6px; border-radius: 6px; color: var(--k-ink); }
+  .r-code { white-space: pre-wrap; font: 13px/1.5 ui-monospace, Menlo, monospace; background: var(--k-fill); border-radius: 12px; padding: 12px 14px; margin: 6px 0 16px; }
+  .r-note { max-width: 72ch; }
+  .r-scale { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--k-muted); }
+  .r-scale i { display: inline-block; height: 6px; background: var(--k-ink); border-radius: 3px; }
+</style>
+</head>
+<body class="k-page">
+<div class="k-app">
+  <header class="k-header">
+    <span class="k-brand"><span class="k-brand-mark"></span>Road kit</span>
+    <span class="k-tag k-tag--outline">kit 1.8.0 · metres, Ontario defaults</span>
+    <span class="k-spacer"></span>
+    <a class="k-btn k-btn--small" href="../../gallery/index.html#tab=elements&amp;item=road">Kit gallery</a>
+  </header>
+  <main class="r-main" data-tabs>
+    <nav class="k-tabs">
+      <button class="k-tab" aria-controls="t-pieces" aria-selected="true" data-hash="pieces">Pieces</button>
+      <button class="k-tab" aria-controls="t-use" data-hash="use">Use it</button>
+    </nav>
+    <div style="min-height:0;display:grid">
+      <section class="k-tabpanel k-scroll r-panel" id="t-pieces">
+        <p class="r-note k-muted">Every piece is drawn in metres and filled (asphalt, shoulder, paint), so a 3.5 m lane always looks like a 3.5 m lane next to its 0.15 m paint. On small screens the paint is kept at least 1 px wide (<code>minPx</code>).</p>
+        <div class="r-grid" id="grid"></div>
+      </section>
+      <section class="k-tabpanel k-scroll r-panel" id="t-use" hidden>
+        <h2 class="k-h3">Link the script</h2>
+        <pre class="r-code">&lt;script src="kit/v1/components/road/road.js"&gt;&lt;/script&gt;</pre>
+        <h2 class="k-h3">Draw a road into a box</h2>
+        <pre class="r-code">KitRoad.mount(box, function (pxPerM) {
+  return KitRoad.road({ path: [{s: 30}, {curve: 80, turn: 25}, {s: 20}], pxPerM: pxPerM });
+}, {pad: 1});</pre>
+        <h2 class="k-h3">Or get the SVG text</h2>
+        <pre class="r-code">var piece = KitRoad.intersection({ crosswalk: 'zebra' });
+box.innerHTML = KitRoad.svg(piece, { pad: 2, title: 'A four-way intersection' });</pre>
+        <p class="r-note k-muted">Options are listed at the top of <code>road.js</code>. How it works and where the numbers come from: <code>How this works.md</code>.</p>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="../kit.js"></script>
+<script>
+(function () {
+  var tiles = [
+    ['Two-lane road, broken yellow centre (passing allowed)', "road({path: [{s: 60}]})", 'aspect-ratio:6/1', function (px) { return KitRoad.road({ path: [{ s: 60 }], pxPerM: px }); }],
+    ['Gentle curves, solid centre, gravel beyond the shoulder', "road({path: [{s:15},{curve:70,turn:-25},{s:10},{curve:70,turn:35},{s:15}], centre:'solid', gravel:1.5})", 'aspect-ratio:6/2', function (px) { return KitRoad.road({ path: [{ s: 15 }, { curve: 70, turn: -25 }, { s: 10 }, { curve: 70, turn: 35 }, { s: 15 }], centre: 'solid', gravel: 1.5, pxPerM: px }); }],
+    ['Four lanes, double yellow centre', "road({lanes:2, back:2, centre:'double'})", 'aspect-ratio:6/1.2', function (px) { return KitRoad.road({ path: [{ s: 60 }], lanes: 2, back: 2, centre: 'double', pxPerM: px }); }],
+    ['One way, 3 lanes of 3.75 m (highway), 2.5 m shoulders', "road({lanes:3, back:0, lane:3.75, shoulder:2.5})", 'aspect-ratio:6/1.3', function (px) { return KitRoad.road({ path: [{ s: 70 }], lanes: 3, back: 0, lane: 3.75, shoulder: 2.5, pxPerM: px }); }],
+    ['Intersection, crosswalk lines and stop lines', "intersection({})", 'aspect-ratio:1/1', function (px) { return KitRoad.intersection({ pxPerM: px }); }],
+    ['Intersection, zebra crosswalks, 2 lanes each way', "intersection({lanes:2, back:2, crosswalk:'zebra', centre:'double'})", 'aspect-ratio:1/1', function (px) { return KitRoad.intersection({ lanes: 2, back: 2, crosswalk: 'zebra', centre: 'double', arm: 36, pxPerM: px }); }]
+  ];
+  var g = document.getElementById('grid');
+  tiles.forEach(function (t) {
+    var d = document.createElement('div'); d.className = 'r-tile';
+    d.innerHTML = '<div class="r-box" style="' + t[2] + '"></div><div class="r-cap">' + t[0] + ' · <code></code></div>';
+    d.querySelector('code').textContent = t[1];
+    g.appendChild(d);
+    KitRoad.mount(d.querySelector('.r-box'), t[3], { pad: 1 });
+  });
+})();
+</script>
+</body>
+</html>

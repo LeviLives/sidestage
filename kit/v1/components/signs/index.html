@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Road signs (Ontario) · UI kit</title>
+<style>body{margin:0;padding:18px 22px;font:13px -apple-system,Helvetica,Arial,sans-serif;background:#faf8f3;color:#222}
+h1{font-size:18px;margin:0 0 4px}p{margin:0 0 12px;color:#666}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.c{background:#fff;border:1px solid #e4dfd3;border-radius:10px;padding:8px;text-align:center}
+.c svg{width:84px;height:84px}.c div{font-size:11px;margin-top:4px}.c small{color:#888}</style></head><body>
+<h1>Road signs (Ontario), 32 pieces</h1>
+<p>KIT.sign(name) returns a 100 x 100 SVG string. Matched to the Official MTO Driver's Handbook pictures (KIT.src(name) gives the picture and page).</p>
+<div class="g" id="g"></div>
+<script src="signs.js"></script>
+<script>KIT.names().forEach(function(n){var s=KIT.sign(n);document.getElementById('g').insertAdjacentHTML('beforeend','<div class="c">'+s+'<div>'+s.match(/aria-label="([^"]*)"/)[1]+'<br><small>'+n+'</small></div></div>');});</script>
+</body></html>

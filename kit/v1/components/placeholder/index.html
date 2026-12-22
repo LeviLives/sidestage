@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-kit-theme="doodle">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo placeholders · UI kit</title>
+<!-- Every photo placeholder kind, ratio, size and option, live. Opened from the kit gallery (#item=placeholder) or
+     directly. Plain-words guide: "How this works.md" in this folder. -->
+<script src="../theme-from-url.js"></script>
+<link rel="stylesheet" href="../../tokens/fonts.css">
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../kit.css">
+<link rel="stylesheet" href="placeholder.css">
+<style>
+  .p-main { display: grid; grid-template-rows: auto 1fr; min-height: 0; }
+  .p-panel { padding: 18px 24px 28px; }
+  .p-grouptitle { margin: 6px 0 10px; }
+  .p-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; margin-bottom: 22px; }
+  .p-tile { display: flex; flex-direction: column; gap: 6px; }
+  .p-frame { height: 210px; display: flex; align-items: center; justify-content: center; }
+  .p-frame .k-ph { height: 100%; width: auto; max-width: 100%; }
+  .p-cap { font-size: 13px; color: var(--k-muted); display: flex; gap: 6px; flex-wrap: wrap; align-items: baseline; }
+  .p-cap code { font-size: 12px; background: var(--k-fill); padding: 1px 6px; border-radius: 6px; color: var(--k-ink); }
+  .p-row { display: flex; gap: 18px; align-items: flex-end; flex-wrap: wrap; }
+  .p-row .p-frame { height: 240px; }
+  .p-sizes { display: grid; grid-template-columns: 170px 320px 1fr; gap: 20px; align-items: start; }
+  .p-hero .k-ph { max-height: 520px; }
+  .p-two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .p-three { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); gap: 18px; }
+  .p-code { white-space: pre-wrap; font: 13px/1.5 ui-monospace, Menlo, monospace; background: var(--k-fill); border-radius: 12px; padding: 12px 14px; margin: 6px 0 16px; overflow-x: auto; }
+  .p-note { max-width: 70ch; }
+</style>
+</head>
+<body class="k-page">
+<div class="k-app">
+  <header class="k-header">
+    <span class="k-brand"><span class="k-brand-mark"></span>Photo placeholders</span>
+    <span class="k-tag k-tag--outline" id="count"></span>
+    <span class="k-spacer"></span>
+    <div class="k-toolbar">
+      <div class="k-group"><span class="k-group-label">Language</span>
+        <div class="k-seg" role="group" id="lang"><button data-lang="en" aria-pressed="true">English</button><button data-lang="zh">中文</button></div></div>
+      <a class="k-btn k-btn--small" href="../../gallery/index.html#tab=elements&amp;item=placeholder">Kit gallery</a>
+    </div>
+  </header>
+  <main class="p-main" data-tabs>
+    <nav class="k-tabs">
+      <button class="k-tab" aria-controls="t-kinds" aria-selected="true" data-hash="kinds">Every kind</button>
+      <button class="k-tab" aria-controls="t-ratios" data-hash="ratios">Ratios</button>
+      <button class="k-tab" aria-controls="t-sizes" data-hash="sizes">Small to hero</button>
+      <button class="k-tab" aria-controls="t-options" data-hash="options">Options</button>
+      <button class="k-tab" aria-controls="t-use" data-hash="use">Use it</button>
+    </nav>
+    <div style="min-height:0;display:grid">
+      <section class="k-tabpanel k-scroll p-panel" id="t-kinds"></section>
+      <section class="k-tabpanel k-scroll p-panel" id="t-ratios" hidden>
+        <p class="p-note k-muted">The same kind in the five common ratios. Pass <code>ratio</code> (or <code>data-ph-ratio</code>); any <code>w:h</code> works, and <code>auto</code> fills a box you sized yourself.</p>
+        <div class="p-row" id="ratios"></div>
+        <h2 class="k-h3" style="margin-top:22px">Full body is tall by default</h2>
+        <div class="p-row" id="ratios2"></div>
+      </section>
+      <section class="k-tabpanel k-scroll p-panel" id="t-sizes" hidden>
+        <p class="p-note k-muted">One placeholder at three widths. Small cards drop the guide button and the note; big ones grow the text and keep the drawing in proportion.</p>
+        <div class="p-sizes"><div id="sz1"></div><div id="sz2"></div><div class="p-hero" id="sz3"></div></div>
+      </section>
+      <section class="k-tabpanel k-scroll p-panel" id="t-options" hidden>
+        <div class="p-two">
+          <div><h2 class="k-h3">Text space on one side (<code>safe: 'left'</code>)</h2><div id="o1"></div></div>
+          <div><h2 class="k-h3">Rule of thirds (<code>thirds: true</code>)</h2><div id="o2"></div></div>
+        </div>
+        <h2 class="k-h3" style="margin-top:22px">Tints, your own note and title, ways to shoot it</h2>
+        <div class="p-three" id="o3"></div>
+        <h2 class="k-h3" style="margin-top:22px">Bilingual pages (<code>lang: 'pair'</code>) and kept tags (<code>keep</code>)</h2>
+        <p class="p-note k-muted">On a page that shows one language at a time with <code>&lt;span lang="zh"&gt;</code> and <code>&lt;span lang="en"&gt;</code> (the driving site), <code>pair</code> writes both and the page hides one. <code>keep</code> moves the page's own tags (here a yellow to-confirm tag) onto the label instead of wiping them.</p>
+        <div class="p-three" id="o4"></div>
+      </section>
+      <section class="k-tabpanel k-scroll p-panel" id="t-use" hidden>
+        <h2 class="k-h3">Link the two files</h2>
+        <pre class="p-code">&lt;link rel="stylesheet" href="kit/v1/components/placeholder/placeholder.css"&gt;
+&lt;script src="kit/v1/components/placeholder/placeholder.js"&gt;&lt;/script&gt;   &lt;!-- after kit.js if the page uses it --&gt;</pre>
+        <h2 class="k-h3">No script of your own: data attributes</h2>
+        <pre class="p-code">&lt;div data-ph="car-seats" data-ph-ratio="16:9" data-ph-safe="left"
+     data-ph-note="Mum at the wheel, Dad in the passenger seat explaining, window light from the side"&gt;&lt;/div&gt;</pre>
+        <h2 class="k-h3">From JavaScript</h2>
+        <pre class="p-code">Kit.placeholder(el, { kind: 'upper-body', ratio: '4:5',
+  note: { zh: '爸爸坐在驾驶座，看向学员', en: 'Dad in the driver\'s seat, looking at the student' },
+  lang: 'pair', keep: '.tbc' });
+KitPlaceholder.kinds        // every kind
+KitPlaceholder.open('qr')   // open a guide sheet by itself</pre>
+        <h2 class="k-h3">Kinds</h2>
+        <p class="p-note" id="kindlist"></p>
+        <p class="p-note k-muted">When the real photo arrives, replace the whole <code>div</code> with an <code>&lt;img&gt;</code> of the same ratio (the ratio chip says which). How it works and the same steps by hand: <code>components/placeholder/How this works.md</code>.</p>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="../kit.js"></script>
+<script src="placeholder.js"></script>
+<script>
+(function () {
+  var P = window.KitPlaceholder, lang = 'en';
+  function ph(host, o, frame) {
+    var box = document.createElement('div');
+    host.appendChild(box);
+    P(box, Object.assign({ lang: lang }, o));
+    return box;
+  }
+  function render() {
+    var kinds = document.getElementById('t-kinds'); kinds.innerHTML = '';
+    var groups = {};
+    P.kinds.forEach(function (k) { var g = P.KINDS[k].group; (groups[g] = groups[g] || []).push(k); });
+    Object.keys(groups).forEach(function (g) {
+      kinds.insertAdjacentHTML('beforeend', '<h2 class="k-h3 p-grouptitle">' + g + '</h2>');
+      var grid = document.createElement('div'); grid.className = 'p-grid'; kinds.appendChild(grid);
+      groups[g].forEach(function (k) {
+        var tile = document.createElement('div'); tile.className = 'p-tile';
+        var fr = document.createElement('div'); fr.className = 'p-frame'; tile.appendChild(fr);
+        ph(fr, { kind: k });
+        tile.insertAdjacentHTML('beforeend', '<div class="p-cap"><code>' + k + '</code><span>' + P.KINDS[k].name[lang] + ' · ' + P.KINDS[k].ratio + '</span></div>');
+        grid.appendChild(tile);
+      });
+    });
+    document.getElementById('count').textContent = P.kinds.length + ' kinds';
+    var r = document.getElementById('ratios'); r.innerHTML = '';
+    P.RATIOS.forEach(function (x) { var f = document.createElement('div'); f.className = 'p-frame'; r.appendChild(f); ph(f, { kind: 'upper-body', ratio: x }); });
+    var r2 = document.getElementById('ratios2'); r2.innerHTML = '';
+    ['9:16', '4:5', '3:2'].forEach(function (x) { var f = document.createElement('div'); f.className = 'p-frame'; r2.appendChild(f); ph(f, { kind: 'full-body', ratio: x }); });
+    ['sz1', 'sz2', 'sz3'].forEach(function (id, i) { var h = document.getElementById(id); h.innerHTML = ''; ph(h, { kind: 'car-seats', ratio: '16:9', safe: i === 2 ? 'left' : null,
+      note: { en: 'Mum at the wheel, Dad in the passenger seat explaining. Window light from the side.', zh: '妈妈握方向盘，爸爸坐副驾驶讲解，光从侧窗照进来。' } }); });
+    var o1 = document.getElementById('o1'); o1.innerHTML = ''; ph(o1, { kind: 'two-people', ratio: '16:9', safe: 'left' });
+    var o2 = document.getElementById('o2'); o2.innerHTML = ''; ph(o2, { kind: 'road', ratio: '16:9', thirds: true });
+    var o3 = document.getElementById('o3'); o3.innerHTML = '';
+    ph(o3, { kind: 'upper-body', ratio: '4:5', tint: 'peach', title: { en: 'Instructor A', zh: '[姓名 A]' }, note: { en: 'Mum by the car, smiling, open shade.', zh: '妈妈站在车旁，笑一下，阴凉处拍。' } });
+    ph(o3, { kind: 'car-front34', ratio: '4:5', tint: 'sage', ways: [{ en: 'Outside the Mississauga DriveTest centre.', zh: '在密西沙加 DriveTest 考场门口。' }] });
+    ph(o3, { kind: 'hands-wheel', ratio: '4:5', tint: 'sky', guide: false, note: { en: 'Guide button turned off.', zh: '关掉了拍摄说明按钮。' } });
+    var o4 = document.getElementById('o4'); o4.innerHTML = '';
+    ['qr', 'pickup', 'certificate'].forEach(function (k) { var b = document.createElement('div'); b.innerHTML = '<span class="k-tag k-tag--warn" data-keep>to confirm</span>'; o4.appendChild(b); P(b, { kind: k, ratio: '4:3', lang: lang, keep: '[data-keep]' }); });
+    document.getElementById('kindlist').innerHTML = P.kinds.map(function (k) { return '<code>' + k + '</code>'; }).join(' ');
+  }
+  document.getElementById('lang').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return; lang = b.dataset.lang;
+    this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    render();
+  });
+  render();
+  Kit.tabs(document.querySelector('[data-tabs]'));
+  var h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('lang') === 'zh') document.querySelector('#lang [data-lang=zh]').click();
+  if (h.get('tab')) { var t = document.querySelector('.k-tab[data-hash="' + h.get('tab') + '"]'); if (t) t.click(); }
+  if (h.get('open')) P.open(h.get('open'), { lang: lang });
+})();
+</script>
+</body>
+</html>
