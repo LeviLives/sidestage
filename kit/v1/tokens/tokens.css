@@ -27,7 +27,7 @@
   --k-target-w: 1512px;        /* the screenshot size every page must fit (AGENTS.md) */
   --k-target-h: 860px;
   --k-dur: 160ms; --k-ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --k-avatar-radius: 28%;      /* rounded squares, never circles (Levi 2026-12-18) */
+  --k-avatar-radius: 18%;      /* rounded squares, never circles (Levi 2026-12-18); smaller corner 1.12 (Levi 12-22) */
 
   /* ---- paper (SpeckLog light), the default ---- */
   --k-bg: #e6e1d7;

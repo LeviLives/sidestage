@@ -51,6 +51,9 @@ let pub = null;
 
 const H = window.SS_HISTORY = {
   ready: () => !!API,
+  // account dashboard (12-22): this browser's tracking status (tracked plays, last check) from the server
+  me: () => call('/me'),
+  local: () => store.get(),
   on: () => !!(API && store.get()),
   // after a Spotify sign-in that was started from the "Keep my listening history" button (called by connect.js)
   wanted: () => sessionStorage.getItem('ss_enrol') === '1',
@@ -189,7 +192,7 @@ if (H.on()) { let t = 0; try { t = +localStorage.getItem('ss_hist_poll') || 0; }
 
 /* Minimal .zip reader: finds entries in the central directory and inflates them with the browser's own
    DecompressionStream (no library). Handles "stored" and "deflate" entries, which is what Spotify's zip uses. */
-async function unzipJson(file, want) {
+async function unzipJson(file, want, none) {
   const buf = new Uint8Array(await file.arrayBuffer()), dv = new DataView(buf.buffer);
   let eocd = -1; for (let i = buf.length - 22; i >= Math.max(0, buf.length - 70000); i--) if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; }
   if (eocd < 0) throw Error('not a zip file');
@@ -207,7 +210,9 @@ async function unzipJson(file, want) {
     else throw Error('unsupported zip compression in ' + name);
     out.push([name, text]);
   }
-  if (!out.length) throw Error('no Streaming_History JSON files in this zip');
+  if (!out.length) throw Error(none || 'no Streaming_History JSON files in this zip');
   return out;
 }
+// also used by "Shows I went to" (went.js) to read a Wallet pass (.pkpass is a zip with pass.json inside)
+window.SS_UNZIP = unzipJson;
 })();

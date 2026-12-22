@@ -1,0 +1,39 @@
+/* Chart kit styles (```chart blocks, chartblock.js). Light by default; [data-theme="dark"] only where a page has it.
+   Colours: 6 series colours in a fixed order (colour-blind friendly), hairline grid, labels 13px, 16px on phones. */
+.kchart { --kc-1: #3a6ea5; --kc-2: #e08a2c; --kc-3: #4a9a5b; --kc-4: #a0619b; --kc-5: #c9504b; --kc-6: #5aa3a0;
+  --kc-ink: #2b2b2b; --kc-muted: #6b6b6b; --kc-grid: rgba(0,0,0,.09); --kc-base: rgba(0,0,0,.35);
+  margin: 1em 0 1.2em; padding: 0; font-size: 13px; color: var(--kc-ink); max-width: 100%; }
+[data-theme="dark"] .kchart { --kc-1: #7fb0e6; --kc-2: #f0a85a; --kc-3: #7fc58e; --kc-4: #cf94c9; --kc-5: #ee8a84; --kc-6: #86c9c5;
+  --kc-ink: #e8e6e3; --kc-muted: #a8a49e; --kc-grid: rgba(255,255,255,.1); --kc-base: rgba(255,255,255,.4); }
+.kchart .kc-title { font-weight: 600; font-size: 1.08em; margin: 0 0 .35em; }
+.kchart .kc-box { width: 100%; overflow: hidden; }
+.kchart .kc-svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.kchart text { fill: var(--kc-ink); font: inherit; font-size: 13px; }
+.kchart .ax text { fill: var(--kc-muted); font-variant-numeric: tabular-nums; }
+.kchart .gridline { stroke: var(--kc-grid); stroke-width: 1; }
+.kchart .baseline { stroke: var(--kc-base); stroke-width: 1; }
+.kchart .kc-val { fill: var(--kc-muted); font-variant-numeric: tabular-nums; }
+.kchart .kc-val-sm { font-size: 11px; }
+.kchart .kc-row { outline: none; }
+.kchart .kc-row:hover rect, .kchart .kc-row:focus rect { filter: brightness(1.08); }
+.kchart .kc-row:focus-visible rect { stroke: var(--kc-ink); stroke-width: 1.5; }
+.kchart .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 .4em; color: var(--kc-muted); }
+.kchart .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.kchart .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; }
+.kchart .kc-axes { color: var(--kc-muted); font-size: 12px; margin-top: .2em; }
+.kchart .table-view { margin-top: .3em; color: var(--kc-muted); }
+.kchart .table-view summary { cursor: pointer; font-size: 12px; }
+.kchart .table-view table { border-collapse: collapse; margin-top: .3em; font-size: 12px; }
+.kchart .table-view th, .kchart .table-view td { padding: 2px 10px 2px 0; text-align: left; border-bottom: 1px solid var(--kc-grid); }
+.kchart-err { color: #c0392b; font-weight: 600; margin: .2em 0 1em; }
+.kc-tip { position: fixed; z-index: 60; pointer-events: none; background: #fffdf8; color: #2b2b2b; border: 1px solid rgba(0,0,0,.15);
+  border-radius: 8px; padding: 6px 9px; box-shadow: 0 4px 14px rgba(0,0,0,.12); font-size: 13px; max-width: 280px; }
+.kc-tip.hidden { display: none; }
+.kc-tip .th { font-weight: 600; margin-bottom: 3px; }
+.kc-tip .tr { display: flex; align-items: center; gap: 6px; }
+.kc-tip .tr i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+.kc-tip .tf { color: #6b6b6b; margin-top: 3px; font-size: 12px; }
+@media (max-width: 600px) {
+  .kchart, .kchart text { font-size: 16px; }
+  .kchart .kc-val-sm { font-size: 14px; }
+}

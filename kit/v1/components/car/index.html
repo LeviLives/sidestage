@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car kit · UI kit</title>
+<style>body{margin:0;padding:18px 22px;font:16px -apple-system,Helvetica,Arial,sans-serif;background:#faf8f3;color:#222}h1{font-size:20px;margin:0 0 6px}p{margin:0 0 12px;color:#555}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.c{background:#fff;border:1px solid #e4dfd3;border-radius:10px;padding:8px;text-align:center}.c svg{width:130px;height:130px}.c div{font-size:16px}</style></head><body>
+<h1>Car kit</h1><p>KitCar.top / KitCar.side · 4.8 m sedan, wheelbase 58%.</p><div class="g" id="g"></div><script src="car.js"></script><script>
+function card(svg,label){document.getElementById('g').insertAdjacentHTML('beforeend','<div class="c"><svg viewBox="0 0 100 100">'+svg+'</svg><div>'+label+'</div></div>');}
+card(KitCar.top({x:50,y:50,length:80}),'top');card(KitCar.top({x:50,y:50,length:80,heading:-90,colour:'#d33'}),'top, heading up');card(KitCar.side({x:50,y:70,length:88}),'side');card(KitCar.side({x:50,y:70,length:88,style:'symbol'}),'side, symbol');card(KitCar.top({x:50,y:50,length:80,style:'symbol'}),'top, symbol');
+</script></body></html>

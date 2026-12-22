@@ -161,7 +161,7 @@ async function spotifyFinish(code,verifier){
       status('Reading the artists you follow… '+fmt(f.n.followed));}});
   await step('playlists','playlists',async c=>{let url='https://api.spotify.com/v1/me/playlists?limit=50',lists=[];
     while(url&&lists.length<150){const p=await get(url);lists.push(...(p.items||[]).filter(Boolean));url=p.next;}
-    let done=0;
+    let done=0;f.lists=lists.length;
     for(const pl of lists){const h=(pl.items&&pl.items.href)||(pl.tracks&&pl.tracks.href);done++;if(!h)continue;
       let u=h+(h.includes('?')?'&':'?')+'limit=100',pages=0;
       const inList=new Set(),own=pl.owner&&pl.owner.id===me?1:0;
@@ -174,7 +174,13 @@ async function spotifyFinish(code,verifier){
     const p=await get('https://api.spotify.com/v1/me/player/recently-played?limit=50');
     (p.items||[]).forEach(it=>(it.track?.artists||[]).forEach(a=>{add(c,a.name);add(f.rp,a.name);if(a.name)D(a.name).rp.push([it.track.name||'',it.played_at||'',it.track.duration_ms||0]);}));f.n.recent+=(p.items||[]).length;
     try{const t=await get('https://api.spotify.com/v1/me/top/artists?limit=50&time_range=medium_term');
-      (t.items||[]).forEach((a,i)=>{add(c,a.name,8-i*.15);G(a);if(a.name)D(a.name).top=i+1;});f.n.recent+=(t.items||[]).length;}catch(e){}
+      (t.items||[]).forEach((a,i)=>{add(c,a.name,8-i*.15);G(a);if(a.name)D(a.name).top=i+1;});f.n.recent+=(t.items||[]).length;
+      f.tops={artists:{medium:(t.items||[]).slice(0,20).map(a=>a.name)},tracks:{}};}catch(e){}
+    /* the account dashboard's top lists (12-22): Spotify's own rankings for about 4 weeks, 6 months and a year */
+    if(f.tops){for(const r of ['short','long'])try{const t=await get('https://api.spotify.com/v1/me/top/artists?limit=20&time_range='+r+'_term');
+        f.tops.artists[r]=(t.items||[]).map(a=>a.name);(t.items||[]).forEach(G);}catch(e){}
+      for(const r of ['short','medium','long'])try{const t=await get('https://api.spotify.com/v1/me/top/tracks?limit=10&time_range='+r+'_term');
+        f.tops.tracks[r]=(t.items||[]).map(x=>[x.name||'',(x.artists||[]).map(a=>a.name).join(', ')]);}catch(e){}}
     status('Reading your recent plays…');});
   use(f);
 }
@@ -195,13 +201,17 @@ async function appleStart(){
   await step('liked',c=>pages('/v1/me/library/songs?limit=100',s=>{const a=s.attributes||{};add(c,a.artistName);if(a.artistName)D(a.artistName).liked.push([a.name||'',a.albumName||'',(a.dateAdded||'').slice(0,10)]);f.n.liked++;},()=>'Reading your Apple Music library… '+fmt(f.n.liked)));
   await step('followed',c=>pages('/v1/me/library/artists?limit=100',a=>{add(c,a.attributes?.name);f.n.followed++;},()=>'Reading your library artists… '+fmt(f.n.followed)));
   await step('playlists',async c=>{const lists=[];await pages('/v1/me/library/playlists?limit=100',p=>lists.push(p),()=>'Finding your playlists…',10);
+    f.lists=lists.length;
     let i=0;for(const p of lists){i++;const id=p.id,nm=p.attributes?.name||'Untitled playlist',own=p.attributes?.canEdit?1:0,inList=new Set();try{await pages('/v1/me/library/playlists/'+encodeURIComponent(id)+'/tracks?limit=100',s=>{const a=s.attributes?.artistName;add(c,a);if(a){inList.add(a);const e=D(a).pl;(e[id]||(e[id]=[nm,own,[]]))[2].push(s.attributes?.name||'');}f.n.playlists++;},()=>'Reading your playlists… '+i+' of '+lists.length,20);}catch(e){}
       inList.forEach(n=>add(f.plc,n));}});
   await step('recent',c=>pages('/v1/me/recent/played/tracks?limit=30',s=>{const a=s.attributes||{};add(c,a.artistName);add(f.rp,a.artistName);if(a.artistName)D(a.artistName).rp.push([a.name||'','',a.durationInMillis||0]);f.n.recent++;},()=>'Reading your recent plays…',5));
   use(f);
 }
 
-window.SS_SPOTIFY_START=spotifyStart;   // used by connect/history.js to sign in again for history
+window.SS_SPOTIFY_START=spotifyStart;
+/* for the account dashboard (12-22): read-only access to what this browser keeps, and the same buttons */
+window.SS_ACCOUNT={get:()=>store.get(),view:()=>store.view(),mix:f=>mix(f),shared:f=>shared(f),spotify:spotifyStart,apple:appleStart,
+  disconnect(){store.clear();show('levi');},run(fn){Promise.resolve(fn()).catch(e=>{busy=null;ui();alert(e.message);});}};   // used by connect/history.js to sign in again for history
 function buttons(){
   const bar=document.createElement('div');bar.id='connect';
   const who=document.createElement('div');who.id='who';who.setAttribute('role','status');who.hidden=true;
