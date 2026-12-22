@@ -144,6 +144,8 @@ async function spotifyFinish(code,verifier){
   if(window.SS_HISTORY&&SS_HISTORY.wanted()){status('Turning on your listening history…');
     try{const j=await SS_HISTORY.enrol(tj.refresh_token);setTimeout(()=>SS_HISTORY.panel('History is on. '+(j.added?'Saved your last '+j.added+' plays. ':'')+'New plays are added every 30 minutes.'),400);}
     catch(e){setTimeout(()=>alert('History: '+e.message),300);}}
+  /* "Shows I went to" sync: trade this sign-in for a sync key once (went.js, history/worker.js /went). The token itself is not kept. */
+  if(window.SS_WENT_SYNC)SS_WENT_SYNC.link(tok).catch(e=>console.warn('went sync',e));
   const get=async url=>{for(let i=0;i<4;i++){const x=await fetch(url,{headers:{Authorization:'Bearer '+tok}});
       if(x.status===429){await new Promise(ok=>setTimeout(ok,1000*(+x.headers.get('Retry-After')||2)));continue;}
       if(!x.ok)throw Error('Spotify '+x.status);return x.json();}throw Error('Spotify is busy');};
