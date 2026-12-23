@@ -1,4 +1,7 @@
-/* 过屿 diagram kit, part 1: road signs (v2, 2026-12-21)
+/* 过屿 diagram kit, part 1: road signs (v4, 2026-12-23: HOV, school, flagger, lane ends, divided highway, curve and the
+   traffic lights re-traced from the handbook pictures by measuring each picture enlarged in Chrome; HOV 'Do Not Cross'
+   added; the people come from the figure kit's 'slim' and 'block' sign builds. v3, 2026-12-22: people, lights and cars now come from the kit's figure,
+   traffic-light and car pieces; v2, 2026-12-21)
    Redrawn as clean SVG to match the Ontario signs pictured in the Official MTO Driver's Handbook
    (ontario.ca, "Signs" and "Traffic lights" pages). For each sign the handbook picture is listed in SRC below,
    and prep/shots/signs-compare.html shows the handbook picture next to ours, with links.
@@ -58,7 +61,8 @@ var SHAPE = {
     return '<rect x="'+(x+1.2)+'" y="'+(y+1.2)+'" width="'+(w-2.4)+'" height="'+(h-2.4)+'" rx="5" fill="'+fill+'" stroke="'+(border||C.black)+'" stroke-width="2.4"/>'; },
   square: function(fill){ return SHAPE.rect(fill||C.white, 94, 94); },
   /* School zone: five-sided, shoulders at about 40% of the height. */
-  pentagon: function(fill){ var o=[[50,2],[96,40],[96,98],[4,98],[4,40]]; return rounded(o,3,fill)+rounded(inset(o,2.2),2.5,'none',' stroke="'+C.black+'" stroke-width="2.2"'); },
+  /* traced from handbook 3-1-2: square overall, shoulders at 48% of the height, thin border line set in about 3.6 */
+  pentagon: function(fill){ var o=[[50,2],[96,48],[96,98],[4,98],[4,48]]; return rounded(o,3,fill,' stroke="#666" stroke-width=".6"')+rounded(inset(o,3.6),2.5,'none',' stroke="'+C.black+'" stroke-width="1.8"'); },
   /* Temporary conditions: orange diamond shown on a square with black corners. */
   workSquare: function(){ var L=22, a=6, b=94; return '<rect x="6" y="6" width="88" height="88" rx="4" fill="'+C.black+'"/>'+
       rounded([[a+L,a],[b-L,a],[b,a+L],[b,b-L],[b-L,b],[a+L,b],[a,b-L],[a,a+L]],2.5,C.orange); },
@@ -89,6 +93,17 @@ var SYM = {
   flash: function(cy, col){ var s=''; for (var i=0;i<8;i++){ var a=i*Math.PI/4, c=Math.cos(a), n=Math.sin(a);
       s+='<line x1="'+(50+c*14).toFixed(1)+'" y1="'+(cy+n*14).toFixed(1)+'" x2="'+(50+c*19).toFixed(1)+'" y2="'+(cy+n*19).toFixed(1)+'" stroke="'+col+'" stroke-width="2.6" stroke-linecap="round"/>'; } return s; }
 };
+/* Level 1 kits (ui-kit components, synced to kit/v1/): figure, traffic light, car. Signs compose from them.
+   Load kit/v1/components/figure/figure.js, signal/signal.js and car/car.js before this file. */
+function kit(name){ var k = (typeof window!=='undefined' && window[name]) || (typeof globalThis!=='undefined' && globalThis[name]);
+  if (!k) throw new Error('signs.js needs kit/v1/components: '+name+' is not loaded'); return k; }
+/* an arrow along a quadratic curve p0 -> (control c) -> p1, with the head pointing along the curve's end direction */
+SYM.arrowQ = function(p0, c, p1, w, hw, hl){
+  var tx=p1[0]-c[0], ty=p1[1]-c[1], L=Math.hypot(tx,ty); tx/=L; ty/=L;
+  var b=[p1[0]-tx*hl*0.9, p1[1]-ty*hl*0.9], deg=Math.atan2(tx,-ty)*180/Math.PI;
+  var cc=[c[0]+(b[0]-p1[0])*0.5, c[1]+(b[1]-p1[1])*0.5];
+  return SYM.stroke('M'+p0[0]+' '+p0[1]+' Q'+cc[0].toFixed(2)+' '+cc[1].toFixed(2)+' '+b[0].toFixed(2)+' '+b[1].toFixed(2),w)+SYM.head(p1[0],p1[1],deg,hw,hl);
+};
 function svg(inner, label){ return '<svg class="sign" viewBox="0 0 100 100" role="img" aria-label="'+(label||'sign')+'" xmlns="http://www.w3.org/2000/svg">'+inner+'</svg>'; }
 var B = C.black;
 
@@ -107,60 +122,95 @@ var SIGNS = {
                 SYM.stroke('M36 90 V74 Q36 60 50 52 Q62 45 62 32 V26',9)+SYM.head(62,12,0,22,16); },
   nopark:     function(){ return SHAPE.square()+txt('P',50,58,38,B,0,700)+SYM.prohibit(50,44,32)+
                 SYM.stroke('M24 84 H38 M62 84 H76',4)+SYM.head(14,84,-90,12,11)+SYM.head(86,84,90,12,11); },
-  hov:        function(){ return SHAPE.rect(C.white,62,98)+'<rect x="20.2" y="2.2" width="29.8" height="44" fill="'+B+'"/>'+
-                '<path d="M35 8 L44 24 L35 40 L26 24 Z" fill="none" stroke="#fff" stroke-width="3"/>'+
-                '<rect x="55" y="8" width="20" height="15" rx="3" fill="'+B+'"/><rect x="57.5" y="10.5" width="15" height="5" fill="#fff"/>'+
-                '<path d="M54 40 L56 31 H74 L76 40 Z" fill="'+B+'"/>'+txt('2',65,39.5,8,C.white,0,700)+
-                txt('2 or More',50,64,11,B,46,700)+txt('Persons',50,80,11,B,40,700); },
+  /* traced from handbook 3-1-34 (sign 0.6 wide : 1 tall): black panel with a white diamond outline top left,
+     a bus and a car seen from the front (the car carries a 2) top right, '2 or More / Persons' below */
+  hov:        function(){ return SHAPE.rect(C.white,59,98)+
+                '<path d="M46 2.2 H26.7 Q21.7 2.2 21.7 7.2 V38 H46 Z" fill="'+B+'"/>'+
+                '<polygon points="34.5,6.6 41.5,20.8 34.5,35 27.5,20.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="miter"/>'+
+                /* bus, front view: body, windscreen, roof line, headlights, wheels */
+                '<rect x="52.8" y="6.9" width="17.4" height="13.9" rx="2" fill="'+B+'"/><rect x="54.7" y="10.7" width="13.6" height="5.7" rx=".8" fill="#fff"/>'+
+                '<path d="M55.2 8.6 H67.8" stroke="#fff" stroke-width=".7"/><circle cx="55.9" cy="18.7" r=".9" fill="#fff"/><circle cx="67.1" cy="18.7" r=".9" fill="#fff"/>'+
+                '<rect x="54.9" y="20" width="2.8" height="2.7" rx=".6" fill="'+B+'"/><rect x="65.5" y="20" width="2.8" height="2.7" rx=".6" fill="'+B+'"/>'+
+                /* car, front view: roof, wider body, wheels, a white 2 */
+                '<path d="M56.8 27.1 H65.9 Q66.6 27.1 66.9 27.8 L68.6 31 H69.2 Q70 31 70 31.8 V37.2 Q70 37.9 69.3 37.9 H53.5 Q52.8 37.9 52.8 37.2 V31.8 Q52.8 31 53.6 31 H54.2 L55.8 27.8 Q56.1 27.1 56.8 27.1 Z" fill="'+B+'"/>'+
+                '<rect x="53.8" y="37" width="3.1" height="3.2" rx=".6" fill="'+B+'"/><rect x="65.8" y="37" width="3.1" height="3.2" rx=".6" fill="'+B+'"/>'+
+                txt('2',61.4,36,7.2,C.white,0,700)+
+                txt('2 or More',50,64.9,15.5,B,46.4,700)+txt('Persons',50,81.3,15.5,B,39.4,700); },
+  /* traced from handbook 3-1-35 (square): a hatched barrier strip on the left, 'Do / Not / Cross' on the right */
+  hovnocross: function(){ var h=''; for (var k=0;k<4;k++){ var y=12+k*20; h+='<polygon points="12.6,'+(y+14)+' 27.9,'+(y+1)+' 27.9,'+(y+7.5)+' 12.6,'+(y+20.5)+'" fill="'+B+'"/>'; }
+                return SHAPE.square()+'<clipPath id="hovnc"><rect x="12.6" y="10.3" width="15.3" height="79.7"/></clipPath><g clip-path="url(#hovnc)">'+h+'</g>'+
+                  '<rect x="10.3" y="10.3" width="2.3" height="79.7" fill="'+B+'"/><rect x="27.9" y="10.3" width="2.3" height="79.7" fill="'+B+'"/>'+
+                  txt('Do',61.6,30.8,19,B,20.2,700)+txt('Not',61.6,57.8,19,B,28.4,700)+txt('Cross',61.6,83.5,19,B,46.9,700); },
   ped:        function(){ return SHAPE.rect(C.white,80,98)+txt('PEDESTRIAN',50,21,12,B,62,700)+
                 SYM.stroke('M20 30 L80 92 M80 30 L20 92',12); },
-  curve:      function(){ return SHAPE.diamond(C.yellow)+SYM.stroke('M45 78 V58 Q45 40 58 34',9)+SYM.head(63,24,30,20,15); },
+  /* traced from handbook 3-1-42a: one stroke (straight, then bending right), the head on the stroke's end direction (49 deg) */
+  curve:      function(){ return SHAPE.diamond(C.yellow)+SYM.stroke('M44.5 72 V51 C44.5 45 50.1 41.3 53.9 38',8.2)+SYM.head(63.7,29.5,49,16.4,14); },
   merge:      function(){ return SHAPE.diamond(C.yellow)+SYM.stroke('M45 80 V30',9)+SYM.head(45,16,0,22,16)+SYM.stroke('M62 80 V66 Q62 56 48 46',7); },
-  laneends:   function(){ return SHAPE.diamond(C.yellow)+'<rect x="34" y="22" width="7" height="58" fill="'+B+'"/>'+
-                SYM.stroke('M51 80 V73 M51 66 V59',4)+SYM.stroke('M63 80 V60 L54 42 V22',7); },
+  /* scaled to sit inside the diamond like the handbook's (about 44% of the sign tall) */
+  /* traced from handbook 3-1-55a: symbol 41 tall (28-69), left edge line, right edge line jogging left-to-right,
+     three dashes of the lane line under the jog */
+  laneends:   function(){ return SHAPE.diamond(C.yellow)+'<rect x="33" y="27.8" width="5.7" height="41.3" fill="'+B+'"/>'+
+                '<rect x="50.4" y="46.4" width="5.1" height="5.1" fill="'+B+'"/><rect x="50.4" y="54.1" width="5.1" height="4.7" fill="'+B+'"/><rect x="50.4" y="61.9" width="5.1" height="7.2" fill="'+B+'"/>'+
+                SYM.stroke('M53.3 27.8 V38.7 L62.8 51.5 V69.1',5.7); },
   stopahead:  function(){ return SHAPE.diamond(C.yellow)+SYM.head(50,20,0,18,12)+SYM.stroke('M50 32 V40',6)+rounded(octagon(50,60,30),1.5,C.red); },
-  signalahead:function(){ return SHAPE.diamond(C.yellow)+'<rect x="39" y="20" width="22" height="60" rx="4" fill="'+B+'"/>'+
-                '<circle cx="50" cy="31" r="7" fill="'+C.signalRed+'"/><circle cx="50" cy="50" r="7" fill="'+C.yellow+'" stroke="#fff" stroke-width=".8"/><circle cx="50" cy="69" r="7" fill="'+C.green+'"/>'; },
+  signalahead:function(){ return SHAPE.diamond(C.yellow)+kit('KitSignal').head({x:50,y:50,height:50,style:'symbol',on:['red','amber','green']}); },
   twoway:     function(){ return SHAPE.diamond(C.yellow)+SYM.stroke('M50 14 V26 M50 44 V56 M50 74 V86',3)+
                 SYM.stroke('M41 34 V58',7)+SYM.head(41,72,180,18,14)+SYM.stroke('M59 66 V42',7)+SYM.head(59,28,0,18,14); },
-  divided:    function(){ return SHAPE.diamond(C.yellow)+'<path d="M44 18 H56 V28 Q56 36 50 40 Q44 36 44 28 Z" fill="'+B+'"/>'+
-                SYM.stroke('M42 30 Q38 40 38 50 V62',7)+SYM.head(38,76,180,18,14)+SYM.stroke('M62 82 V52 Q62 44 58 38',7)+SYM.head(57,28,-15,18,13); },
+  /* island at the top; below it the road is undivided. Each lane bends AWAY from the island to pass it. */
+  /* traced from handbook 3-1-54a: symbol 24-76 tall, shield island, oncoming arrow on the left, ours on the right */
+  divided:    function(){ return SHAPE.diamond(C.yellow)+'<path d="M42 24 H55 V35 Q55 41 48.5 44.5 Q42 41 42 35 Z" fill="'+B+'"/>'+
+                SYM.stroke('M35.5 34 V41 C35.5 48 42 49 42 56 V64',6.2)+SYM.head(42,76,180,17,12.6)+
+                SYM.stroke('M58 74 V63 C58 56 66.8 55 66.8 47.4',6.2)+SYM.head(66.8,36.6,0,16.7,11.4); },
   crossroad:  function(){ return SHAPE.diamond(C.yellow)+'<rect x="45.5" y="32" width="9" height="50" fill="'+B+'"/>'+SYM.head(50,17,0,24,17)+
                 '<rect x="24" y="53" width="52" height="6" fill="'+B+'"/>'; },
-  school:     function(){ return SHAPE.pentagon(C.school)+'<g transform="translate(0 8)">'+SYM.person(B,41,.66)+SYM.person(B,59,.74)+'<rect x="63" y="52" width="7" height="8" rx="1.5" fill="'+B+'"/></g>'; },
+  /* two children walking, the taller one with a book bag (figure kit, child build) */
+  /* traced from handbook 3-1-2: two school children walking left (figure kit 'slim' build, school poses). The smaller
+     one leads, front arm reaching forward, a book in the back hand; the taller one's front hand rests on her back and
+     the back hand carries a bag. */
+  school:     function(){ var F=kit('KitFigure'), a={build:'slim',pose:'school-lead',x:40.5,y:86,height:51.5,facing:-1},
+                  b={build:'slim',pose:'school-follow',x:58,y:86,height:57.5,facing:-1}, ha=F.hand(a,0), hb=F.hand(b,0);
+                return SHAPE.pentagon(C.school)+F.person(b)+F.person(a)+
+                  '<rect x="'+(ha.x-2).toFixed(1)+'" y="'+(ha.y-2.5).toFixed(1)+'" width="4" height="5" rx=".6" fill="'+B+'"/>'+
+                  '<rect x="'+(hb.x-2.65).toFixed(1)+'" y="'+(hb.y-3.35).toFixed(1)+'" width="5.3" height="6.7" rx="1" fill="'+B+'"/>'; },
   railahead:  function(){ return SHAPE.diamond(C.yellow)+'<rect x="45.5" y="18" width="9" height="64" fill="'+B+'"/>'+
                 SYM.stroke('M20 46 H80 M20 54 H80',3)+SYM.stroke('M25 41 V59 M31 41 V59 M37 41 V59 M63 41 V59 M69 41 V59 M75 41 V59',2.6); },
   crossbuck:  function(){ var arm=function(deg){ return '<g transform="rotate('+deg+' 50 50)"><rect x="-6" y="43" width="112" height="14" fill="#fff" stroke="'+C.red+'" stroke-width="2.4"/></g>'; };
                 return arm(45)+arm(-45)+'<rect x="43" y="43" width="14" height="14" transform="rotate(45 50 50)" fill="#fff"/>'; },
-  construction:function(){ return SHAPE.workSquare()+'<circle cx="38" cy="27" r="5.5" fill="'+B+'"/>'+
-                '<path d="M33 35 Q39 33 44 37 L48 54 L43 56 L42 50 L40 62 L45 78 L39 79 L34 66 L31 79 L25 78 L31 60 Z" fill="'+B+'"/>'+
-                SYM.stroke('M42 42 L60 64',3)+'<path d="M56 62 L66 60 L64 70 Z" fill="'+B+'"/>'+'<path d="M58 80 Q68 62 80 80 Z" fill="'+B+'"/>'; },
-  flagger:    function(){ return SHAPE.workSquare()+'<circle cx="31" cy="28" r="8" fill="'+B+'"/>'+SYM.stroke('M31 34 V78',3)+
-                '<circle cx="60" cy="25" r="5.5" fill="'+B+'"/><path d="M54 33 H66 L68 56 L64 57 L63 80 H57.5 L56 64 L55.5 80 H50 L49 57 L48 46 L40 46 L40 41 L54 40 Z" fill="'+B+'"/>'+
-                SYM.stroke('M66 36 L76 46',4,B,'round'); },
+  /* a worker digging: figure kit 'dig' pose, a shovel from the hands to the pile */
+  construction:function(){ var F=kit('KitFigure'), o={pose:'dig',x:38,y:80,height:54}, h=F.hand(o);
+                return SHAPE.workSquare()+F.person(o)+SYM.stroke('M'+(h.x-4).toFixed(1)+' '+(h.y-5).toFixed(1)+' L62 71',2.6,B,'round')+
+                  '<path d="M59 69 L67 67 L66 76 L58 75 Z" fill="'+B+'"/><path d="M60 80 Q70 62 82 80 Z" fill="'+B+'"/>'; },
+  /* a traffic control person facing you: one hand holds the STOP/SLOW paddle's pole, the other arm out (figure kit) */
+  /* traced from handbook 3-1-76: a traffic control person facing you (figure kit 'block' build): far arm straight out
+     at shoulder height holding the pole, paddle (black octagon) above it, near forearm raised */
+  flagger:    function(){ var F=kit('KitFigure'), o={build:'block',pose:'stop-paddle',x:57.5,y:82,height:58.5}, h=F.hand(o,0);
+                return SHAPE.workSquare()+SYM.stroke('M'+h.x.toFixed(1)+' 82 V30',1.4)+rounded(octagon(h.x,29,12.2),.8,B)+F.person(o); },
   slowmoving: function(){ return SHAPE.slowTri(); },
-  flashred:   function(){ return SHAPE.housing()+SYM.light(22,C.signalRed,true)+SYM.flash(22,C.signalRed)+SYM.light(50,C.amber,false)+SYM.light(78,C.green,false); },
-  flashamber: function(){ return SHAPE.housing()+SYM.light(22,C.signalRed,false)+SYM.light(50,C.amber,true)+SYM.flash(50,C.amber)+SYM.light(78,C.green,false); },
-  amber:      function(){ return SHAPE.housing()+SYM.light(22,C.signalRed,false)+SYM.light(50,C.amber,true)+SYM.light(78,C.green,false); },
-  red:        function(){ return SHAPE.housing()+SYM.light(22,C.signalRed,true)+SYM.light(50,C.amber,false)+SYM.light(78,C.green,false); },
-  flashgreen: function(){ return SHAPE.housing()+SYM.light(22,C.signalRed,false)+SYM.light(50,C.amber,false)+SYM.light(78,C.green,true)+SYM.flash(78,C.green); },
-  lightsout:  function(){ return SHAPE.housing()+SYM.light(22,C.signalRed,false)+SYM.light(50,C.amber,false)+SYM.light(78,C.green,false); },
+  flashred:    function(){ return kit('KitSignal').head({x:50,y:50,height:94,on:'red',flash:true}); },
+  flashamber:  function(){ return kit('KitSignal').head({x:50,y:50,height:94,on:'amber',flash:true}); },
+  amber:       function(){ return kit('KitSignal').head({x:50,y:50,height:94,on:'amber',flash:false}); },
+  red:         function(){ return kit('KitSignal').head({x:50,y:50,height:94,on:'red',flash:false}); },
+  flashgreen:  function(){ return kit('KitSignal').head({x:50,y:50,height:94,on:'green',flash:true}); },
+  lightsout:   function(){ return kit('KitSignal').head({x:50,y:50,height:94,on:[],flash:false}); },
   /* Not a sign: our own diagram of a centre line (solid and broken yellow) seen from above. */
   lines:      function(){ return '<rect x="0" y="0" width="100" height="100" rx="10" fill="#6b6b6b"/><path d="M45 0 V100" stroke="'+C.yellow+'" stroke-width="4"/><path d="M55 0 V100" stroke="'+C.yellow+'" stroke-width="4" stroke-dasharray="12 10"/>'+
-                '<path d="M4 0 V100 M96 0 V100" stroke="#fff" stroke-width="2.5"/><g transform="translate(76 56)"><rect x="-8" y="-14" width="16" height="28" rx="4" fill="'+C.orange+'"/><rect x="-6" y="-9" width="12" height="7" rx="2" fill="#cfe8ff"/></g>'+
+                '<path d="M4 0 V100 M96 0 V100" stroke="#fff" stroke-width="2.5"/>'+kit('KitCar').top({x:76,y:58,length:30,heading:-90,colour:C.orange})+
                 '<path d="M76 34 L76 20 M76 20 L71 27 M76 20 L81 27" stroke="#fff" stroke-width="2.5" fill="none"/>'; }
 };
-var LABEL = {stop:'stop',yield:'yield',noentry:'do not enter',noleft:'no left turn',nouturn:'no U-turn',oneway:'one way',max50:'maximum 50',keepright:'keep right',nopark:'no parking',hov:'HOV lane',ped:'pedestrian crossover',curve:'curve ahead',merge:'merge',laneends:'lane ends',stopahead:'stop ahead',signalahead:'signal ahead',twoway:'two-way traffic',divided:'divided highway begins',crossroad:'intersection ahead',school:'school zone',railahead:'railway crossing ahead',crossbuck:'railway crossing',construction:'road work ahead',flagger:'traffic control person ahead',slowmoving:'slow-moving vehicle',flashred:'flashing red light',flashamber:'flashing amber light',amber:'amber light',red:'red light',flashgreen:'flashing green light',lightsout:'lights out',lines:'centre lines'};
+var LABEL = {stop:'stop',yield:'yield',noentry:'do not enter',noleft:'no left turn',nouturn:'no U-turn',oneway:'one way',max50:'maximum 50',keepright:'keep right',nopark:'no parking',hov:'HOV lane',hovnocross:'HOV lane: do not cross',ped:'pedestrian crossover',curve:'curve ahead',merge:'merge',laneends:'lane ends',stopahead:'stop ahead',signalahead:'signal ahead',twoway:'two-way traffic',divided:'divided highway begins',crossroad:'intersection ahead',school:'school zone',railahead:'railway crossing ahead',crossbuck:'railway crossing',construction:'road work ahead',flagger:'traffic control person ahead',slowmoving:'slow-moving vehicle',flashred:'flashing red light',flashamber:'flashing amber light',amber:'amber light',red:'red light',flashgreen:'flashing green light',lightsout:'lights out',lines:'centre lines'};
 
 /* Which handbook picture each sign was matched to (files.ontario.ca/<file>). */
 var HB = 'https://www.ontario.ca/document/official-mto-drivers-handbook/';
 var SRC = {stop:'3-1-1',school:'3-1-2',yield:'3-1-3',crossbuck:'3-1-4',noentry:'3-1-8',nopark:'3-1-11',noleft:'3-1-12',nouturn:'3-1-14',
-  keepright:'3-1-20',max50:'3-1-25',oneway:'3-1-28',ped:'3-1-29',hov:'3-1-34',crossroad:'3-1-38a',curve:'3-1-42a',stopahead:'3-1-50a',
+  keepright:'3-1-20',max50:'3-1-25',oneway:'3-1-28',ped:'3-1-29',hov:'3-1-34',hovnocross:'3-1-35',crossroad:'3-1-38a',curve:'3-1-42a',stopahead:'3-1-50a',
   twoway:'3-1-51a',divided:'3-1-54a',laneends:'3-1-55a',signalahead:'3-1-56a',merge:'3-1-58a',railahead:'3-1-63a',construction:'3-1-74',
   flagger:'3-1-76',slowmoving:'3-1-100',amber:'3-2-2',red:'3-2-3',flashgreen:'3-2-4',flashred:'3-2-13',flashamber:'3-2-14',lightsout:'3-2-15',lines:''};
 
 window.KIT = {
-  sign: function(n){ return SIGNS[n] ? svg(SIGNS[n](), LABEL[n]||n) : ''; },
+  sign: function(n){ if (!SIGNS[n]) return '';
+    try { return svg(SIGNS[n](), LABEL[n]||n); }
+    catch(e){ if (typeof console!=='undefined') console.warn(e.message);   /* a kit piece is missing: show the name, don't break the page */
+      return svg('<rect x="4" y="4" width="92" height="92" rx="10" fill="#eee" stroke="#bbb"/>'+txt(LABEL[n]||n,50,54,9,'#555',0,600), LABEL[n]||n); } },
   names: function(){ return Object.keys(SIGNS); },
   src: function(n){ var f=SRC[n]; if (f===undefined) return null; if (!f) return {img:'', page:HB+'pavement-markings', note:'our own diagram, not a sign'};
     return {img:'https://files.ontario.ca/'+f+'.jpg', page:HB+(f.indexOf('3-2-')===0?'traffic-lights':'signs'), file:f}; },

@@ -106,9 +106,10 @@
   --k-r-field: 14px 19px 12px 20px / 19px 12px 20px 14px;
   --k-r-chip: 26px 30px 24px 32px / 30px 24px 32px 26px;
   --k-shadow: 3px 4px 0 #23202b; --k-shadow-sm: 2px 2px 0 #23202b; --k-shadow-press: 1px 1px 0 #23202b;
-  --k-font: "Kalam", "Chalkboard SE", "Comic Sans MS", system-ui, sans-serif;
-  --k-font-head: "Permanent Marker", "Marker Felt", "Chalkboard SE", "Comic Sans MS", cursive;
-  --k-weight: 400; --k-weight-strong: 700; --k-weight-head: 400; --k-head-spacing: 0.01em;
+  /* 12-22 Levi: "the font for Doodle is just bad" -> doodle keeps its lines, uses the plain system font */
+  --k-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --k-font-head: var(--k-font);
+  --k-weight: 400; --k-weight-strong: 650; --k-weight-head: 700; --k-head-spacing: -0.01em;
   --k-paper-image: linear-gradient(#dfe9f3 1px, transparent 1px), linear-gradient(90deg, #dfe9f3 1px, transparent 1px);
   /* marker colours, for tags and tinted cards */
   --k-mint: #ddf5e8; --k-sky: #ddefff; --k-lilac: #ece6ff; --k-coral: #ffe1de; --k-sun: #fff6c2;

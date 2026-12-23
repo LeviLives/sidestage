@@ -1,0 +1,34 @@
+/* Hub link (hub-link.js): the "Hub" back link, the "Study ▾" switcher and its list. Loaded by hub-link.js from beside
+   itself. Uses the page's own colours when it has the kit/viewer names (--card, --text, --muted, --outline, --callout),
+   else a plain light look. */
+.hl-box { position: relative; display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.hl-box.hl-float { position: fixed; top: 10px; left: 12px; z-index: 2147483000; }
+.hl-hub, .hl-sw {
+  font: inherit; font-size: 14px; font-weight: 700; line-height: 1.2; color: var(--text, #1f2328);
+  background: var(--card, #fff); border: var(--outline-width, 2px) solid var(--outline, #2b2f36); border-radius: 12px;
+  min-height: 40px; padding: 6px 12px; box-sizing: border-box; display: inline-flex; align-items: center;
+  text-decoration: none; cursor: pointer; white-space: nowrap;
+}
+.hl-hub:hover, .hl-sw:hover { background: var(--callout, #eef1f4); }
+.hl-car { color: var(--muted, #59606a); font-weight: 400; }
+.hl-pop {
+  position: fixed; top: 56px; left: 12px; z-index: 2147483001; width: min(520px, calc(100vw - 24px)); max-height: calc(100vh - 80px);
+  overflow-y: auto; background: var(--card, #fff); color: var(--text, #1f2328);
+  border: var(--outline-width, 2px) solid var(--outline, #2b2f36); border-radius: 14px; padding: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12); font-size: 14px; text-align: left;
+}
+.hl-pop[hidden] { display: none; }
+.hl-cols { columns: 2 220px; column-gap: 10px; }
+.hl-sec { break-inside: avoid; border-top: 1px solid var(--fill, #e9ecf0); margin-top: 4px; padding-top: 4px; }
+.hl-gh { font-size: 12px; font-weight: 700; color: var(--muted, #59606a); padding: 4px 8px 2px; }
+.hl-item {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 6px 8px; border-radius: 8px;
+  color: var(--text, #1f2328); text-decoration: none;
+}
+a.hl-item:hover, a.hl-item:focus-visible { background: var(--callout, #eef1f4); }
+.hl-top { font-weight: 700; }
+.hl-here { font-weight: 700; background: var(--fill, #e9ecf0); }
+.hl-off { color: var(--muted, #59606a); cursor: default; }
+.hl-note { font-size: 12px; font-weight: 400; color: var(--muted, #59606a); white-space: nowrap; }
+.hl-foot { font-size: 12px; color: var(--muted, #59606a); padding: 6px 8px 2px; border-top: 1px solid var(--fill, #e9ecf0); margin-top: 4px; }
+@media print { .hl-box, .hl-pop { display: none; } }

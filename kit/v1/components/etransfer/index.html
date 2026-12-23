@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-kit-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>e-Transfer pay card (draft) · UI kit</title>
+<!-- Demo of Kit.etransfer with made-up people and example.com emails. DRAFT for Levi's review; no site uses it yet. -->
+<link rel="stylesheet" href="../../tokens/fonts.css">
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../kit.css">
+<link rel="stylesheet" href="etransfer.css">
+<style>
+  body { margin: 0; padding: 20px; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; } .lead { margin: 0 0 16px; font-size: 16px; }
+  .demo { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; align-items: start; }
+  .demo .lbl { margin: 0 0 8px; font-size: 16px; color: var(--k-muted); font-weight: 600; }
+</style>
+</head>
+<body class="k-page">
+  <div class="wrap">
+    <h1 class="k-title">e-Transfer pay card <span class="k-tag k-tag--warn">Draft</span></h1>
+    <p class="lead k-muted">Kit.etransfer(el, {to_name, to_email, amount, memo}). Sample data only. Pick a bank, then try Copy.</p>
+    <div class="demo">
+      <div><p class="lbl">Hangout cost split (your share)</p><div id="split"></div></div>
+      <div><p class="lbl">Driving lesson (bank already remembered)</p><div id="lesson"></div></div>
+    </div>
+  </div>
+<script src="../kit.js"></script>
+<script src="etransfer.js"></script>
+<script>
+  Kit.etransfer(document.getElementById('split'), { to_name: 'Sam', to_email: 'sam.sample@example.com', amount: 23.5,
+    memo: 'Hangout: Friday ramen, your share', storageKey: 'demo.etransfer.split' });
+  try { localStorage.setItem('demo.etransfer.lesson', 'td'); } catch (e) {}
+  Kit.etransfer(document.getElementById('lesson'), { to_name: 'Coach Lin', to_email: 'coach.lin@example.com', amount: 650,
+    memo: 'GY-0000 Sample Student, 10 lessons', storageKey: 'demo.etransfer.lesson' });
+</script>
+</body>
+</html>

@@ -6,4 +6,6 @@ function card(svg,label){document.getElementById('g').insertAdjacentHTML('before
 ['stand','walk','stop-paddle','dig'].forEach(function(p){card('<line x1=0 y1=95 x2=100 y2=95 stroke=#ccc />'+KitFigure.person({pose:p,height:82,y:95}),p);});
 card(KitFigure.person({pose:'walk-child',build:'child',height:60,x:36,facing:-1})+KitFigure.person({pose:'walk-child',build:'child',height:68,x:62,facing:-1}),'child pair');
 card(KitFigure.person({pose:'walk',height:82,facing:-1}),'walk, facing left');
+card(KitFigure.person({build:'slim',pose:'school-lead',height:62,x:38,y:92,facing:-1})+KitFigure.person({build:'slim',pose:'school-follow',height:70,x:60,y:92,facing:-1}),'school pair (slim)');
+card(KitFigure.person({build:'block',pose:'stop-paddle',height:70,x:58,y:90}),'traffic control person (block)');
 </script></body></html>

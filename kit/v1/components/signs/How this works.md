@@ -1,6 +1,6 @@
 # Road signs (Ontario)
 
-**What it is.** 32 Ontario road signs and traffic-light states as plain SVG, drawn in code. First built for the
+**What it is.** 33 Ontario road signs (HOV "Do Not Cross" added 1.14.2) and traffic-light states as plain SVG, drawn in code. First built for the
 driving-school G1 prep (`~/driving-site/prep/signs.js`, the source of truth; this folder holds a copy).
 
 **Use it.** Load `signs.js`, then `KIT.sign('stop')` returns an `<svg>` string (100 x 100 viewBox) you can put in any
